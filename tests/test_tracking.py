@@ -5,6 +5,8 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import urlparse
+from urllib.request import url2pathname
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 
@@ -12,7 +14,7 @@ from evidence import find, locate  # noqa: E402
 from render import scale  # noqa: E402
 import common  # noqa: E402
 import update  # noqa: E402
-from deps import npm_lock  # noqa: E402
+from deps import GO_PROXY, listing, npm_lock  # noqa: E402
 from update import bun_version, cargo_version, properties, spm_pin  # noqa: E402
 
 
@@ -101,6 +103,18 @@ dependencies = ["bitcoin", "lightning 0.2.6", "lightning-types"]
                 common.SOURCES_DIR = real
         self.assertEqual(direct, ['a', 'b'])
         self.assertEqual(closure, ['a@1.0.0', 'b@1.0.0', 'c@1.0.0', 'c@2.0.0'])
+
+
+class Listings(unittest.TestCase):
+    def test_a_failed_command_says_why(self):
+        with self.assertRaisesRegex(SystemExit, 'no such module'):
+            listing([sys.executable, '-c', 'import sys; sys.exit("no such module")'])
+
+    def test_go_asks_for_the_kept_modules_first(self):
+        # Blixt's LND names github.com/breez/lspd, which exists nowhere else any more.
+        kept = Path(url2pathname(urlparse(GO_PROXY.split(',')[0]).path))
+        mod = kept / 'github.com/breez/lspd/@v/v0.0.0-20210211151315-ece77f65e116.mod'
+        self.assertTrue(mod.read_text().startswith('module github.com/breez/lspd\n'))
 
 
 class Releases(unittest.TestCase):

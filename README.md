@@ -66,7 +66,8 @@ reviewed.json       the revision each hand-reviewed fact was checked against, an
 wallets.json        hand-reviewed profile facts (engine, chain data, who else must sign…) with citations
 features/           rows.json defines every feature row and what yes/partial/no mean; one file per
                     wallet holds its cells, each with code citations
-locks/              a Cargo.lock for a pinned source that does not commit one
+locks/              a Cargo.lock for a pinned source that does not commit one, and the go.mod of a Go
+                    module that was deleted upstream
 tools/              update, fetch, loc, complexity, deps, vendored, history, evidence, render
 tests/              hand-counted cases that pin the counting rules, and the pin and review rules
 page/template.html  the page; placeholders are filled by tools/render.py

@@ -1,11 +1,11 @@
 {
  "Winnow": {
   "app": {
-   "code": 12693,
-   "chars": 555799,
-   "files": 46,
+   "code": 12900,
+   "chars": 567600,
+   "files": 45,
    "languages": {
-    "Lean": 12693
+    "Lean": 12900
    },
    "generated_excluded": [],
    "not_built": [
@@ -19,11 +19,11 @@
    }
   },
   "bitcoin": {
-   "code": 16208,
-   "chars": 727695,
-   "files": 108,
+   "code": 17570,
+   "chars": 778682,
+   "files": 116,
    "languages": {
-    "Lean": 16208
+    "Lean": 17570
    },
    "generated_excluded": [],
    "not_built": [
@@ -31,29 +31,29 @@
     "winnow/Lean/SecpCt.lean"
    ],
    "proofs": {
-    "theorems": 704,
-    "lines": 8002,
-    "files": 28,
+    "theorems": 893,
+    "lines": 9424,
+    "files": 32,
     "theorems_by_folder": {
      "Lean/Secp/Proofs": 189,
-     "Lean/SecpCt": 287,
-     "Lean/Winnow/Proofs": 228
+     "Lean/SecpCt": 465,
+     "Lean/Winnow/Proofs": 239
     }
    }
   },
   "engine": {
-   "code": 9086,
-   "chars": 419321,
-   "files": 54,
+   "code": 10125,
+   "chars": 471826,
+   "files": 58,
    "languages": {
-    "C": 62,
+    "C": 68,
     "C/C++ Header": 8,
-    "Lean": 9016
+    "Lean": 10049
    },
    "generated_excluded": [],
    "proofs": {
     "theorems": 48,
-    "lines": 310,
+    "lines": 311,
     "files": 8,
     "theorems_by_folder": {
      "framework/lean/LeanNative": 36,
@@ -64,38 +64,38 @@
  },
  "BlueWallet": {
   "app": {
-   "code": 61122,
-   "chars": 1758976,
-   "files": 389,
+   "code": 61515,
+   "chars": 1780442,
+   "files": 403,
    "languages": {
-    "C/C++ Header": 17,
-    "JavaScript": 1152,
+    "C/C++ Header": 19,
+    "JavaScript": 623,
     "Objective-C": 26,
-    "Objective-C++": 80,
-    "Swift": 4009,
-    "TypeScript": 55838
+    "Objective-C++": 99,
+    "Swift": 4358,
+    "TypeScript": 56390
    },
    "generated_excluded": []
   }
  },
  "Green": {
   "app": {
-   "code": 70476,
-   "chars": 2032949,
-   "files": 672,
+   "code": 71519,
+   "chars": 2058887,
+   "files": 678,
    "languages": {
-    "Swift": 70476
+    "Swift": 71519
    },
    "generated_excluded": []
   },
   "engine": {
-   "code": 34652,
-   "chars": 1135496,
+   "code": 34692,
+   "chars": 1136596,
    "files": 135,
    "languages": {
-    "C++": 19784,
+    "C++": 19799,
     "C/C++ Header": 4393,
-    "Rust": 9918,
+    "Rust": 9943,
     "Swift": 557
    },
    "generated_excluded": []
@@ -103,46 +103,67 @@
  },
  "Muun": {
   "app": {
-   "code": 57144,
-   "chars": 1625670,
-   "files": 682,
+   "code": 59374,
+   "chars": 1722002,
+   "files": 708,
    "languages": {
-    "Swift": 57144
+    "Swift": 59374
    },
    "generated_excluded": [
     "muun/falcon/app/falcon/core/Protobuf/wallet_service.grpc.swift"
    ]
   },
   "bitcoin": {
-   "code": 28469,
-   "chars": 703572,
-   "files": 301,
+   "code": 50860,
+   "chars": 1354141,
+   "files": 516,
    "languages": {
-    "C/C++ Header": 7,
-    "Go": 28350,
+    "C": 729,
+    "C/C++ Header": 10210,
+    "Go": 39809,
     "Rust": 112
    },
-   "generated_excluded": []
+   "generated_excluded": [
+    "muun/libwallet/app_provided_data/adapted/mock/mock_key_provider.go",
+    "muun/libwallet/app_provided_data/adapted/mock/mock_periodic_actions_bridge.go",
+    "muun/libwallet/app_provided_data/mock/mock_android_background_actions_bridge.go",
+    "muun/libwallet/app_provided_data/mock/mock_app_log_sink.go",
+    "muun/libwallet/app_provided_data/mock/mock_backend_activated_feature_status_provider.go",
+    "muun/libwallet/app_provided_data/mock/mock_http_client_session_provider.go",
+    "muun/libwallet/app_provided_data/mock/mock_ios_background_actions_bridge.go",
+    "muun/libwallet/app_provided_data/mock/mock_key_provider.go",
+    "muun/libwallet/app_provided_data/mock/mock_nfc_bridge.go",
+    "muun/libwallet/app_provided_data/mock/mock_periodic_actions_bridge.go",
+    "muun/libwallet/app_provided_data/mock/mock_secure_key_value_store.go",
+    "muun/libwallet/app_provided_data/mock/mock_session_provider.go",
+    "muun/libwallet/base/data/electrum/v2/mock/mock_client.go",
+    "muun/libwallet/base/data/houston/mock/mock_houston_service.go",
+    "muun/libwallet/base/data/securekv/mock/mock_secure_key_value_store.go",
+    "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/precomputed_ecmult.c",
+    "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/precomputed_ecmult_gen.c",
+    "muun/libwallet/subsystems/background_actions/internal/data/repository/mock/mock_registration_repository.go",
+    "muun/libwallet/subsystems/security_card/presentation/mock/mock_security_card.go"
+   ]
   }
  },
  "Phoenix": {
   "app": {
-   "code": 72881,
-   "chars": 1902473,
+   "code": 72987,
+   "chars": 1906647,
    "files": 517,
    "languages": {
-    "Kotlin": 12545,
-    "Swift": 60336
+    "Kotlin": 12537,
+    "Swift": 60450
    },
    "generated_excluded": []
   },
   "engine": {
-   "code": 28779,
-   "chars": 1208568,
-   "files": 144,
+   "code": 29245,
+   "chars": 1232645,
+   "files": 145,
    "languages": {
     "C/C++ Header": 527,
-    "Kotlin": 27609,
+    "Kotlin": 28075,
     "Objective-C": 3,
     "Swift": 640
    },
@@ -151,37 +172,37 @@
  },
  "Bitkit": {
   "app": {
-   "code": 133432,
-   "chars": 3961811,
-   "files": 672,
+   "code": 148483,
+   "chars": 4472509,
+   "files": 696,
    "languages": {
-    "Swift": 133432
+    "Swift": 148483
    },
    "generated_excluded": []
   },
   "engine": {
-   "code": 128923,
-   "chars": 3849857,
-   "files": 226,
+   "code": 131130,
+   "chars": 3915753,
+   "files": 229,
    "languages": {
-    "Rust": 128923
+    "Rust": 131130
    },
    "generated_excluded": []
   }
  },
  "Blixt": {
   "app": {
-   "code": 36740,
-   "chars": 957844,
-   "files": 301,
+   "code": 37873,
+   "chars": 990700,
+   "files": 335,
    "languages": {
     "C++": 47,
     "C/C++ Header": 87,
-    "JavaScript": 3768,
-    "Objective-C": 154,
-    "Objective-C++": 84,
-    "Swift": 780,
-    "TypeScript": 31820
+    "JavaScript": 4142,
+    "Objective-C": 155,
+    "Objective-C++": 166,
+    "Swift": 803,
+    "TypeScript": 32473
    },
    "generated_excluded": [
     "blixt/speedloader-turbomodule/liblnd/arm64-v8a/liblnd.h",
@@ -191,11 +212,11 @@
    ]
   },
   "engine": {
-   "code": 238947,
-   "chars": 5534092,
-   "files": 1175,
+   "code": 239985,
+   "chars": 5558491,
+   "files": 1179,
    "languages": {
-    "Go": 238947
+    "Go": 239985
    },
    "generated_excluded": [
     "lnd-blixt/graph/db/migration1/sqlc/db.go",
@@ -221,27 +242,27 @@
  },
  "Zeus": {
   "app": {
-   "code": 201664,
-   "chars": 3985042,
-   "files": 615,
+   "code": 215132,
+   "chars": 4297087,
+   "files": 666,
    "languages": {
-    "C/C++ Header": 49,
+    "C/C++ Header": 50,
     "JavaScript": 49,
-    "Objective-C": 1519,
-    "Objective-C++": 517,
-    "Swift": 4234,
-    "TypeScript": 195296
+    "Objective-C": 1554,
+    "Objective-C++": 593,
+    "Swift": 4373,
+    "TypeScript": 208513
    },
    "generated_excluded": [
     "zeus/ios/LdkNodeMobile/LDKNode.swift"
    ]
   },
   "engine": {
-   "code": 244546,
-   "chars": 5665986,
-   "files": 1191,
+   "code": 271130,
+   "chars": 6298703,
+   "files": 1308,
    "languages": {
-    "Go": 244546
+    "Go": 271130
    },
    "generated_excluded": [
     "lnd-zeus/graph/db/migration1/sqlc/db.go",
@@ -251,6 +272,7 @@
     "lnd-zeus/payments/db/migration1/sqlc/models.go",
     "lnd-zeus/payments/db/migration1/sqlc/payments.sql.go",
     "lnd-zeus/sqldb/sqlc/amp_invoices.sql.go",
+    "lnd-zeus/sqldb/sqlc/bolt12.sql.go",
     "lnd-zeus/sqldb/sqlc/chain_params.sql.go",
     "lnd-zeus/sqldb/sqlc/db.go",
     "lnd-zeus/sqldb/sqlc/graph.sql.go",
@@ -258,6 +280,7 @@
     "lnd-zeus/sqldb/sqlc/invoices.sql.go",
     "lnd-zeus/sqldb/sqlc/migration.sql.go",
     "lnd-zeus/sqldb/sqlc/models.go",
+    "lnd-zeus/sqldb/sqlc/offers.sql.go",
     "lnd-zeus/sqldb/sqlc/payments.sql.go",
     "lnd-zeus/sqldb/sqlc/querier.go",
     "lnd-zeus/tlv/internal/gen/gen_tlv_types.go",

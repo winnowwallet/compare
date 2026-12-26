@@ -1,16 +1,16 @@
 {
- "snapshot": "2026-11-24",
+ "snapshot": "2026-12-26",
  "sources": {
   "winnow": {
    "repo": "https://github.com/winnowwallet/winnow-lean",
    "track": {
     "tag_latest": "v(\\d+(?:\\.\\d+)*)"
    },
-   "rev": "3faedc6d5510e5d722597035c39bf4d894c40b48",
-   "label": "winnowwallet/winnow-lean v0.9.31",
-   "date": "2026-11-22",
-   "tag": "v0.9.31",
-   "version": "0.9.31"
+   "rev": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+   "label": "winnowwallet/winnow-lean v0.9.46",
+   "date": "2026-12-23",
+   "tag": "v0.9.46",
+   "version": "0.9.46"
   },
   "leannative": {
    "repo": "https://github.com/LeanNative/leannative",
@@ -18,20 +18,20 @@
     "from": "winnow:LeanApp/lake-manifest.json",
     "lake": "leannative"
    },
-   "rev": "eac6c00bf0d33ed043e3e77250a47d0637f744ae",
-   "label": "LeanNative/leannative@eac6c00",
-   "date": "2026-11-22"
+   "rev": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+   "label": "LeanNative/leannative@b7eb9f8",
+   "date": "2026-12-23"
   },
   "phoenix": {
    "repo": "https://github.com/ACINQ/phoenix",
    "track": {
     "tag_latest": "ios-v(\\d+(?:\\.\\d+)*)"
    },
-   "rev": "c3b0ae7882ad256c0b35e94c66d5f1f27305c208",
-   "label": "ACINQ/phoenix ios-v2.8.4",
-   "date": "2026-10-02",
-   "tag": "ios-v2.8.4",
-   "version": "2.8.4"
+   "rev": "581729a996a17e037d5974601ff1fb436a45f5ca",
+   "label": "ACINQ/phoenix ios-v2.9.1",
+   "date": "2026-12-18",
+   "tag": "ios-v2.9.1",
+   "version": "2.9.1"
   },
   "lightning-kmp": {
    "repo": "https://github.com/ACINQ/lightning-kmp",
@@ -40,20 +40,20 @@
     "toml": "versions.lightningkmp",
     "tag": "v{}"
    },
-   "rev": "9dacdc0b4ac981dcb8fed9be23b53e6994eab27a",
-   "tag": "v1.13.2",
-   "version": "1.13.2",
-   "label": "ACINQ/lightning-kmp v1.13.2",
-   "date": "2026-09-24"
+   "rev": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+   "tag": "v1.14.3",
+   "version": "1.14.3",
+   "label": "ACINQ/lightning-kmp v1.14.3",
+   "date": "2026-12-18"
   },
   "bitkit": {
    "repo": "https://github.com/synonymdev/bitkit-ios",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "cdfbca1cf8a49b86a824d89df6c4e3f27125b130",
-   "label": "synonymdev/bitkit-ios@cdfbca1",
-   "date": "2026-11-24"
+   "rev": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
+   "label": "synonymdev/bitkit-ios@5e52d96",
+   "date": "2026-12-24"
   },
   "synonym-ldk-node": {
    "repo": "https://github.com/synonymdev/ldk-node",
@@ -61,10 +61,10 @@
     "from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
     "spm": "ldk-node"
    },
-   "rev": "366d56ef3c735406146ed12a34aba291776d29f6",
-   "version": "0.7.0-rc.81",
-   "label": "synonymdev/ldk-node 0.7.0-rc.81",
-   "date": "2026-11-23"
+   "rev": "54d4435b0a66c130464e17487597b55747659377",
+   "version": "0.7.0-rc.94",
+   "label": "synonymdev/ldk-node 0.7.0-rc.94",
+   "date": "2026-12-09"
   },
   "rust-lightning": {
    "repo": "https://github.com/lightningdevkit/rust-lightning",
@@ -73,11 +73,11 @@
     "cargo": "lightning",
     "tag": "v{}"
    },
-   "rev": "254bc9687dd190375956ad790f87239b97ebd058",
-   "tag": "v0.2.8",
-   "version": "0.2.8",
-   "label": "lightningdevkit/rust-lightning v0.2.8",
-   "date": "2026-11-11"
+   "rev": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+   "tag": "v0.2.9",
+   "version": "0.2.9",
+   "label": "lightningdevkit/rust-lightning v0.2.9",
+   "date": "2026-12-08"
   },
   "bitkit-core": {
    "repo": "https://github.com/synonymdev/bitkit-core",
@@ -85,10 +85,10 @@
     "from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
     "spm": "bitkit-core"
    },
-   "rev": "045c7ff68529d9ffb8135de3b27916447f64b0c4",
-   "version": "0.8.0-rc15",
-   "label": "synonymdev/bitkit-core 0.8.0-rc15",
-   "date": "2026-11-11"
+   "rev": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+   "version": "0.8.0-rc26",
+   "label": "synonymdev/bitkit-core 0.8.0-rc26",
+   "date": "2026-12-18"
   },
   "paykit-rs": {
    "repo": "https://github.com/pubky/paykit-rs",
@@ -107,19 +107,19 @@
     "from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
     "spm": "vss-rust-client-ffi"
    },
-   "rev": "cf5b5cdfb8aaa79c06953fc57e98d96236c57d25",
-   "version": "0.5.26-rc2",
-   "label": "synonymdev/vss-rust-client-ffi 0.5.26-rc2",
-   "date": "2026-11-09"
+   "rev": "3f821780c63de0faf9eb2590336eababf2e3277b",
+   "version": "0.5.29",
+   "label": "synonymdev/vss-rust-client-ffi 0.5.29",
+   "date": "2026-12-22"
   },
   "blixt": {
    "repo": "https://github.com/hsjoberg/blixt-wallet",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "b0408dd1d45a24d7e5a38221adeb79d6309f0e87",
-   "label": "hsjoberg/blixt-wallet@b0408dd",
-   "date": "2026-10-17"
+   "rev": "2f5cf402cc7da167cdb458444945d2cba2ea6d6f",
+   "label": "hsjoberg/blixt-wallet@2f5cf40",
+   "date": "2026-12-25"
   },
   "turbo-lnd": {
    "repo": "https://github.com/hsjoberg/react-native-turbo-lnd",
@@ -128,11 +128,11 @@
     "bun": "react-native-turbo-lnd",
     "tag": "v{}"
    },
-   "rev": "87ed562a0e9369c0933cfe8383cf5cd22388de46",
-   "tag": "v0.0.22",
-   "version": "0.0.22",
-   "label": "hsjoberg/react-native-turbo-lnd v0.0.22",
-   "date": "2026-08-03"
+   "rev": "363429609a903d2a63aa1bba42b7ca9190949983",
+   "tag": "v0.0.23",
+   "version": "0.0.23",
+   "label": "hsjoberg/react-native-turbo-lnd v0.0.23",
+   "date": "2026-08-22"
   },
   "lnd-blixt": {
    "repo": "https://github.com/hsjoberg/lnd",
@@ -147,19 +147,19 @@
     "path": "build/version.go",
     "pattern": "AppMajor uint = (\\d+)[\\s\\S]*?AppMinor uint = (\\d+)[\\s\\S]*?AppPatch uint = (\\d+)"
    },
-   "rev": "ae185f27e097a4106d04437f0a2be6edacf40910",
-   "label": "hsjoberg/lnd@ae185f2 (0.21.1)",
-   "date": "2026-08-03",
-   "version": "0.21.1"
+   "rev": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+   "label": "hsjoberg/lnd@3a70753 (0.21.2)",
+   "date": "2026-08-22",
+   "version": "0.21.2"
   },
   "zeus": {
    "repo": "https://github.com/ZeusLN/zeus",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "2a5b5f3bc3ea48727e0224320f354fbccab16d68",
-   "label": "ZeusLN/zeus@2a5b5f3",
-   "date": "2026-11-24"
+   "rev": "bf475fb58417db983db1542c0ceb9441976f88f2",
+   "label": "ZeusLN/zeus@bf475fb",
+   "date": "2026-12-26"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -172,11 +172,11 @@
     "path": "build/version.go",
     "pattern": "AppMajor uint = (\\d+)[\\s\\S]*?AppMinor uint = (\\d+)[\\s\\S]*?AppPatch uint = (\\d+)"
    },
-   "rev": "6300671c3003c473893a0751bf8ea44cd00368a4",
-   "tag": "v0.21.8-beta-zeus",
-   "version": "0.21.8",
-   "label": "ZeusLN/lnd v0.21.8-beta-zeus",
-   "date": "2026-11-11"
+   "rev": "f672f74f588fa204716c6f73c27b942550cf82c9",
+   "tag": "v0.22.0-beta-zeus.1",
+   "version": "0.22.0",
+   "label": "ZeusLN/lnd v0.22.0-beta-zeus.1",
+   "date": "2026-12-18"
   },
   "zeus-ldk-node": {
    "repo": "https://github.com/ZeusLN/ldk-node",
@@ -185,11 +185,11 @@
     "json": "ldk-node.version",
     "tag": "{}"
    },
-   "rev": "afa6b97ccf6c0ef121f5d86fd095027f5abed5a6",
-   "tag": "v0.7.1-zeus-rl-0.2.8",
-   "version": "0.7.1-zeus-rl-0.2.8",
-   "label": "ZeusLN/ldk-node v0.7.1-zeus-rl-0.2.8",
-   "date": "2026-11-10"
+   "rev": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+   "tag": "v0.7.1-zeus-splicing",
+   "version": "0.7.1-zeus-splicing",
+   "label": "ZeusLN/ldk-node v0.7.1-zeus-splicing",
+   "date": "2026-12-18"
   },
   "cdk": {
    "repo": "https://github.com/cashubtc/cdk",
@@ -198,29 +198,29 @@
     "json": "cdk.version",
     "tag": "v{}"
    },
-   "rev": "b2035a3525c98b22226926bdc20fa128a1351ae5",
-   "tag": "v0.18.3",
-   "version": "0.18.3",
-   "label": "cashubtc/cdk v0.18.3",
-   "date": "2026-10-28"
+   "rev": "4defb4911c1ed1662112c19678bda5363ea38830",
+   "tag": "v0.18.8",
+   "version": "0.18.8",
+   "label": "cashubtc/cdk v0.18.8",
+   "date": "2026-12-11"
   },
   "bluewallet": {
    "repo": "https://github.com/BlueWallet/BlueWallet",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "2432b4585d5b15fa7f314377e9f8da9d07605fe1",
-   "label": "BlueWallet/BlueWallet@2432b45",
-   "date": "2026-11-23"
+   "rev": "aa6a8f6b5d4843f6894040618ca2473878bc8583",
+   "label": "BlueWallet/BlueWallet@aa6a8f6",
+   "date": "2026-12-25"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "b6429b6ee48a40dc1891dd08105a9818563b48aa",
-   "label": "Blockstream/green_ios@b6429b6",
-   "date": "2026-11-06"
+   "rev": "0e7714726277974d3ce110ea99f941885e7351a9",
+   "label": "Blockstream/green_ios@0e77147",
+   "date": "2026-11-26"
   },
   "gdk": {
    "repo": "https://github.com/Blockstream/gdk",
@@ -229,30 +229,30 @@
     "regex": "TAGNAME=\"([^\"]+)\"",
     "tag": "{}"
    },
-   "rev": "8fcf0f7cb5295e7ded7244697d475f2b21dd9dd2",
-   "tag": "release_0.78.1",
-   "version": "0.78.1",
-   "label": "Blockstream/gdk release_0.78.1",
-   "date": "2026-11-04"
+   "rev": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+   "tag": "release_0.78.2",
+   "version": "0.78.2",
+   "label": "Blockstream/gdk release_0.78.2",
+   "date": "2026-11-17"
   },
   "muun": {
    "repo": "https://github.com/muun/falcon",
    "track": {
     "branch": "HEAD"
    },
-   "rev": "d6719c00f96d2ecbde2ab6588f95e54975ceea0e",
-   "label": "muun/falcon@d6719c0",
-   "date": "2026-09-28"
+   "rev": "d96360342238e918c5eedcecc60a695f4491a39d",
+   "label": "muun/falcon@d963603",
+   "date": "2026-12-09"
   }
  },
  "lines": {
   "Winnow": {
    "app": {
-    "code": 12693,
-    "chars": 555799,
-    "files": 46,
+    "code": 12900,
+    "chars": 567600,
+    "files": 45,
     "languages": {
-     "Lean": 12693
+     "Lean": 12900
     },
     "generated_excluded": [],
     "not_built": [
@@ -266,11 +266,11 @@
     }
    },
    "bitcoin": {
-    "code": 16208,
-    "chars": 727695,
-    "files": 108,
+    "code": 17570,
+    "chars": 778682,
+    "files": 116,
     "languages": {
-     "Lean": 16208
+     "Lean": 17570
     },
     "generated_excluded": [],
     "not_built": [
@@ -278,29 +278,29 @@
      "winnow/Lean/SecpCt.lean"
     ],
     "proofs": {
-     "theorems": 704,
-     "lines": 8002,
-     "files": 28,
+     "theorems": 893,
+     "lines": 9424,
+     "files": 32,
      "theorems_by_folder": {
       "Lean/Secp/Proofs": 189,
-      "Lean/SecpCt": 287,
-      "Lean/Winnow/Proofs": 228
+      "Lean/SecpCt": 465,
+      "Lean/Winnow/Proofs": 239
      }
     }
    },
    "engine": {
-    "code": 9086,
-    "chars": 419321,
-    "files": 54,
+    "code": 10125,
+    "chars": 471826,
+    "files": 58,
     "languages": {
-     "C": 62,
+     "C": 68,
      "C/C++ Header": 8,
-     "Lean": 9016
+     "Lean": 10049
     },
     "generated_excluded": [],
     "proofs": {
      "theorems": 48,
-     "lines": 310,
+     "lines": 311,
      "files": 8,
      "theorems_by_folder": {
       "framework/lean/LeanNative": 36,
@@ -311,38 +311,38 @@
   },
   "BlueWallet": {
    "app": {
-    "code": 61122,
-    "chars": 1758976,
-    "files": 389,
+    "code": 61515,
+    "chars": 1780442,
+    "files": 403,
     "languages": {
-     "C/C++ Header": 17,
-     "JavaScript": 1152,
+     "C/C++ Header": 19,
+     "JavaScript": 623,
      "Objective-C": 26,
-     "Objective-C++": 80,
-     "Swift": 4009,
-     "TypeScript": 55838
+     "Objective-C++": 99,
+     "Swift": 4358,
+     "TypeScript": 56390
     },
     "generated_excluded": []
    }
   },
   "Green": {
    "app": {
-    "code": 70476,
-    "chars": 2032949,
-    "files": 672,
+    "code": 71519,
+    "chars": 2058887,
+    "files": 678,
     "languages": {
-     "Swift": 70476
+     "Swift": 71519
     },
     "generated_excluded": []
    },
    "engine": {
-    "code": 34652,
-    "chars": 1135496,
+    "code": 34692,
+    "chars": 1136596,
     "files": 135,
     "languages": {
-     "C++": 19784,
+     "C++": 19799,
      "C/C++ Header": 4393,
-     "Rust": 9918,
+     "Rust": 9943,
      "Swift": 557
     },
     "generated_excluded": []
@@ -350,46 +350,67 @@
   },
   "Muun": {
    "app": {
-    "code": 57144,
-    "chars": 1625670,
-    "files": 682,
+    "code": 59374,
+    "chars": 1722002,
+    "files": 708,
     "languages": {
-     "Swift": 57144
+     "Swift": 59374
     },
     "generated_excluded": [
      "muun/falcon/app/falcon/core/Protobuf/wallet_service.grpc.swift"
     ]
    },
    "bitcoin": {
-    "code": 28469,
-    "chars": 703572,
-    "files": 301,
+    "code": 50860,
+    "chars": 1354141,
+    "files": 516,
     "languages": {
-     "C/C++ Header": 7,
-     "Go": 28350,
+     "C": 729,
+     "C/C++ Header": 10210,
+     "Go": 39809,
      "Rust": 112
     },
-    "generated_excluded": []
+    "generated_excluded": [
+     "muun/libwallet/app_provided_data/adapted/mock/mock_key_provider.go",
+     "muun/libwallet/app_provided_data/adapted/mock/mock_periodic_actions_bridge.go",
+     "muun/libwallet/app_provided_data/mock/mock_android_background_actions_bridge.go",
+     "muun/libwallet/app_provided_data/mock/mock_app_log_sink.go",
+     "muun/libwallet/app_provided_data/mock/mock_backend_activated_feature_status_provider.go",
+     "muun/libwallet/app_provided_data/mock/mock_http_client_session_provider.go",
+     "muun/libwallet/app_provided_data/mock/mock_ios_background_actions_bridge.go",
+     "muun/libwallet/app_provided_data/mock/mock_key_provider.go",
+     "muun/libwallet/app_provided_data/mock/mock_nfc_bridge.go",
+     "muun/libwallet/app_provided_data/mock/mock_periodic_actions_bridge.go",
+     "muun/libwallet/app_provided_data/mock/mock_secure_key_value_store.go",
+     "muun/libwallet/app_provided_data/mock/mock_session_provider.go",
+     "muun/libwallet/base/data/electrum/v2/mock/mock_client.go",
+     "muun/libwallet/base/data/houston/mock/mock_houston_service.go",
+     "muun/libwallet/base/data/securekv/mock/mock_secure_key_value_store.go",
+     "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/precomputed_ecmult.c",
+     "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/precomputed_ecmult_gen.c",
+     "muun/libwallet/subsystems/background_actions/internal/data/repository/mock/mock_registration_repository.go",
+     "muun/libwallet/subsystems/security_card/presentation/mock/mock_security_card.go"
+    ]
    }
   },
   "Phoenix": {
    "app": {
-    "code": 72881,
-    "chars": 1902473,
+    "code": 72987,
+    "chars": 1906647,
     "files": 517,
     "languages": {
-     "Kotlin": 12545,
-     "Swift": 60336
+     "Kotlin": 12537,
+     "Swift": 60450
     },
     "generated_excluded": []
    },
    "engine": {
-    "code": 28779,
-    "chars": 1208568,
-    "files": 144,
+    "code": 29245,
+    "chars": 1232645,
+    "files": 145,
     "languages": {
      "C/C++ Header": 527,
-     "Kotlin": 27609,
+     "Kotlin": 28075,
      "Objective-C": 3,
      "Swift": 640
     },
@@ -398,37 +419,37 @@
   },
   "Bitkit": {
    "app": {
-    "code": 133432,
-    "chars": 3961811,
-    "files": 672,
+    "code": 148483,
+    "chars": 4472509,
+    "files": 696,
     "languages": {
-     "Swift": 133432
+     "Swift": 148483
     },
     "generated_excluded": []
    },
    "engine": {
-    "code": 128923,
-    "chars": 3849857,
-    "files": 226,
+    "code": 131130,
+    "chars": 3915753,
+    "files": 229,
     "languages": {
-     "Rust": 128923
+     "Rust": 131130
     },
     "generated_excluded": []
    }
   },
   "Blixt": {
    "app": {
-    "code": 36740,
-    "chars": 957844,
-    "files": 301,
+    "code": 37873,
+    "chars": 990700,
+    "files": 335,
     "languages": {
      "C++": 47,
      "C/C++ Header": 87,
-     "JavaScript": 3768,
-     "Objective-C": 154,
-     "Objective-C++": 84,
-     "Swift": 780,
-     "TypeScript": 31820
+     "JavaScript": 4142,
+     "Objective-C": 155,
+     "Objective-C++": 166,
+     "Swift": 803,
+     "TypeScript": 32473
     },
     "generated_excluded": [
      "blixt/speedloader-turbomodule/liblnd/arm64-v8a/liblnd.h",
@@ -438,11 +459,11 @@
     ]
    },
    "engine": {
-    "code": 238947,
-    "chars": 5534092,
-    "files": 1175,
+    "code": 239985,
+    "chars": 5558491,
+    "files": 1179,
     "languages": {
-     "Go": 238947
+     "Go": 239985
     },
     "generated_excluded": [
      "lnd-blixt/graph/db/migration1/sqlc/db.go",
@@ -468,27 +489,27 @@
   },
   "Zeus": {
    "app": {
-    "code": 201664,
-    "chars": 3985042,
-    "files": 615,
+    "code": 215132,
+    "chars": 4297087,
+    "files": 666,
     "languages": {
-     "C/C++ Header": 49,
+     "C/C++ Header": 50,
      "JavaScript": 49,
-     "Objective-C": 1519,
-     "Objective-C++": 517,
-     "Swift": 4234,
-     "TypeScript": 195296
+     "Objective-C": 1554,
+     "Objective-C++": 593,
+     "Swift": 4373,
+     "TypeScript": 208513
     },
     "generated_excluded": [
      "zeus/ios/LdkNodeMobile/LDKNode.swift"
     ]
    },
    "engine": {
-    "code": 244546,
-    "chars": 5665986,
-    "files": 1191,
+    "code": 271130,
+    "chars": 6298703,
+    "files": 1308,
     "languages": {
-     "Go": 244546
+     "Go": 271130
     },
     "generated_excluded": [
      "lnd-zeus/graph/db/migration1/sqlc/db.go",
@@ -498,6 +519,7 @@
      "lnd-zeus/payments/db/migration1/sqlc/models.go",
      "lnd-zeus/payments/db/migration1/sqlc/payments.sql.go",
      "lnd-zeus/sqldb/sqlc/amp_invoices.sql.go",
+     "lnd-zeus/sqldb/sqlc/bolt12.sql.go",
      "lnd-zeus/sqldb/sqlc/chain_params.sql.go",
      "lnd-zeus/sqldb/sqlc/db.go",
      "lnd-zeus/sqldb/sqlc/graph.sql.go",
@@ -505,6 +527,7 @@
      "lnd-zeus/sqldb/sqlc/invoices.sql.go",
      "lnd-zeus/sqldb/sqlc/migration.sql.go",
      "lnd-zeus/sqldb/sqlc/models.go",
+     "lnd-zeus/sqldb/sqlc/offers.sql.go",
      "lnd-zeus/sqldb/sqlc/payments.sql.go",
      "lnd-zeus/sqldb/sqlc/querier.go",
      "lnd-zeus/tlv/internal/gen/gen_tlv_types.go",
@@ -515,45 +538,45 @@
  },
  "languages_percent": {
   "Winnow": {
-   "Lean": 99.82,
+   "Lean": 99.81,
    "Swift": 0.0,
    "Kotlin": 0.0,
    "Rust": 0.0,
    "Go": 0.0,
    "TypeScript/JS": 0.0,
-   "C family": 0.18
+   "C family": 0.19
   },
   "BlueWallet": {
    "Lean": 0.0,
-   "Swift": 6.56,
+   "Swift": 7.08,
    "Kotlin": 0.0,
    "Rust": 0.0,
    "Go": 0.0,
-   "TypeScript/JS": 93.24,
-   "C family": 0.2
+   "TypeScript/JS": 92.68,
+   "C family": 0.23
   },
   "Green": {
    "Lean": 0.0,
-   "Swift": 67.57,
+   "Swift": 67.86,
    "Kotlin": 0.0,
-   "Rust": 9.43,
+   "Rust": 9.36,
    "Go": 0.0,
    "TypeScript/JS": 0.0,
-   "C family": 23.0
+   "C family": 22.78
   },
   "Muun": {
    "Lean": 0.0,
-   "Swift": 66.75,
+   "Swift": 53.86,
    "Kotlin": 0.0,
-   "Rust": 0.13,
-   "Go": 33.11,
+   "Rust": 0.1,
+   "Go": 36.11,
    "TypeScript/JS": 0.0,
-   "C family": 0.01
+   "C family": 9.92
   },
   "Phoenix": {
    "Lean": 0.0,
-   "Swift": 59.98,
-   "Kotlin": 39.5,
+   "Swift": 59.76,
+   "Kotlin": 39.73,
    "Rust": 0.0,
    "Go": 0.0,
    "TypeScript/JS": 0.0,
@@ -561,44 +584,44 @@
   },
   "Bitkit": {
    "Lean": 0.0,
-   "Swift": 50.86,
+   "Swift": 53.1,
    "Kotlin": 0.0,
-   "Rust": 49.14,
+   "Rust": 46.9,
    "Go": 0.0,
    "TypeScript/JS": 0.0,
    "C family": 0.0
   },
   "Blixt": {
    "Lean": 0.0,
-   "Swift": 0.28,
+   "Swift": 0.29,
    "Kotlin": 0.0,
    "Rust": 0.0,
-   "Go": 86.67,
-   "TypeScript/JS": 12.91,
-   "C family": 0.13
+   "Go": 86.37,
+   "TypeScript/JS": 13.18,
+   "C family": 0.16
   },
   "Zeus": {
    "Lean": 0.0,
-   "Swift": 0.95,
+   "Swift": 0.9,
    "Kotlin": 0.0,
    "Rust": 0.0,
-   "Go": 54.81,
-   "TypeScript/JS": 43.78,
-   "C family": 0.47
+   "Go": 55.76,
+   "TypeScript/JS": 42.89,
+   "C family": 0.45
   }
  },
  "complexity": {
   "Winnow": {
    "app": {
-    "functions": 1483,
-    "mean_cc": 3.88,
+    "functions": 1526,
+    "mean_cc": 3.84,
     "p90_cc": 9,
     "max_cc": 51,
-    "cc_le_2": 871,
-    "cc_3_12": 516,
-    "cc_gt_12": 96,
-    "cc_gt_30": 13,
-    "files": 46,
+    "cc_le_2": 899,
+    "cc_3_12": 529,
+    "cc_gt_12": 98,
+    "cc_gt_30": 12,
+    "files": 45,
     "files_with_parse_errors": 0,
     "most_complex": [
      {
@@ -619,25 +642,25 @@
      {
       "cc": 42,
       "function": "step",
-      "at": "winnow/LeanApp/WinnowApp/Update.lean:385"
+      "at": "winnow/LeanApp/WinnowApp/Update.lean:395"
      },
      {
-      "cc": 41,
-      "function": "performShell",
-      "at": "winnow/LeanApp/WinnowApp/Main.lean:623"
+      "cc": 39,
+      "function": "Model.onSyncHost",
+      "at": "winnow/LeanApp/WinnowApp/Update.lean:126"
      }
     ]
    },
    "bitcoin": {
-    "functions": 2226,
-    "mean_cc": 3.42,
+    "functions": 2425,
+    "mean_cc": 3.3,
     "p90_cc": 8,
     "max_cc": 34,
-    "cc_le_2": 1265,
-    "cc_3_12": 884,
-    "cc_gt_12": 77,
+    "cc_le_2": 1418,
+    "cc_3_12": 929,
+    "cc_gt_12": 78,
     "cc_gt_30": 5,
-    "files": 108,
+    "files": 116,
     "files_with_parse_errors": 0,
     "most_complex": [
      {
@@ -663,41 +686,41 @@
      {
       "cc": 31,
       "function": "handleInbound",
-      "at": "winnow/Lean/Winnow/IO/Transport.lean:284"
+      "at": "winnow/Lean/Winnow/IO/Transport.lean:341"
      }
     ]
    },
    "all": {
-    "functions": 3709,
-    "mean_cc": 3.6,
+    "functions": 3951,
+    "mean_cc": 3.51,
     "p90_cc": 8,
     "max_cc": 51,
-    "cc_le_2": 2136,
-    "cc_3_12": 1400,
-    "cc_gt_12": 173,
-    "cc_gt_30": 18
+    "cc_le_2": 2317,
+    "cc_3_12": 1458,
+    "cc_gt_12": 176,
+    "cc_gt_30": 17
    }
   },
   "BlueWallet": {
    "app": {
-    "functions": 1903,
+    "functions": 1938,
     "mean_cc": 5.33,
     "p90_cc": 10,
-    "max_cc": 264,
-    "cc_le_2": 1083,
-    "cc_3_12": 671,
-    "cc_gt_12": 149,
-    "cc_gt_30": 47,
-    "files": 389,
+    "max_cc": 289,
+    "cc_le_2": 1102,
+    "cc_3_12": 685,
+    "cc_gt_12": 151,
+    "cc_gt_30": 48,
+    "files": 403,
     "files_with_parse_errors": 5,
     "most_complex": [
      {
-      "cc": 264,
+      "cc": 289,
       "function": "(arrow_function)",
-      "at": "bluewallet/screen/transactions/TransactionStatus.tsx:186"
+      "at": "bluewallet/screen/transactions/TransactionStatus.tsx:161"
      },
      {
-      "cc": 246,
+      "cc": 235,
       "function": "(arrow_function)",
       "at": "bluewallet/screen/send/SendDetails.tsx:81"
      },
@@ -707,7 +730,7 @@
       "at": "bluewallet/screen/wallets/WalletDetails.tsx:77"
      },
      {
-      "cc": 133,
+      "cc": 131,
       "function": "(arrow_function)",
       "at": "bluewallet/screen/settings/ElectrumSettings.tsx:45"
      },
@@ -719,36 +742,36 @@
     ]
    },
    "all": {
-    "functions": 1903,
+    "functions": 1938,
     "mean_cc": 5.33,
     "p90_cc": 10,
-    "max_cc": 264,
-    "cc_le_2": 1083,
-    "cc_3_12": 671,
-    "cc_gt_12": 149,
-    "cc_gt_30": 47
+    "max_cc": 289,
+    "cc_le_2": 1102,
+    "cc_3_12": 685,
+    "cc_gt_12": 151,
+    "cc_gt_30": 48
    }
   },
   "Green": {
    "app": {
-    "functions": 6905,
-    "mean_cc": 2.19,
+    "functions": 6960,
+    "mean_cc": 2.2,
     "p90_cc": 4,
     "max_cc": 45,
-    "cc_le_2": 5351,
-    "cc_3_12": 1469,
-    "cc_gt_12": 85,
+    "cc_le_2": 5368,
+    "cc_3_12": 1505,
+    "cc_gt_12": 87,
     "cc_gt_30": 7,
-    "files": 674,
-    "files_with_parse_errors": 34,
+    "files": 680,
+    "files_with_parse_errors": 35,
     "most_complex": [
      {
       "cc": 45,
       "function": "validateTransaction",
-      "at": "green/gaios/Sendflow/ViewModels/SendAmountViewModelLegacy.swift:351"
+      "at": "green/gaios/Sendflow/ViewModels/SendAmountViewModelLegacy.swift:352"
      },
      {
-      "cc": 41,
+      "cc": 42,
       "function": "description",
       "at": "green/gaios/Extensions/Error.swift:11"
      },
@@ -763,35 +786,35 @@
       "at": "green/gaios/Survey/SurveyViewController.swift:53"
      },
      {
-      "cc": 37,
+      "cc": 38,
       "function": "configure",
-      "at": "green/gaios/WalletTabBar/Tabs/Cells/AlertCardCell/AlertCardCell.swift:67"
+      "at": "green/gaios/WalletTabBar/Tabs/Cells/AlertCardCell/AlertCardCell.swift:68"
      }
     ]
    },
    "all": {
-    "functions": 6905,
-    "mean_cc": 2.19,
+    "functions": 6960,
+    "mean_cc": 2.2,
     "p90_cc": 4,
     "max_cc": 45,
-    "cc_le_2": 5351,
-    "cc_3_12": 1469,
-    "cc_gt_12": 85,
+    "cc_le_2": 5368,
+    "cc_3_12": 1505,
+    "cc_gt_12": 87,
     "cc_gt_30": 7
    }
   },
   "Muun": {
    "app": {
-    "functions": 5094,
-    "mean_cc": 1.63,
+    "functions": 5267,
+    "mean_cc": 1.65,
     "p90_cc": 3,
     "max_cc": 22,
-    "cc_le_2": 4419,
-    "cc_3_12": 656,
+    "cc_le_2": 4533,
+    "cc_3_12": 715,
     "cc_gt_12": 19,
     "cc_gt_30": 0,
-    "files": 682,
-    "files_with_parse_errors": 20,
+    "files": 708,
+    "files_with_parse_errors": 21,
     "most_complex": [
      {
       "cc": 22,
@@ -821,63 +844,63 @@
     ]
    },
    "bitcoin": {
-    "functions": 1478,
-    "mean_cc": 2.77,
-    "p90_cc": 6,
+    "functions": 2720,
+    "mean_cc": 2.58,
+    "p90_cc": 5,
     "max_cc": 26,
-    "cc_le_2": 974,
-    "cc_3_12": 471,
-    "cc_gt_12": 33,
+    "cc_le_2": 1865,
+    "cc_3_12": 812,
+    "cc_gt_12": 43,
     "cc_gt_30": 0,
-    "files": 301,
-    "files_with_parse_errors": 0,
+    "files": 516,
+    "files_with_parse_errors": 31,
     "most_complex": [
      {
       "cc": 26,
       "function": "do",
-      "at": "muun/libwallet/service/client.go:70"
+      "at": "muun/libwallet/base/data/houston/client.go:71"
+     },
+     {
+      "cc": 25,
+      "function": "secp256k1_ecmult_strauss_wnaf",
+      "at": "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/ecmult_impl.h:252"
      },
      {
       "cc": 25,
       "function": "GetPaymentURI",
-      "at": "muun/libwallet/address.go:52"
+      "at": "muun/libwallet/legacy/address.go:53"
      },
      {
-      "cc": 24,
-      "function": "resolveOutpoints",
-      "at": "muun/libwallet/domain/action/lightning/external_tx_checker.go:81"
+      "cc": 23,
+      "function": "secp256k1_scalar_mul_shift_var",
+      "at": "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/scalar_8x32_impl.h:790"
      },
      {
-      "cc": 21,
-      "function": "SignInput",
-      "at": "muun/libwallet/incoming_swap.go:340"
-     },
-     {
-      "cc": 21,
-      "function": "Verify",
-      "at": "muun/libwallet/partiallysignedtransaction.go:320"
+      "cc": 22,
+      "function": "toAttribute",
+      "at": "muun/libwallet/platform/observability/tracing/attrs.go:18"
      }
     ]
    },
    "all": {
-    "functions": 6572,
-    "mean_cc": 1.89,
+    "functions": 7987,
+    "mean_cc": 1.96,
     "p90_cc": 4,
     "max_cc": 26,
-    "cc_le_2": 5393,
-    "cc_3_12": 1127,
-    "cc_gt_12": 52,
+    "cc_le_2": 6398,
+    "cc_3_12": 1527,
+    "cc_gt_12": 62,
     "cc_gt_30": 0
    }
   },
   "Phoenix": {
    "app": {
-    "functions": 4703,
-    "mean_cc": 2.52,
+    "functions": 4707,
+    "mean_cc": 2.53,
     "p90_cc": 5,
     "max_cc": 155,
     "cc_le_2": 3414,
-    "cc_3_12": 1212,
+    "cc_3_12": 1216,
     "cc_gt_12": 77,
     "cc_gt_30": 9,
     "files": 518,
@@ -911,84 +934,84 @@
     ]
    },
    "all": {
-    "functions": 4703,
-    "mean_cc": 2.52,
+    "functions": 4707,
+    "mean_cc": 2.53,
     "p90_cc": 5,
     "max_cc": 155,
     "cc_le_2": 3414,
-    "cc_3_12": 1212,
+    "cc_3_12": 1216,
     "cc_gt_12": 77,
     "cc_gt_30": 9
    }
   },
   "Bitkit": {
    "app": {
-    "functions": 8308,
-    "mean_cc": 3.26,
+    "functions": 9439,
+    "mean_cc": 3.32,
     "p90_cc": 6,
-    "max_cc": 130,
-    "cc_le_2": 4886,
-    "cc_3_12": 3218,
-    "cc_gt_12": 204,
-    "cc_gt_30": 32,
-    "files": 672,
-    "files_with_parse_errors": 12,
+    "max_cc": 129,
+    "cc_le_2": 5475,
+    "cc_3_12": 3722,
+    "cc_gt_12": 242,
+    "cc_gt_30": 40,
+    "files": 696,
+    "files_with_parse_errors": 14,
     "most_complex": [
      {
-      "cc": 130,
+      "cc": 129,
       "function": "(computed_property)",
-      "at": "bitkit/Bitkit/MainNavView.swift:508"
+      "at": "bitkit/Bitkit/MainNavView.swift:518"
      },
      {
-      "cc": 89,
+      "cc": 97,
       "function": "handleScannedData",
-      "at": "bitkit/Bitkit/ViewModels/AppViewModel.swift:836"
+      "at": "bitkit/Bitkit/ViewModels/AppViewModel.swift:953"
+     },
+     {
+      "cc": 75,
+      "function": "performPayment",
+      "at": "bitkit/Bitkit/Views/Wallets/Send/SendConfirmationView.swift:2131"
      },
      {
       "cc": 71,
       "function": "init",
-      "at": "bitkit/Bitkit/Utilities/Errors.swift:243"
+      "at": "bitkit/Bitkit/Utilities/Errors.swift:237"
      },
      {
-      "cc": 70,
-      "function": "performPayment",
-      "at": "bitkit/Bitkit/Views/Wallets/Send/SendConfirmationView.swift:1911"
-     },
-     {
-      "cc": 56,
-      "function": "reconcile",
-      "at": "bitkit/Bitkit/Services/PaykitUsdtPaymentService.swift:437"
+      "cc": 69,
+      "function": "signAndBroadcast",
+      "at": "bitkit/Bitkit/ViewModels/HwFundingSigner.swift:588"
      }
     ]
    },
    "all": {
-    "functions": 8308,
-    "mean_cc": 3.26,
+    "functions": 9439,
+    "mean_cc": 3.32,
     "p90_cc": 6,
-    "max_cc": 130,
-    "cc_le_2": 4886,
-    "cc_3_12": 3218,
-    "cc_gt_12": 204,
-    "cc_gt_30": 32
+    "max_cc": 129,
+    "cc_le_2": 5475,
+    "cc_3_12": 3722,
+    "cc_gt_12": 242,
+    "cc_gt_30": 40
    }
   },
   "Blixt": {
    "app": {
-    "functions": 1067,
-    "mean_cc": 3.59,
+    "functions": 1142,
+    "mean_cc": 3.56,
     "p90_cc": 7,
-    "max_cc": 139,
-    "cc_le_2": 788,
-    "cc_3_12": 221,
-    "cc_gt_12": 58,
-    "cc_gt_30": 19,
-    "files": 301,
-    "files_with_parse_errors": 11,
+    "max_cc": 152,
+    "cc_le_2": 847,
+    "cc_3_12": 233,
+    "cc_gt_12": 62,
+    "cc_gt_30": 20,
+    "files": 335,
+    "files_with_parse_errors": 12,
     "most_complex": [
      {
-      "cc": 139,
+      "cc": 152,
       "function": "Settings",
-      "at": "blixt/src/windows/Settings/Settings.tsx:75"
+      "at": "blixt/src/windows/Settings/Settings.tsx:77"
      },
      {
       "cc": 62,
@@ -998,99 +1021,99 @@
      {
       "cc": 62,
       "function": "PaymentCard",
-      "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:36"
+      "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:35"
      },
      {
       "cc": 61,
       "function": "(arrow_function)",
-      "at": "blixt/src/state/index.ts:201"
+      "at": "blixt/src/state/index.ts:202"
      },
      {
-      "cc": 57,
+      "cc": 60,
       "function": "PowerUserTools",
       "at": "blixt/src/windows/Settings/PowerUserTools.tsx:68"
      }
     ]
    },
    "all": {
-    "functions": 1067,
-    "mean_cc": 3.59,
+    "functions": 1142,
+    "mean_cc": 3.56,
     "p90_cc": 7,
-    "max_cc": 139,
-    "cc_le_2": 788,
-    "cc_3_12": 221,
-    "cc_gt_12": 58,
-    "cc_gt_30": 19
+    "max_cc": 152,
+    "cc_le_2": 847,
+    "cc_3_12": 233,
+    "cc_gt_12": 62,
+    "cc_gt_30": 20
    }
   },
   "Zeus": {
    "app": {
-    "functions": 5359,
-    "mean_cc": 4.73,
+    "functions": 5884,
+    "mean_cc": 4.71,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3016,
-    "cc_3_12": 1951,
-    "cc_gt_12": 392,
-    "cc_gt_30": 82,
-    "files": 616,
-    "files_with_parse_errors": 13,
+    "cc_le_2": 3280,
+    "cc_3_12": 2191,
+    "cc_gt_12": 413,
+    "cc_gt_30": 89,
+    "files": 667,
+    "files_with_parse_errors": 14,
     "most_complex": [
      {
       "cc": 246,
       "function": "render",
-      "at": "zeus/views/Receive.tsx:1142"
+      "at": "zeus/views/Receive.tsx:1144"
      },
      {
-      "cc": 226,
+      "cc": 227,
       "function": "render",
-      "at": "zeus/views/Settings/WalletConfiguration.tsx:1568"
+      "at": "zeus/views/Settings/WalletConfiguration.tsx:1715"
      },
      {
-      "cc": 181,
+      "cc": 191,
       "function": "fetchDataCore",
-      "at": "zeus/views/Wallet/Wallet.tsx:612"
+      "at": "zeus/views/Wallet/Wallet.tsx:699"
      },
      {
-      "cc": 168,
+      "cc": 187,
       "function": "(arrow_function)",
-      "at": "zeus/utils/handleAnything.ts:382"
+      "at": "zeus/utils/handleAnything.ts:384"
      },
      {
-      "cc": 148,
+      "cc": 146,
       "function": "render",
-      "at": "zeus/views/Settings/SeedRecovery.tsx:505"
+      "at": "zeus/views/Settings/SeedRecovery.tsx:526"
      }
     ]
    },
    "all": {
-    "functions": 5359,
-    "mean_cc": 4.73,
+    "functions": 5884,
+    "mean_cc": 4.71,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3016,
-    "cc_3_12": 1951,
-    "cc_gt_12": 392,
-    "cc_gt_30": 82
+    "cc_le_2": 3280,
+    "cc_3_12": 2191,
+    "cc_gt_12": 413,
+    "cc_gt_30": 89
    }
   }
  },
  "tests": {
   "Winnow": {
-   "code": 20360,
+   "code": 24283,
    "files": 36,
    "languages": {
-    "Lean": 20360
+    "Lean": 24283
    },
    "generated_excluded": []
   },
   "BlueWallet": {
-   "code": 24444,
-   "files": 131,
+   "code": 29785,
+   "files": 169,
    "languages": {
-    "JavaScript": 10879,
-    "Swift": 46,
-    "TypeScript": 13519
+    "JavaScript": 11187,
+    "Swift": 278,
+    "TypeScript": 18320
    },
    "generated_excluded": []
   },
@@ -1103,46 +1126,48 @@
    "generated_excluded": []
   },
   "Muun": {
-   "code": 32814,
-   "files": 255,
+   "code": 49749,
+   "files": 352,
    "languages": {
-    "Go": 26418,
-    "Swift": 6396
+    "Go": 41732,
+    "Swift": 8017
    },
    "generated_excluded": []
   },
   "Phoenix": {
-   "code": 2970,
+   "code": 2971,
    "files": 20,
    "languages": {
-    "Kotlin": 2776,
+    "Kotlin": 2777,
     "Swift": 194
    },
    "generated_excluded": []
   },
   "Bitkit": {
-   "code": 95891,
-   "files": 260,
+   "code": 122588,
+   "files": 311,
    "languages": {
-    "Swift": 95891
+    "Swift": 122588
    },
    "generated_excluded": []
   },
   "Blixt": {
-   "code": 53,
-   "files": 1,
+   "code": 294,
+   "files": 5,
    "languages": {
-    "Objective-C": 53
+    "Objective-C": 53,
+    "Objective-C++": 157,
+    "Swift": 84
    },
    "generated_excluded": []
   },
   "Zeus": {
-   "code": 134012,
-   "files": 356,
+   "code": 182570,
+   "files": 445,
    "languages": {
-    "JavaScript": 1016,
+    "JavaScript": 1018,
     "Objective-C": 47,
-    "TypeScript": 132949
+    "TypeScript": 181505
    },
    "generated_excluded": []
   }
@@ -1210,12 +1235,14 @@
     "events",
     "lottie-react-native",
     "pako",
+    "patch-package",
     "prop-types",
     "qr",
     "react",
     "react-localization",
     "react-native",
     "react-native-background-fetch",
+    "react-native-background-fetch-catalyst",
     "react-native-biometrics",
     "react-native-blue-crypto",
     "react-native-camera-kit-no-google",
@@ -1340,7 +1367,7 @@
     "@bugsnag/safe-json-stringify@6.1.0",
     "@bugsnag/source-maps@2.3.3",
     "@colors/colors@1.6.0",
-    "@dabh/diagnostics@2.0.3",
+    "@dabh/diagnostics@2.0.9",
     "@egjs/hammerjs@2.0.17",
     "@flatten-js/interval-tree@1.1.3",
     "@hapi/hoek@9.3.0",
@@ -1371,7 +1398,7 @@
     "@nodelib/fs.stat@2.0.5",
     "@nodelib/fs.walk@1.2.8",
     "@react-native-async-storage/async-storage@2.2.0",
-    "@react-native-clipboard/clipboard@1.16.3",
+    "@react-native-clipboard/clipboard@1.17.2",
     "@react-native-community/cli-clean@20.2.0",
     "@react-native-community/cli-config-android@20.2.0",
     "@react-native-community/cli-config-apple@20.2.0",
@@ -1384,7 +1411,7 @@
     "@react-native-community/cli-tools@20.2.0",
     "@react-native-community/cli-types@20.2.0",
     "@react-native-community/cli@20.2.0",
-    "@react-native-documents/picker@12.0.3",
+    "@react-native-documents/picker@12.1.0",
     "@react-native-vector-icons/common@13.0.4",
     "@react-native-vector-icons/entypo@13.1.5",
     "@react-native-vector-icons/fontawesome6@13.1.5",
@@ -1392,27 +1419,27 @@
     "@react-native-vector-icons/ionicons@13.1.5",
     "@react-native-vector-icons/material-design-icons@13.1.5",
     "@react-native-vector-icons/material-icons@13.1.5",
-    "@react-native/asset-utils@0.88.1",
-    "@react-native/babel-plugin-codegen@0.88.1",
-    "@react-native/babel-preset@0.88.1",
-    "@react-native/codegen@0.88.1",
-    "@react-native/community-cli-plugin@0.88.1",
-    "@react-native/debugger-frontend@0.88.1",
-    "@react-native/debugger-shell@0.88.1",
-    "@react-native/dev-middleware@0.88.1",
-    "@react-native/gradle-plugin@0.88.1",
-    "@react-native/js-polyfills@0.88.1",
-    "@react-native/metro-babel-transformer@0.88.1",
-    "@react-native/metro-config@0.88.1",
-    "@react-native/normalize-colors@0.88.1",
-    "@react-native/virtualized-lists@0.88.1",
-    "@react-navigation/core@7.24.0",
-    "@react-navigation/devtools@7.1.17",
-    "@react-navigation/drawer@7.14.4",
-    "@react-navigation/elements@2.9.45",
+    "@react-native/asset-utils@0.88.2",
+    "@react-native/babel-plugin-codegen@0.88.2",
+    "@react-native/babel-preset@0.88.2",
+    "@react-native/codegen@0.88.2",
+    "@react-native/community-cli-plugin@0.88.2",
+    "@react-native/debugger-frontend@0.88.2",
+    "@react-native/debugger-shell@0.88.2",
+    "@react-native/dev-middleware@0.88.2",
+    "@react-native/gradle-plugin@0.88.2",
+    "@react-native/js-polyfills@0.88.2",
+    "@react-native/metro-babel-transformer@0.88.2",
+    "@react-native/metro-config@0.88.2",
+    "@react-native/normalize-colors@0.88.2",
+    "@react-native/virtualized-lists@0.88.2",
+    "@react-navigation/core@7.25.0",
+    "@react-navigation/devtools@7.1.18",
+    "@react-navigation/drawer@7.14.5",
+    "@react-navigation/elements@2.9.46",
     "@react-navigation/native-stack@7.17.10",
-    "@react-navigation/native@7.5.1",
-    "@react-navigation/routers@7.6.5",
+    "@react-navigation/native@7.5.2",
+    "@react-navigation/routers@7.6.6",
     "@realm/fetch@0.1.1",
     "@scure/base@1.1.1",
     "@scure/base@1.2.6",
@@ -1426,8 +1453,9 @@
     "@sideway/formula@3.0.1",
     "@sideway/pinpoint@2.0.0",
     "@sinclair/typebox@0.27.8",
+    "@so-ric/colorspace@1.1.6",
     "@spsina/bip47@1.0.1",
-    "@transistorsoft/background-fetch-types@1.0.0",
+    "@transistorsoft/background-fetch-types@1.0.1",
     "@types/bn.js@4.11.6",
     "@types/hammerjs@2.0.46",
     "@types/istanbul-lib-coverage@2.0.6",
@@ -1445,6 +1473,7 @@
     "@wix-pilot/core@3.4.2",
     "@wix-pilot/detox@1.0.13",
     "@xmldom/xmldom@0.9.12",
+    "@yarnpkg/lockfile@1.1.0",
     "accepts@1.3.8",
     "accepts@2.0.0",
     "acorn@8.15.0",
@@ -1561,13 +1590,15 @@
     "coinselect@3.1.13",
     "color-convert@1.9.3",
     "color-convert@2.0.1",
+    "color-convert@3.1.3",
     "color-name@1.1.3",
     "color-name@1.1.4",
+    "color-name@2.1.1",
     "color-string@1.9.1",
-    "color@3.2.1",
+    "color-string@2.1.4",
     "color@4.2.3",
+    "color@5.0.3",
     "colorette@1.4.0",
-    "colorspace@1.1.4",
     "combined-stream@1.0.8",
     "command-exists@1.2.9",
     "command-line-args@5.2.1",
@@ -1613,7 +1644,7 @@
     "depd@2.0.0",
     "des.js@1.1.0",
     "destroy@1.2.0",
-    "detect-libc@2.0.3",
+    "detect-libc@2.1.2",
     "detox@20.51.4",
     "diffie-hellman@5.0.3",
     "dom-serializer@2.0.0",
@@ -1680,6 +1711,7 @@
     "find-up@4.1.0",
     "find-up@5.0.0",
     "find-up@8.0.0",
+    "find-yarn-workspace-root@2.0.0",
     "flat@5.0.2",
     "flow-enums-runtime@0.0.6",
     "flow-estree@0.327.0",
@@ -1691,6 +1723,7 @@
     "form-data@3.0.5",
     "fresh@0.5.2",
     "fs-constants@1.0.0",
+    "fs-extra@10.1.0",
     "fs-extra@11.3.6",
     "fs-extra@8.1.0",
     "fs.realpath@1.0.0",
@@ -1774,9 +1807,13 @@
     "json-cycle@1.5.0",
     "json-parse-even-better-errors@2.3.1",
     "json-schema-traverse@1.0.0",
+    "json-stable-stringify@1.3.0",
     "json5@2.2.3",
     "jsonfile@4.0.0",
+    "jsonfile@6.2.0",
     "jsonfile@6.2.1",
+    "jsonify@0.0.1",
+    "klaw-sync@6.0.0",
     "kleur@3.0.3",
     "kuler@2.0.0",
     "launch-editor@2.14.2",
@@ -1797,7 +1834,7 @@
     "logform@2.7.0",
     "logkitty@0.7.1",
     "loose-envify@1.4.0",
-    "lottie-react-native@7.5.0",
+    "lottie-react-native@7.5.1",
     "lru-cache@5.1.1",
     "math-intrinsics@1.1.0",
     "md5.js@1.3.5",
@@ -1879,6 +1916,7 @@
     "one-time@1.0.0",
     "onetime@5.1.2",
     "open@6.4.0",
+    "open@7.4.2",
     "open@8.4.2",
     "ora@5.4.1",
     "p-limit@2.3.0",
@@ -1893,6 +1931,7 @@
     "parse-asn1@5.1.10",
     "parse-json@5.2.0",
     "parseurl@1.3.3",
+    "patch-package@8.0.1",
     "path-browserify@1.0.1",
     "path-exists@4.0.0",
     "path-expression-matcher@1.6.2",
@@ -1931,7 +1970,8 @@
     "react-is@18.3.1",
     "react-is@19.3.1",
     "react-localization@1.0.19",
-    "react-native-background-fetch@4.4.2",
+    "react-native-background-fetch-catalyst@4.4.2",
+    "react-native-background-fetch@4.5.0",
     "react-native-biometrics@3.0.1",
     "react-native-blue-crypto@1.0.0",
     "react-native-camera-kit-no-google@18.0.1",
@@ -1940,7 +1980,7 @@
     "react-native-default-preference@1.5.1",
     "react-native-device-info@14.1.1",
     "react-native-draggable-flatlist@4.0.3",
-    "react-native-drawer-layout@4.2.12",
+    "react-native-drawer-layout@4.2.13",
     "react-native-fs@2.20.0",
     "react-native-gesture-handler@2.33.1",
     "react-native-get-random-values@1.11.0",
@@ -1950,19 +1990,19 @@
     "react-native-is-edge-to-edge@1.3.1",
     "react-native-keychain@10.0.0",
     "react-native-linear-gradient@2.8.3",
-    "react-native-localize@3.7.2",
+    "react-native-localize@3.8.0",
     "react-native-notifications@5.2.2",
-    "react-native-permissions@5.6.3",
+    "react-native-permissions@5.7.0",
     "react-native-prompt-android@1.0.0",
     "react-native-reanimated@4.7.1",
-    "react-native-safe-area-context@5.10.1",
-    "react-native-screens@4.30.0",
+    "react-native-safe-area-context@5.11.1",
+    "react-native-screens@4.31.0",
     "react-native-secure-key-store@2.0.10",
     "react-native-share@12.2.6",
-    "react-native-svg@15.16.0",
+    "react-native-svg@15.16.2",
     "react-native-tcp-socket@6.4.3",
     "react-native-worklets@0.13.0",
-    "react-native@0.88.1",
+    "react-native@0.88.2",
     "react-refresh@0.14.2",
     "react@19.3.0",
     "read-pkg-up@7.0.1",
@@ -1996,7 +2036,7 @@
     "safe-regex-test@1.1.0",
     "safe-stable-stringify@2.5.0",
     "safer-buffer@2.1.2",
-    "sanitize-filename@1.6.3",
+    "sanitize-filename@1.6.4",
     "scheduler@0.28.0",
     "scryptsy@2.1.0",
     "secp256k1@3.8.1",
@@ -2006,6 +2046,7 @@
     "semver@7.7.1",
     "semver@7.7.4",
     "semver@7.8.5",
+    "semver@7.8.6",
     "send@0.19.2",
     "serialize-error@2.1.0",
     "serialize-error@8.1.0",
@@ -2028,6 +2069,7 @@
     "simple-get@4.0.1",
     "simple-swizzle@0.2.2",
     "sisteransi@1.0.5",
+    "slash@2.0.0",
     "slice-ansi@2.1.0",
     "slip39@0.1.9",
     "source-map-support@0.5.21",
@@ -2041,7 +2083,7 @@
     "stack-trace@0.0.10",
     "stackframe@1.3.4",
     "stacktrace-parser@0.1.11",
-    "standard-navigation@0.0.8",
+    "standard-navigation@0.0.9",
     "statuses@1.5.0",
     "statuses@2.0.2",
     "stream-browserify@3.0.0",
@@ -2104,7 +2146,7 @@
     "update-browserslist-db@1.3.4",
     "url@0.11.4",
     "use-latest-callback@0.2.6",
-    "use-sync-external-store@1.6.0",
+    "use-sync-external-store@1.7.0",
     "utf8-byte-length@1.0.5",
     "utf8@3.0.0",
     "util-deprecate@1.0.2",
@@ -2128,7 +2170,7 @@
     "wif@2.0.6",
     "wif@5.0.0",
     "winston-transport@4.9.0",
-    "winston@3.17.0",
+    "winston@3.19.0",
     "wordwrapjs@4.0.1",
     "wrap-ansi@6.2.0",
     "wrap-ansi@7.0.0",
@@ -2137,6 +2179,7 @@
     "ws@6.2.6",
     "ws@7.5.11",
     "ws@7.5.13",
+    "ws@7.5.15",
     "ws@8.21.3",
     "xml-naming@0.3.0",
     "xmlbuilder@15.1.1",
@@ -2156,20 +2199,18 @@
     "CocoaAsyncSocket",
     "lottie-ios"
    ],
-   "pods_from_npm_and_react_native": 106,
-   "total": 899
+   "pods_from_npm_and_react_native": 107,
+   "total": 915
   },
   "Green": {
    "spm": [
     "abseil-cpp-binary@1.2024072200.0",
     "app-check@11.2.0",
-    "asyncbluetooth@1.9.0",
+    "asyncbluetooth@6.2.2",
     "charts@5.1.0",
-    "commonui_sdk_ios@8.0.0",
-    "core_sdk_ios@4.0.0",
     "countly-sdk-ios@23.6.1-ave",
     "firebase-ios-sdk@11.10.0",
-    "gl-sdk-swift@0.2.1",
+    "gl-sdk-swift@0.5.1",
     "googleappmeasurement@11.10.0",
     "googledatatransport@10.1.0",
     "googleutilities@8.1.0",
@@ -2177,17 +2218,11 @@
     "gtm-session-fetcher@3.5.0",
     "interop-ios-for-google-sdks@101.0.0",
     "leveldb@1.22.5",
-    "lwk-swift@0.19.1",
-    "messaging_sdk_ios@5.0.0",
-    "messagingapi_sdk_ios@5.0.0",
+    "lwk-swift@0.20.0",
     "nanopb@2.30910.0",
     "promises@2.4.0",
     "rive-ios@3.1.10",
     "screenshield@1.2.2",
-    "sdkconfigurations_sdk_ios@3.0.0",
-    "semaphore@0.0.8",
-    "support_providers_sdk_ios@7.0.0",
-    "support_sdk_ios@7.0.0",
     "swift-async-algorithms@1.1.2",
     "swift-collections@1.3.0",
     "swift-protobuf@1.26.0",
@@ -2325,7 +2360,7 @@
    "rust_per_library": {
     "gdk": 126
    },
-   "total": 157
+   "total": 149
   },
   "Muun": {
    "go": [
@@ -2347,6 +2382,7 @@
     "github.com/btcsuite/go-socks@v0.0.0-20170105172521-4720035b7bfd",
     "github.com/btcsuite/websocket@v0.0.0-20150119174127-31079b680792",
     "github.com/cenkalti/backoff/v4@v4.3.0",
+    "github.com/cespare/xxhash/v2@v2.3.0",
     "github.com/containerd/continuity@v0.3.0",
     "github.com/davecgh/go-spew@v1.1.1",
     "github.com/decred/dcrd/crypto/blake256@v1.0.1",
@@ -2358,11 +2394,16 @@
     "github.com/docker/go-units@v0.5.0",
     "github.com/dustin/go-humanize@v1.0.1",
     "github.com/fiatjaf/go-lnurl@v1.13.1",
+    "github.com/fxamacker/cbor/v2@v2.7.0",
     "github.com/go-errors/errors@v1.5.1",
+    "github.com/go-logr/logr@v1.4.3",
+    "github.com/go-logr/stdr@v1.2.2",
     "github.com/gogo/protobuf@v1.3.2",
     "github.com/golang-migrate/migrate/v4@v4.17.0",
     "github.com/google/shlex@v0.0.0-20191202100458-e7afc7fbc510",
     "github.com/google/uuid@v1.6.0",
+    "github.com/grpc-ecosystem/go-grpc-middleware@v1.3.0",
+    "github.com/grpc-ecosystem/grpc-gateway/v2@v2.20.0",
     "github.com/hashicorp/errwrap@v1.1.0",
     "github.com/hashicorp/go-multierror@v1.1.1",
     "github.com/hhrutter/lzw@v0.0.0-20190829144645-6f07a24e8650",
@@ -2420,18 +2461,34 @@
     "github.com/tidwall/gjson@v1.9.3",
     "github.com/tidwall/match@v1.1.1",
     "github.com/tidwall/pretty@v1.2.0",
+    "github.com/x448/float16@v0.8.4",
     "github.com/xeipuuv/gojsonpointer@v0.0.0-20180127040702-4e3ac2762d5f",
     "github.com/xeipuuv/gojsonreference@v0.0.0-20180127040603-bd5ef7bd5415",
     "github.com/xeipuuv/gojsonschema@v1.2.0",
     "go.etcd.io/bbolt@v1.3.7",
+    "go.opentelemetry.io/auto/sdk@v1.2.1",
+    "go.opentelemetry.io/contrib/processors/baggagecopy@v0.14.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.28.0",
+    "go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.32.0",
+    "go.opentelemetry.io/otel/log@v0.17.0",
+    "go.opentelemetry.io/otel/metric@v1.41.0",
+    "go.opentelemetry.io/otel/sdk/log@v0.17.0",
+    "go.opentelemetry.io/otel/sdk@v1.41.0",
+    "go.opentelemetry.io/otel/trace@v1.41.0",
+    "go.opentelemetry.io/otel@v1.41.0",
+    "go.opentelemetry.io/proto/otlp@v1.3.1",
     "go.uber.org/atomic@v1.7.0",
-    "golang.org/x/crypto@v0.25.0",
+    "golang.org/x/crypto@v0.48.0",
     "golang.org/x/exp@v0.0.0-20240325151524-a685a6edb6d8",
     "golang.org/x/image@v0.18.0",
-    "golang.org/x/net@v0.27.0",
+    "golang.org/x/net@v0.50.0",
+    "golang.org/x/sync@v0.19.0",
     "golang.org/x/sys@v0.41.0",
     "golang.org/x/term@v0.40.0",
-    "golang.org/x/text@v0.16.0",
+    "golang.org/x/text@v0.34.0",
+    "google.golang.org/genproto/googleapis/api@v0.0.0-20240701130421-f6361c86f094",
+    "google.golang.org/genproto/googleapis/rpc@v0.0.0-20240701130421-f6361c86f094",
+    "google.golang.org/grpc@v1.64.0",
     "google.golang.org/protobuf@v1.36.3",
     "gopkg.in/gormigrate.v1@v1.6.0",
     "gopkg.in/yaml.v2@v2.4.0",
@@ -2442,37 +2499,13 @@
     "modernc.org/sqlite@v1.29.8"
    ],
    "pods": [
-    "AppAuth",
-    "Dip",
-    "Firebase",
-    "FirebaseAnalytics",
-    "FirebaseCore",
-    "FirebaseCoreExtension",
-    "FirebaseCoreInternal",
-    "FirebaseCrashlytics",
-    "FirebaseInstallations",
-    "FirebaseMessaging",
-    "FirebaseRemoteConfigInterop",
-    "FirebaseSessions",
     "GRDB.swift",
-    "GTMAppAuth",
-    "GTMSessionFetcher",
-    "GoogleAPIClientForREST",
-    "GoogleAppMeasurement",
-    "GoogleDataTransport",
-    "GoogleSignIn",
-    "GoogleUtilities",
-    "PromisesObjC",
-    "PromisesSwift",
     "RxBlocking",
     "RxGRDB",
-    "RxSwift",
-    "SwiftGen",
-    "SwiftLint",
-    "nanopb"
+    "RxSwift"
    ],
    "pods_from_npm_and_react_native": 0,
-   "total": 139
+   "total": 137
   },
   "Phoenix": {
    "spm": [
@@ -2507,8 +2540,8 @@
     "co.touchlab:sqliter-driver@1.3.3",
     "co.touchlab:stately-concurrency@2.1.0",
     "co.touchlab:stately-strict@2.1.0",
-    "fr.acinq.bitcoin:bitcoin-kmp@0.32.0",
-    "fr.acinq.secp256k1:secp256k1-kmp@0.24.0",
+    "fr.acinq.bitcoin:bitcoin-kmp@0.34.2",
+    "fr.acinq.secp256k1:secp256k1-kmp@0.26.0",
     "io.ktor:ktor-client-auth@3.4.1",
     "io.ktor:ktor-client-content-negotiation@3.4.1",
     "io.ktor:ktor-client-core@3.4.1",
@@ -2541,13 +2574,13 @@
   },
   "Bitkit": {
    "spm": [
-    "bitkit-core@0.8.0-rc15",
+    "bitkit-core@0.8.0-rc26",
     "breez-sdk-spark-swift@0.28.3",
     "lottie-ios@4.6.1",
     "paykit-rs@0.1.1-rc9",
     "swift-bigint@2.4.0",
-    "swift-secp256k1@0.24.0",
-    "vss-rust-client-ffi@0.5.26-rc2"
+    "swift-secp256k1@0.25.1",
+    "vss-rust-client-ffi@0.5.29"
    ],
    "rust": [
     "adler2 v2.0.1",
@@ -2563,11 +2596,8 @@
     "alloy-sol-macro-expander v1.7.3",
     "alloy-sol-macro-input v1.7.3",
     "alloy-sol-types v1.7.3",
-    "anstream v1.0.0",
     "anstyle v1.0.11",
     "anstyle v1.0.14",
-    "anstyle-parse v1.0.0",
-    "anstyle-query v1.1.5",
     "anyhow v1.0.102",
     "anyhow v1.0.104",
     "anyhow v1.0.98",
@@ -2604,7 +2634,6 @@
     "base64 v0.22.1",
     "base64 v0.23.1",
     "base64ct v1.8.3",
-    "base85 v2.0.0",
     "basic-toml v0.1.10",
     "bdk v0.30.2",
     "bdk-macros v0.6.0 (proc-macro)",
@@ -2621,7 +2650,6 @@
     "bip32 v0.5.3",
     "bip39 v2.2.0",
     "bip39 v2.2.2",
-    "bip85_extended v1.1.0",
     "bitcoin v0.30.2",
     "bitcoin v0.32.102",
     "bitcoin v0.32.7",
@@ -2655,8 +2683,6 @@
     "block-padding v0.3.3",
     "block2 v0.5.1",
     "block2 v0.6.2",
-    "boltz-client v0.4.1",
-    "boltz-client-macros v1.0.0 (proc-macro)",
     "bs58 v0.5.1",
     "btleplug v0.11.8",
     "byteorder v1.5.0",
@@ -2685,6 +2711,7 @@
     "ciborium-ll v0.2.2",
     "cipher v0.4.4",
     "cipher v0.5.1",
+    "cipher v0.5.2",
     "clap v4.5.41",
     "clap v4.6.0",
     "clap_builder v4.5.41",
@@ -2695,7 +2722,6 @@
     "clap_lex v1.1.0",
     "cmov v0.5.4",
     "cobs v0.3.0",
-    "colorchoice v1.0.5",
     "const-hex v1.19.3",
     "const-oid v0.10.2",
     "const-oid v0.9.6",
@@ -2742,7 +2768,6 @@
     "displaydoc v0.2.5 (proc-macro)",
     "displaydoc v0.2.7 (proc-macro)",
     "dnssec-prover v0.6.10",
-    "dnssec-prover v0.6.8",
     "document-features v0.2.12 (proc-macro)",
     "dunce v1.0.5",
     "dyn-clone v1.0.20",
@@ -2756,12 +2781,9 @@
     "electrum-client v0.18.0",
     "electrum-client v0.24.1",
     "electrum-client v0.25.0",
-    "elements v0.26.2",
     "elliptic-curve v0.13.8",
     "email_address v0.2.5",
     "enum-assoc v1.4.1 (proc-macro)",
-    "env_filter v2.0.0",
-    "env_logger v0.11.11",
     "equivalent v1.0.2",
     "errno v0.3.13",
     "errno v0.3.14",
@@ -2853,7 +2875,6 @@
     "http-body-util v0.1.5",
     "httparse v1.10.1",
     "httpdate v1.0.3",
-    "hybrid-array v0.4.10",
     "hybrid-array v0.4.15",
     "hyper v1.11.1",
     "hyper v1.8.1",
@@ -2887,6 +2908,7 @@
     "indexmap v2.14.2",
     "inout v0.1.4",
     "inout v0.2.3",
+    "inout v0.2.6",
     "instant v0.1.13",
     "ipnet v2.11.0",
     "ipnet v2.12.0",
@@ -2900,16 +2922,13 @@
     "iroh-metrics v1.0.2",
     "iroh-metrics-derive v1.0.1 (proc-macro)",
     "iroh-relay v1.4.1",
-    "is_terminal_polyfill v1.70.2",
     "itertools v0.10.5",
     "itertools v0.14.0",
     "itoa v1.0.15",
     "itoa v1.0.17",
     "itoa v1.0.18",
     "jade-client-rs v0.2.0 (https://github.com/synonymdev/jade-client-rs?rev=d46d02a#d46d02a3)",
-    "jiff v0.2.29",
     "k256 v0.13.4",
-    "keccak v0.1.6",
     "keccak v0.2.2",
     "lazy-regex v3.6.0",
     "lazy-regex-proc_macros v3.6.0 (proc-macro)",
@@ -2940,6 +2959,7 @@
     "macro-string v0.2.0",
     "mainline v5.4.0",
     "mainline v8.0.0",
+    "mainline v8.0.1",
     "memchr v2.7.5",
     "memchr v2.8.0",
     "memchr v2.8.3",
@@ -3001,6 +3021,8 @@
     "password-hash v0.5.0",
     "password-hash v0.6.1",
     "paste v1.0.15 (proc-macro)",
+    "paykit-lib v0.2.0-rc1 (https://github.com/pubky/paykit-rs?rev=7866ac549635f92470d0bf287f36a2e7b527fa23#7866ac54)",
+    "paykit-solver v0.2.0-rc1 (https://github.com/pubky/paykit-rs?rev=7866ac549635f92470d0bf287f36a2e7b527fa23#7866ac54)",
     "pbkdf2 v0.12.2",
     "pem-rfc7468 v1.0.0",
     "percent-encoding v2.3.1",
@@ -3044,11 +3066,10 @@
     "psl-types v2.0.11",
     "pubky v0.16.2",
     "pubky v0.5.4",
-    "pubky v0.6.0",
     "pubky-app-specs v0.4.3",
     "pubky-common v0.16.2",
     "pubky-common v0.5.4",
-    "pubky-common v0.6.0",
+    "pubky-dispatch-core v0.1.0 (https://github.com/pubky/pubky-dispatch?rev=009bd939bc1e9a7e20a1db794373975252b520ea#009bd939)",
     "pubky-noise v0.1.0",
     "pubky-timestamp v0.4.1",
     "publicsuffix v2.3.0",
@@ -3056,8 +3077,6 @@
     "quote v1.0.40",
     "quote v1.0.45",
     "quote v1.0.47",
-    "r2d2 v0.8.10",
-    "r2d2_sqlite v0.25.0",
     "rand v0.10.1",
     "rand v0.10.3",
     "rand v0.8.5",
@@ -3066,7 +3085,6 @@
     "rand v0.9.5",
     "rand_chacha v0.3.1",
     "rand_chacha v0.9.0",
-    "rand_core v0.10.0",
     "rand_core v0.10.1",
     "rand_core v0.6.4",
     "rand_core v0.9.5",
@@ -3108,7 +3126,6 @@
     "ryu v1.0.20",
     "ryu v1.0.23",
     "salsa20 v0.10.2",
-    "scheduled-thread-pool v0.2.7",
     "scopeguard v1.2.0",
     "scroll v0.12.0",
     "scroll_derive v0.12.1 (proc-macro)",
@@ -3119,13 +3136,9 @@
     "secp256k1 v0.29.1",
     "secp256k1 v0.30.0",
     "secp256k1 v0.31.1",
-    "secp256k1 v0.32.0-beta.2",
     "secp256k1-sys v0.10.1",
     "secp256k1-sys v0.11.0",
-    "secp256k1-sys v0.12.0",
     "secp256k1-sys v0.8.2",
-    "secp256k1-zkp v0.11.0",
-    "secp256k1-zkp-sys v0.10.1",
     "security-framework v3.7.0",
     "security-framework-sys v2.17.0",
     "seize v0.5.1",
@@ -3133,27 +3146,22 @@
     "semver v1.0.26",
     "semver v1.0.27",
     "semver v1.0.28",
-    "serde v1.0.219",
     "serde v1.0.228",
     "serde v1.0.229",
     "serde_bencode v0.2.4",
     "serde_bytes v0.11.19",
     "serde_core v1.0.228",
     "serde_core v1.0.229",
-    "serde_derive v1.0.219 (proc-macro)",
     "serde_derive v1.0.228 (proc-macro)",
     "serde_derive v1.0.229 (proc-macro)",
-    "serde_json v1.0.141",
     "serde_json v1.0.149",
-    "serde_json v1.0.151",
+    "serde_json v1.0.157",
     "serde_urlencoded v0.7.1",
     "serdect v0.4.3",
-    "sha1 v0.10.6",
     "sha1_smol v1.0.1",
     "sha2 v0.10.9",
     "sha2 v0.11.0",
     "sha2 v0.11.1",
-    "sha3 v0.10.9",
     "sha3 v0.11.0",
     "signal-hook-registry v1.4.8",
     "signature v2.2.0",
@@ -3226,14 +3234,13 @@
     "tokio v1.47.0",
     "tokio v1.50.0",
     "tokio v1.53.1",
+    "tokio-macros v2.5.0 (proc-macro)",
     "tokio-macros v2.6.1 (proc-macro)",
     "tokio-macros v2.7.2 (proc-macro)",
     "tokio-native-tls v0.3.1",
     "tokio-rustls v0.26.4",
     "tokio-rustls v0.26.5",
     "tokio-stream v0.1.18",
-    "tokio-tungstenite v0.26.2",
-    "tokio-tungstenite-wasm v0.6.1",
     "tokio-util v0.7.18",
     "tokio-util v0.7.19",
     "tokio-websockets v0.13.3",
@@ -3254,8 +3261,6 @@
     "tracing-core v0.1.36",
     "trezor-connect-rs v10.0.1",
     "try-lock v0.2.5",
-    "tungstenite v0.26.2",
-    "typenum v1.19.0",
     "typenum v1.20.1",
     "unicase v2.9.0",
     "unicode-ident v1.0.18",
@@ -3288,9 +3293,7 @@
     "ureq v2.8.0",
     "url v2.5.4",
     "url v2.5.8",
-    "utf-8 v0.7.6",
     "utf8_iter v1.0.4",
-    "utf8parse v0.2.2",
     "uuid v1.22.0",
     "uuid v1.23.0",
     "vss-client-ng v0.4.0",
@@ -3300,7 +3303,6 @@
     "webpki v0.22.4",
     "webpki-roots v0.22.6",
     "webpki-roots v0.25.4",
-    "webpki-roots v0.26.11",
     "webpki-roots v1.0.11",
     "webpki-roots v1.0.4",
     "webpki-roots v1.0.9",
@@ -3345,14 +3347,14 @@
     "zmij v1.0.21",
     "zmij v1.0.23"
    ],
-   "rust_copies": 1212,
+   "rust_copies": 1204,
    "rust_per_library": {
     "synonym-ldk-node": 196,
-    "bitkit-core": 549,
+    "bitkit-core": 538,
     "paykit-rs": 299,
-    "vss-rust-client-ffi": 168
+    "vss-rust-client-ffi": 171
    },
-   "total": 801
+   "total": 770
   },
   "Blixt": {
    "go": [
@@ -3376,7 +3378,7 @@
     "github.com/btcsuite/btcwallet/wallet/txrules@v1.2.2",
     "github.com/btcsuite/btcwallet/wallet/txsizes@v1.2.5",
     "github.com/btcsuite/btcwallet/wtxmgr@v1.5.6",
-    "github.com/btcsuite/btcwallet@v0.16.18",
+    "github.com/btcsuite/btcwallet@v0.16.19",
     "github.com/btcsuite/go-socks@v0.0.0-20170105172521-4720035b7bfd",
     "github.com/btcsuite/websocket@v0.0.0-20150119174127-31079b680792",
     "github.com/cenkalti/backoff/v4@v4.2.1",
@@ -3544,7 +3546,6 @@
     "react-native-screens",
     "react-native-status-bar-height",
     "react-native-svg",
-    "react-native-svg-path-gradient",
     "react-native-svg-web",
     "react-native-turbo-lnd",
     "react-native-turbo-sqlite",
@@ -3765,7 +3766,7 @@
     "convert-source-map@2.0.0",
     "core-js-compat@3.49.0",
     "core-js@2.6.12",
-    "craby-modules@0.1.0-rc.5",
+    "craby-modules@0.1.0-rc.8",
     "cross-fetch@3.2.0",
     "cross-spawn@7.0.6",
     "css-in-js-utils@3.1.0",
@@ -3985,7 +3986,7 @@
     "react-native-maps@1.29.0",
     "react-native-nitro-image@0.15.2",
     "react-native-nitro-modules@0.37.0",
-    "react-native-nitro-tor@0.6.0",
+    "react-native-nitro-tor@1.1.2",
     "react-native-paper@5.15.3",
     "react-native-permissions@5.6.1",
     "react-native-popup-menu@0.19.0",
@@ -3994,10 +3995,9 @@
     "react-native-safe-area-context@5.9.1",
     "react-native-screens@4.27.0",
     "react-native-status-bar-height@github:wzs/react-native-status-bar-height#5b1d68a",
-    "react-native-svg-path-gradient@0.4.0",
     "react-native-svg-web@1.0.9",
     "react-native-svg@15.15.5",
-    "react-native-turbo-lnd@0.0.22",
+    "react-native-turbo-lnd@0.0.23",
     "react-native-turbo-sqlite@0.7.0",
     "react-native-vector-icons@9.2.0",
     "react-native-vision-camera-barcode-scanner@5.2.3",
@@ -4063,7 +4063,6 @@
     "supports-color@7.2.0",
     "supports-color@8.1.1",
     "supports-preserve-symlinks-flag@1.0.0",
-    "svg-path-properties@1.3.0",
     "terser@5.46.1",
     "text-encoding@0.7.0",
     "throat@5.0.0",
@@ -4124,13 +4123,21 @@
     "AppCheckCore",
     "GTMAppAuth",
     "GTMSessionFetcher",
+    "GoogleDataTransport",
+    "GoogleMLKit",
     "GoogleSignIn",
+    "GoogleToolboxForMac",
     "GoogleUtilities",
+    "MLImage",
+    "MLKitBarcodeScanning",
+    "MLKitCommon",
+    "MLKitVision",
     "PromisesObjC",
-    "SwiftProtobuf"
+    "SwiftProtobuf",
+    "nanopb"
    ],
-   "pods_from_npm_and_react_native": 98,
-   "total": 680
+   "pods_from_npm_and_react_native": 100,
+   "total": 686
   },
   "Zeus": {
    "rust": [
@@ -4244,6 +4251,7 @@
     "fallible-streaming-iterator v0.1.9",
     "fastrand v2.5.0",
     "form_urlencoded v1.2.2",
+    "form_urlencoded v1.2.3",
     "fs-err v2.11.0",
     "futures v0.3.32",
     "futures v0.3.34",
@@ -4336,7 +4344,7 @@
     "miniscript v12.3.5",
     "mio v1.1.1",
     "mio v1.2.3",
-    "negentropy v0.5.1",
+    "negentropy v0.5.3",
     "nom v7.1.3",
     "nostr v0.44.8",
     "nostr-database v0.44.0",
@@ -4351,7 +4359,6 @@
     "num-traits v0.2.19",
     "once_cell v1.21.3",
     "once_cell v1.21.4",
-    "openssl-probe v0.2.1",
     "parking_lot v0.12.5",
     "parking_lot_core v0.9.12",
     "paste v1.0.15 (proc-macro)",
@@ -4363,7 +4370,7 @@
     "pin-utils v0.1.0",
     "plain v0.2.3",
     "possiblyrandom v0.2.1",
-    "possiblyrandom v0.2.1 (https://github.com/ZeusLN/rust-lightning?rev=4d46c5623f6e24de04cbd7c027e78fd971bdb6e8#4d46c562)",
+    "possiblyrandom v0.2.1 (https://github.com/ZeusLN/rust-lightning?rev=41dd3631eb90100927f6176978442b6ab1ee0d3c#41dd3631)",
     "potential_utf v0.1.4",
     "potential_utf v0.1.6",
     "powerfmt v0.2.0",
@@ -4393,11 +4400,10 @@
     "rustc-hash v2.1.3",
     "rustix v1.1.5",
     "rustls v0.23.37",
-    "rustls v0.23.45",
-    "rustls-native-certs v0.8.4",
+    "rustls v0.23.46",
     "rustls-pki-types v1.14.0",
     "rustls-pki-types v1.15.1",
-    "rustls-webpki v0.103.15",
+    "rustls-webpki v0.103.16",
     "rustls-webpki v0.103.9",
     "rustversion v1.0.23 (proc-macro)",
     "ryu v1.0.23",
@@ -4417,7 +4423,7 @@
     "serde_derive v1.0.228 (proc-macro)",
     "serde_derive v1.0.229 (proc-macro)",
     "serde_json v1.0.149",
-    "serde_json v1.0.151",
+    "serde_json v1.0.157",
     "serde_spanned v1.1.1",
     "serde_urlencoded v0.7.1",
     "serde_with v3.24.0",
@@ -4511,6 +4517,7 @@
     "untrusted v0.9.0",
     "ur v0.5.2",
     "url v2.5.8",
+    "url v2.5.9",
     "utf-8 v0.7.6",
     "utf8_iter v1.0.4",
     "uuid v1.26.1",
@@ -4547,71 +4554,71 @@
     "zmij v1.0.21",
     "zmij v1.0.23"
    ],
-   "rust_copies": 469,
+   "rust_copies": 467,
    "rust_per_library": {
     "zeus-ldk-node": 200,
-    "cdk": 269
+    "cdk": 267
    },
    "go": [
-    "dario.cat/mergo@v1.0.1",
-    "github.com/BoltzExchange/boltz-client/v2@v2.9.0",
+    "dario.cat/mergo@v1.0.2",
     "github.com/NebulousLabs/fastrand@v0.0.0-20181203155948-6fb6489aac4e",
     "github.com/NebulousLabs/go-upnp@v0.0.0-20180202185039-29b680b06c82",
     "github.com/Nvveen/Gotty@v0.0.0-20120604004816-cd527374f1e5",
     "github.com/Yawning/aez@v0.0.0-20211027044916-e49e68abd344",
-    "github.com/ZeusLN/btcwallet@v0.16.19-15-zeus",
-    "github.com/ZeusLN/chantools@v0.14.2-zeus",
+    "github.com/ZeusLN/boltz-client/v2@v2.9.0-zeus",
+    "github.com/ZeusLN/chantools@v0.14.2-zeus.1",
     "github.com/ZeusLN/lightning-terminal@v0.10.5-alpha-zeus",
+    "github.com/ZeusLN/neutrino@v0.18.1-zeus",
     "github.com/aead/chacha20@v0.0.0-20180709150244-8b13a72661da",
     "github.com/aead/siphash@v1.0.1",
-    "github.com/andybalholm/brotli@v1.0.5",
-    "github.com/btcsuite/btcd/btcec/v2@v2.5.0",
-    "github.com/btcsuite/btcd/btcutil/psbt@v1.1.10",
-    "github.com/btcsuite/btcd/btcutil@v1.1.6",
-    "github.com/btcsuite/btcd/chaincfg/chainhash@v1.1.0",
+    "github.com/andybalholm/brotli@v1.0.4",
+    "github.com/btcsuite/btcd/address/v2@v2.0.1",
+    "github.com/btcsuite/btcd/btcec/v2@v2.5.1",
+    "github.com/btcsuite/btcd/btcutil/v2@v2.0.3",
+    "github.com/btcsuite/btcd/chaincfg/v2@v2.0.1",
     "github.com/btcsuite/btcd/chainhash/v2@v2.0.0",
-    "github.com/btcsuite/btcd/v2transport@v1.0.1",
-    "github.com/btcsuite/btcd/wire/v2@v2.0.0",
-    "github.com/btcsuite/btcd@v0.25.1-0.20260310163610-1c55c7c18179",
+    "github.com/btcsuite/btcd/psbt/v2@v2.0.2",
+    "github.com/btcsuite/btcd/txscript/v2@v2.0.2",
+    "github.com/btcsuite/btcd/v2transport@v1.1.1",
+    "github.com/btcsuite/btcd/wire/v2@v2.0.2",
+    "github.com/btcsuite/btcd@v0.28.0",
     "github.com/btcsuite/btclog/v2@v2.0.1-0.20250728225537-6090e87c6c5b",
     "github.com/btcsuite/btclog@v1.0.0",
-    "github.com/btcsuite/btcwallet/wallet/txauthor@v1.3.5",
-    "github.com/btcsuite/btcwallet/wallet/txrules@v1.2.2",
-    "github.com/btcsuite/btcwallet/wallet/txsizes@v1.2.5",
-    "github.com/btcsuite/btcwallet/wtxmgr@v1.5.7-0.20261020152322-a4ace3b44809",
-    "github.com/btcsuite/go-socks@v0.0.0-20170105172521-4720035b7bfd",
-    "github.com/btcsuite/websocket@v0.0.0-20150119174127-31079b680792",
-    "github.com/cenkalti/backoff/v4@v4.2.1",
+    "github.com/btcsuite/btcwallet/wallet/txauthor@v1.5.0",
+    "github.com/btcsuite/btcwallet/wallet/txrules@v1.3.0",
+    "github.com/btcsuite/btcwallet/wallet/txsizes@v1.4.0",
+    "github.com/btcsuite/btcwallet/wtxmgr@v1.7.0",
+    "github.com/btcsuite/btcwallet@v0.19.1",
+    "github.com/cenkalti/backoff/v4@v4.3.0",
     "github.com/containerd/continuity@v0.3.0",
     "github.com/coreos/go-systemd@v0.0.0-20191104093116-d3cd4ed1dbcf",
     "github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+    "github.com/decred/dcrd/container/lru@v1.0.0",
     "github.com/decred/dcrd/crypto/blake256@v1.1.0",
-    "github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.0",
-    "github.com/decred/dcrd/lru@v1.1.2",
-    "github.com/djkazic/breez@v0.0.8",
+    "github.com/decred/dcrd/dcrec/secp256k1/v4@v4.4.1",
     "github.com/djkazic/btcwallet/walletdb@v1.7.4",
     "github.com/docker/cli@v28.1.1+incompatible",
-    "github.com/docker/docker@v28.1.1+incompatible",
-    "github.com/docker/go-connections@v0.5.0",
+    "github.com/docker/docker@v28.5.1+incompatible",
+    "github.com/docker/go-connections@v0.7.0",
     "github.com/docker/go-units@v0.5.0",
     "github.com/dsnet/compress@v0.0.1",
     "github.com/dustin/go-humanize@v1.0.1",
-    "github.com/fatih/color@v1.18.0",
     "github.com/gabstv/go-bsdiff@v1.0.5",
-    "github.com/go-macaroon-bakery/macaroonpb@v1.0.0",
-    "github.com/go-viper/mapstructure/v2@v2.5.0",
-    "github.com/gogo/protobuf@v1.3.2",
-    "github.com/golang-migrate/migrate/v4@v4.17.0",
+    "github.com/go-viper/mapstructure/v2@v2.4.0",
     "github.com/golang/protobuf@v1.5.4",
     "github.com/google/shlex@v0.0.0-20191202100458-e7afc7fbc510",
     "github.com/google/uuid@v1.6.0",
     "github.com/gorilla/websocket@v1.5.3",
-    "github.com/grpc-ecosystem/go-grpc-middleware@v1.4.0",
-    "github.com/grpc-ecosystem/grpc-gateway/v2@v2.22.0",
+    "github.com/grpc-ecosystem/go-grpc-middleware@v1.3.0",
+    "github.com/grpc-ecosystem/grpc-gateway/v2@v2.29.0",
     "github.com/hashicorp/errwrap@v1.1.0",
     "github.com/hashicorp/go-multierror@v1.1.1",
+    "github.com/jackc/chunkreader/v2@v2.0.1",
+    "github.com/jackc/pgconn@v1.14.3",
     "github.com/jackc/pgerrcode@v0.0.0-20240316143900-6e2875d9b438",
+    "github.com/jackc/pgio@v1.0.0",
     "github.com/jackc/pgpassfile@v1.0.0",
+    "github.com/jackc/pgproto3/v2@v2.3.3",
     "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
     "github.com/jackc/pgx/v5@v5.11.0",
     "github.com/jackc/puddle/v2@v2.2.2",
@@ -4619,29 +4626,29 @@
     "github.com/jackpal/go-nat-pmp@v0.0.0-20170405195558-28a68d0c24ad",
     "github.com/jessevdk/go-flags@v1.6.1",
     "github.com/jrick/logrotate@v1.1.2",
+    "github.com/juju/loggo@v0.0.0-20210728185423-eebad3a902c4",
     "github.com/kkdai/bstream@v1.0.0",
-    "github.com/klauspost/compress@v1.17.9",
+    "github.com/klauspost/compress@v1.18.5",
+    "github.com/lib/pq@v1.12.3",
     "github.com/lightninglabs/faraday@v0.2.11-alpha",
     "github.com/lightninglabs/gozmq@v0.0.0-20191113021534-d20a764486bf",
     "github.com/lightninglabs/lightning-node-connect/gbn@v1.0.0",
     "github.com/lightninglabs/lightning-node-connect/hashmailrpc@v1.0.2",
     "github.com/lightninglabs/lightning-node-connect/mailbox@v1.0.0",
     "github.com/lightninglabs/loop/looprpc@v1.0.0",
-    "github.com/lightninglabs/loop/swapserverrpc@v1.0.14",
-    "github.com/lightninglabs/neutrino/cache@v1.1.3",
-    "github.com/lightninglabs/neutrino@v0.17.1",
-    "github.com/lightninglabs/pool/auctioneerrpc@v1.1.3",
+    "github.com/lightninglabs/loop/swapserverrpc@v1.0.8",
+    "github.com/lightninglabs/migrate/v4@v4.18.2-9023d66a-fork-pr-2.0.20251211093704-71c1eef09789",
+    "github.com/lightninglabs/neutrino/cache@v1.1.4",
+    "github.com/lightninglabs/pool/auctioneerrpc@v1.1.2",
     "github.com/lightninglabs/pool/poolrpc@v1.0.0",
-    "github.com/lightninglabs/protobuf-go-hex-display@v1.33.0-hex-display",
+    "github.com/lightninglabs/protobuf-go-hex-display@v1.36.11-hex-display",
     "github.com/lightninglabs/taproot-assets@v0.2.3",
-    "github.com/lightningnetwork/lightning-onion@v1.3.0",
-    "github.com/ltcsuite/ltcd@v0.22.1-beta",
-    "github.com/mattn/go-colorable@v0.1.14",
+    "github.com/lightningnetwork/lightning-onion@v1.4.1",
+    "github.com/ltcsuite/ltcd@v0.0.0-20190101042124-f37f8bf35796",
     "github.com/mattn/go-isatty@v0.0.24",
     "github.com/miekg/dns@v1.1.50",
-    "github.com/mitchellh/mapstructure@v1.5.0",
     "github.com/moby/docker-image-spec@v1.3.1",
-    "github.com/moby/sys/user@v0.3.0",
+    "github.com/moby/sys/user@v0.4.0",
     "github.com/moby/term@v0.5.2",
     "github.com/ncruces/go-strftime@v1.0.0",
     "github.com/opencontainers/go-digest@v1.0.0",
@@ -4652,43 +4659,40 @@
     "github.com/pmezard/go-difflib@v1.0.1-0.20181226105442-5d4384ee4fb2",
     "github.com/remyoudompheng/bigfft@v0.0.0-20230129092748-24d4a6f8daec",
     "github.com/rogpeppe/fastuuid@v1.2.0",
-    "github.com/sirupsen/logrus@v1.9.3",
-    "github.com/stretchr/objx@v0.5.2",
-    "github.com/stretchr/testify@v1.11.1",
-    "github.com/tv42/zbase32@v0.0.0-20220222190657-f76a9fc892fa",
+    "github.com/sirupsen/logrus@v1.9.4",
+    "github.com/stretchr/objx@v0.5.3",
+    "github.com/stretchr/testify@v1.12.1",
+    "github.com/tv42/zbase32@v0.0.0-20160707012821-501572607d02",
     "github.com/tyler-smith/go-bip39@v1.1.0",
-    "github.com/vulpemventures/fastsha256@v0.0.0-20160815193821-637e65642941",
-    "github.com/vulpemventures/go-elements@v0.5.5",
-    "github.com/vulpemventures/go-secp256k1-zkp@v1.1.6",
-    "github.com/xeipuuv/gojsonpointer@v0.0.0-20190905194746-02993c407bfb",
+    "github.com/xeipuuv/gojsonpointer@v0.0.0-20180127040702-4e3ac2762d5f",
     "github.com/xeipuuv/gojsonreference@v0.0.0-20180127040603-bd5ef7bd5415",
     "github.com/xeipuuv/gojsonschema@v1.2.0",
     "gitlab.com/yawning/bsaes.git@v0.0.0-20190805113838-0a714cd429ec",
     "go.etcd.io/bbolt@v1.4.3",
     "go.uber.org/atomic@v1.10.0",
-    "golang.org/x/crypto@v0.54.0",
+    "go.yaml.in/yaml/v3@v3.0.5",
+    "golang.org/x/crypto@v0.62.0",
     "golang.org/x/exp@v0.0.0-20250811191247-51f88131bc50",
     "golang.org/x/mobile@v0.0.0-20190719004257-d2bd2a29d028",
-    "golang.org/x/net@v0.57.0",
-    "golang.org/x/sync@v0.22.0",
-    "golang.org/x/sys@v0.47.0",
-    "golang.org/x/term@v0.45.0",
-    "golang.org/x/text@v0.40.0",
-    "golang.org/x/time@v0.5.0",
+    "golang.org/x/net@v0.65.0",
+    "golang.org/x/sync@v0.25.0",
+    "golang.org/x/sys@v0.51.0",
+    "golang.org/x/term@v0.49.0",
+    "golang.org/x/text@v0.45.0",
+    "golang.org/x/time@v0.16.0",
     "google.golang.org/genproto/googleapis/api@v0.0.0-20260526163538-3dc84a4a5aaa",
     "google.golang.org/genproto/googleapis/rpc@v0.0.0-20260526163538-3dc84a4a5aaa",
     "google.golang.org/grpc@v1.83.1",
     "gopkg.in/errgo.v1@v1.0.1",
-    "gopkg.in/macaroon-bakery.v2@v2.3.0",
+    "gopkg.in/macaroon-bakery.v2@v2.1.0",
     "gopkg.in/macaroon.v2@v2.1.0",
-    "gopkg.in/natefinch/lumberjack.v2@v2.2.1",
     "gopkg.in/yaml.v3@v3.0.1",
     "modernc.org/libc@v1.75.7",
     "modernc.org/mathutil@v1.7.1",
     "modernc.org/memory@v1.12.1",
     "modernc.org/sqlite@v1.59.0",
     "nhooyr.io/websocket@v1.8.7",
-    "pgregory.net/rapid@v1.2.0"
+    "pgregory.net/rapid@v1.3.0"
    ],
    "npm_direct": [
     "@bitcoinerlab/secp256k1",
@@ -4729,6 +4733,7 @@
     "bitcoinjs-lib",
     "bs58check",
     "buffer",
+    "cborg",
     "create-hash",
     "crypto-js",
     "dateformat",
@@ -4802,47 +4807,52 @@
     "uuid"
    ],
    "npm": [
+    "@babel/code-frame@7.29.20",
     "@babel/code-frame@7.29.7",
-    "@babel/compat-data@7.29.7",
+    "@babel/compat-data@7.29.17",
     "@babel/core@7.29.13",
-    "@babel/generator@7.29.14",
+    "@babel/generator@7.29.20",
     "@babel/helper-annotate-as-pure@7.25.9",
+    "@babel/helper-annotate-as-pure@7.29.17",
     "@babel/helper-annotate-as-pure@7.29.7",
-    "@babel/helper-compilation-targets@7.29.13",
-    "@babel/helper-create-class-features-plugin@7.29.13",
-    "@babel/helper-create-class-features-plugin@7.29.7",
+    "@babel/helper-compilation-targets@7.29.17",
+    "@babel/helper-create-class-features-plugin@7.29.20",
     "@babel/helper-create-regexp-features-plugin@7.27.0",
-    "@babel/helper-create-regexp-features-plugin@7.29.7",
+    "@babel/helper-create-regexp-features-plugin@7.29.20",
     "@babel/helper-define-polyfill-provider@0.6.8",
-    "@babel/helper-globals@7.29.7",
-    "@babel/helper-member-expression-to-functions@7.29.7",
+    "@babel/helper-globals@7.29.17",
+    "@babel/helper-member-expression-to-functions@7.29.18",
+    "@babel/helper-module-imports@7.29.17",
     "@babel/helper-module-imports@7.29.7",
     "@babel/helper-module-transforms@7.29.14",
-    "@babel/helper-optimise-call-expression@7.29.7",
-    "@babel/helper-plugin-utils@7.29.7",
-    "@babel/helper-remap-async-to-generator@7.29.7",
-    "@babel/helper-replace-supers@7.29.7",
+    "@babel/helper-module-transforms@7.29.20",
+    "@babel/helper-optimise-call-expression@7.29.17",
+    "@babel/helper-plugin-utils@7.29.17",
+    "@babel/helper-remap-async-to-generator@7.29.17",
+    "@babel/helper-replace-supers@7.29.17",
     "@babel/helper-skip-transparent-expression-wrappers@7.29.13",
-    "@babel/helper-skip-transparent-expression-wrappers@7.29.7",
-    "@babel/helper-string-parser@7.29.14",
+    "@babel/helper-skip-transparent-expression-wrappers@7.29.17",
+    "@babel/helper-string-parser@7.29.20",
+    "@babel/helper-validator-identifier@7.29.20",
     "@babel/helper-validator-identifier@7.29.7",
-    "@babel/helper-validator-option@7.29.7",
-    "@babel/helper-wrap-function@7.29.7",
+    "@babel/helper-validator-option@7.29.17",
+    "@babel/helper-wrap-function@7.29.18",
     "@babel/helpers@7.29.14",
     "@babel/parser@7.29.14",
-    "@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.7",
-    "@babel/plugin-bugfix-safari-class-field-initializer-scope@7.29.7",
-    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@7.29.7",
-    "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array@7.29.13",
-    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining@7.29.7",
-    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@7.29.7",
+    "@babel/parser@7.29.20",
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17",
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope@7.29.17",
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@7.29.17",
+    "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array@7.29.17",
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining@7.29.17",
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@7.29.17",
     "@babel/plugin-proposal-private-property-in-object@7.21.0-placeholder-for-preset-env.2",
     "@babel/plugin-syntax-async-generators@7.8.4",
     "@babel/plugin-syntax-bigint@7.8.3",
     "@babel/plugin-syntax-class-properties@7.12.13",
     "@babel/plugin-syntax-class-static-block@7.14.5",
-    "@babel/plugin-syntax-import-assertions@7.29.7",
-    "@babel/plugin-syntax-import-attributes@7.29.7",
+    "@babel/plugin-syntax-import-assertions@7.29.17",
+    "@babel/plugin-syntax-import-attributes@7.29.17",
     "@babel/plugin-syntax-import-meta@7.10.4",
     "@babel/plugin-syntax-json-strings@7.8.3",
     "@babel/plugin-syntax-jsx@7.29.7",
@@ -4857,65 +4867,66 @@
     "@babel/plugin-syntax-typescript@7.25.9",
     "@babel/plugin-syntax-typescript@7.29.7",
     "@babel/plugin-syntax-unicode-sets-regex@7.18.6",
-    "@babel/plugin-transform-arrow-functions@7.29.7",
-    "@babel/plugin-transform-async-generator-functions@7.29.7",
-    "@babel/plugin-transform-async-to-generator@7.29.7",
-    "@babel/plugin-transform-block-scoped-functions@7.29.7",
-    "@babel/plugin-transform-block-scoping@7.29.13",
-    "@babel/plugin-transform-class-properties@7.29.7",
-    "@babel/plugin-transform-class-static-block@7.29.14",
-    "@babel/plugin-transform-classes@7.29.11",
-    "@babel/plugin-transform-computed-properties@7.29.7",
-    "@babel/plugin-transform-destructuring@7.29.13",
-    "@babel/plugin-transform-dotall-regex@7.29.7",
-    "@babel/plugin-transform-duplicate-keys@7.29.7",
-    "@babel/plugin-transform-duplicate-named-capturing-groups-regex@7.29.7",
-    "@babel/plugin-transform-dynamic-import@7.29.7",
-    "@babel/plugin-transform-explicit-resource-management@7.29.7",
-    "@babel/plugin-transform-exponentiation-operator@7.29.7",
-    "@babel/plugin-transform-export-namespace-from@7.29.7",
-    "@babel/plugin-transform-for-of@7.29.13",
-    "@babel/plugin-transform-function-name@7.29.7",
-    "@babel/plugin-transform-json-strings@7.29.7",
-    "@babel/plugin-transform-literals@7.29.7",
-    "@babel/plugin-transform-logical-assignment-operators@7.29.7",
-    "@babel/plugin-transform-member-expression-literals@7.29.7",
-    "@babel/plugin-transform-modules-amd@7.29.14",
-    "@babel/plugin-transform-modules-commonjs@7.29.14",
-    "@babel/plugin-transform-modules-systemjs@7.29.8",
-    "@babel/plugin-transform-modules-umd@7.29.14",
-    "@babel/plugin-transform-named-capturing-groups-regex@7.29.7",
-    "@babel/plugin-transform-new-target@7.29.7",
-    "@babel/plugin-transform-nullish-coalescing-operator@7.29.7",
-    "@babel/plugin-transform-numeric-separator@7.29.7",
-    "@babel/plugin-transform-object-rest-spread@7.29.7",
-    "@babel/plugin-transform-object-super@7.29.7",
-    "@babel/plugin-transform-optional-catch-binding@7.29.7",
-    "@babel/plugin-transform-optional-chaining@7.29.7",
-    "@babel/plugin-transform-parameters@7.29.7",
-    "@babel/plugin-transform-private-methods@7.29.7",
-    "@babel/plugin-transform-private-property-in-object@7.29.7",
-    "@babel/plugin-transform-property-literals@7.29.7",
-    "@babel/plugin-transform-regenerator@7.29.8",
-    "@babel/plugin-transform-regexp-modifiers@7.29.7",
-    "@babel/plugin-transform-reserved-words@7.29.7",
-    "@babel/plugin-transform-shorthand-properties@7.29.7",
-    "@babel/plugin-transform-spread@7.29.11",
-    "@babel/plugin-transform-sticky-regex@7.29.7",
-    "@babel/plugin-transform-template-literals@7.29.7",
-    "@babel/plugin-transform-typeof-symbol@7.29.7",
-    "@babel/plugin-transform-typescript@7.29.7",
-    "@babel/plugin-transform-unicode-escapes@7.29.7",
-    "@babel/plugin-transform-unicode-property-regex@7.29.7",
-    "@babel/plugin-transform-unicode-regex@7.29.7",
-    "@babel/plugin-transform-unicode-sets-regex@7.29.7",
-    "@babel/preset-env@7.29.14",
+    "@babel/plugin-transform-arrow-functions@7.29.17",
+    "@babel/plugin-transform-async-generator-functions@7.29.18",
+    "@babel/plugin-transform-async-to-generator@7.29.17",
+    "@babel/plugin-transform-block-scoped-functions@7.29.17",
+    "@babel/plugin-transform-block-scoping@7.29.20",
+    "@babel/plugin-transform-class-properties@7.29.17",
+    "@babel/plugin-transform-class-static-block@7.29.17",
+    "@babel/plugin-transform-classes@7.29.20",
+    "@babel/plugin-transform-computed-properties@7.29.17",
+    "@babel/plugin-transform-destructuring@7.29.17",
+    "@babel/plugin-transform-dotall-regex@7.29.17",
+    "@babel/plugin-transform-duplicate-keys@7.29.17",
+    "@babel/plugin-transform-duplicate-named-capturing-groups-regex@7.29.17",
+    "@babel/plugin-transform-dynamic-import@7.29.17",
+    "@babel/plugin-transform-explicit-resource-management@7.29.17",
+    "@babel/plugin-transform-exponentiation-operator@7.29.17",
+    "@babel/plugin-transform-export-namespace-from@7.29.17",
+    "@babel/plugin-transform-for-of@7.29.17",
+    "@babel/plugin-transform-function-name@7.29.17",
+    "@babel/plugin-transform-json-strings@7.29.17",
+    "@babel/plugin-transform-literals@7.29.17",
+    "@babel/plugin-transform-logical-assignment-operators@7.29.17",
+    "@babel/plugin-transform-member-expression-literals@7.29.17",
+    "@babel/plugin-transform-modules-amd@7.29.17",
+    "@babel/plugin-transform-modules-commonjs@7.29.17",
+    "@babel/plugin-transform-modules-systemjs@7.29.18",
+    "@babel/plugin-transform-modules-umd@7.29.17",
+    "@babel/plugin-transform-named-capturing-groups-regex@7.29.17",
+    "@babel/plugin-transform-new-target@7.29.17",
+    "@babel/plugin-transform-nullish-coalescing-operator@7.29.17",
+    "@babel/plugin-transform-numeric-separator@7.29.17",
+    "@babel/plugin-transform-object-rest-spread@7.29.17",
+    "@babel/plugin-transform-object-super@7.29.17",
+    "@babel/plugin-transform-optional-catch-binding@7.29.17",
+    "@babel/plugin-transform-optional-chaining@7.29.17",
+    "@babel/plugin-transform-parameters@7.29.20",
+    "@babel/plugin-transform-private-methods@7.29.17",
+    "@babel/plugin-transform-private-property-in-object@7.29.17",
+    "@babel/plugin-transform-property-literals@7.29.17",
+    "@babel/plugin-transform-regenerator@7.29.20",
+    "@babel/plugin-transform-regexp-modifiers@7.29.20",
+    "@babel/plugin-transform-reserved-words@7.29.17",
+    "@babel/plugin-transform-shorthand-properties@7.29.17",
+    "@babel/plugin-transform-spread@7.29.18",
+    "@babel/plugin-transform-sticky-regex@7.29.17",
+    "@babel/plugin-transform-template-literals@7.29.17",
+    "@babel/plugin-transform-typeof-symbol@7.29.17",
+    "@babel/plugin-transform-typescript@7.29.16",
+    "@babel/plugin-transform-unicode-escapes@7.29.20",
+    "@babel/plugin-transform-unicode-property-regex@7.29.17",
+    "@babel/plugin-transform-unicode-regex@7.29.17",
+    "@babel/plugin-transform-unicode-sets-regex@7.29.17",
+    "@babel/preset-env@7.29.20",
     "@babel/preset-modules@0.1.6-no-external-plugins",
-    "@babel/preset-typescript@7.29.7",
-    "@babel/runtime@7.29.14",
+    "@babel/preset-typescript@7.29.16",
+    "@babel/runtime@7.29.17",
+    "@babel/template@7.29.17",
     "@babel/template@7.29.7",
-    "@babel/traverse@7.29.14",
-    "@babel/types@7.29.14",
+    "@babel/traverse@7.29.20",
+    "@babel/types@7.29.20",
     "@bcoe/v8-coverage@0.2.3",
     "@bitcoinerlab/secp256k1@1.2.0",
     "@codesandbox/nodebox@0.1.8",
@@ -4945,9 +4956,7 @@
     "@jridgewell/resolve-uri@3.1.2",
     "@jridgewell/set-array@1.2.1",
     "@jridgewell/source-map@0.3.6",
-    "@jridgewell/sourcemap-codec@1.5.0",
-    "@jridgewell/sourcemap-codec@1.5.5",
-    "@jridgewell/trace-mapping@0.3.25",
+    "@jridgewell/sourcemap-codec@1.6.0",
     "@jridgewell/trace-mapping@0.3.31",
     "@keystonehq/alias-sampling@0.1.2",
     "@keystonehq/bc-ur-registry@0.8.1",
@@ -4956,51 +4965,53 @@
     "@noble/ciphers@2.1.1",
     "@noble/curves@1.9.7",
     "@noble/curves@2.0.1",
-    "@noble/curves@2.4.0",
+    "@noble/curves@2.5.0",
+    "@noble/curves@2.5.1",
     "@noble/hashes@1.8.0",
     "@noble/hashes@2.0.1",
-    "@noble/hashes@2.4.0",
+    "@noble/hashes@2.5.0",
+    "@noble/hashes@2.5.1",
     "@noble/secp256k1@1.6.3",
     "@noble/secp256k1@2.2.3",
     "@nostr-dev-kit/ndk@3.0.3",
     "@open-draft/deferred-promise@2.2.0",
     "@react-native-async-storage/async-storage@2.2.0",
-    "@react-native-clipboard/clipboard@1.16.3",
-    "@react-native-community/datetimepicker@9.3.0",
-    "@react-native-community/netinfo@12.0.1",
+    "@react-native-clipboard/clipboard@1.17.2",
+    "@react-native-community/datetimepicker@9.3.1",
+    "@react-native-community/netinfo@12.1.2",
     "@react-native-community/slider@5.2.1",
-    "@react-native-documents/picker@12.0.3",
-    "@react-native-picker/picker@2.11.4",
-    "@react-native-vector-icons/common@14.0.0",
-    "@react-native-vector-icons/feather@14.0.0",
-    "@react-native-vector-icons/fontawesome@14.0.0",
-    "@react-native-vector-icons/material-design-icons@14.0.0",
-    "@react-native-vector-icons/material-icons@14.0.0",
-    "@react-native/asset-utils@0.88.1",
-    "@react-native/codegen@0.88.1",
-    "@react-native/community-cli-plugin@0.88.1",
-    "@react-native/debugger-frontend@0.88.1",
-    "@react-native/debugger-shell@0.88.1",
-    "@react-native/dev-middleware@0.88.1",
-    "@react-native/gradle-plugin@0.88.1",
-    "@react-native/normalize-colors@0.88.1",
-    "@react-native/virtualized-lists@0.88.1",
-    "@react-navigation/bottom-tabs@7.21.0",
-    "@react-navigation/core@7.24.0",
-    "@react-navigation/elements@2.9.45",
-    "@react-navigation/native-stack@7.21.0",
-    "@react-navigation/native@7.5.1",
-    "@react-navigation/routers@7.6.5",
+    "@react-native-documents/picker@12.1.0",
+    "@react-native-picker/picker@2.13.4",
+    "@react-native-vector-icons/common@14.0.2",
+    "@react-native-vector-icons/feather@14.0.2",
+    "@react-native-vector-icons/fontawesome@14.0.2",
+    "@react-native-vector-icons/material-design-icons@14.0.2",
+    "@react-native-vector-icons/material-icons@14.0.2",
+    "@react-native/asset-utils@0.89.1",
+    "@react-native/codegen@0.89.1",
+    "@react-native/community-cli-plugin@0.89.1",
+    "@react-native/debugger-frontend@0.89.1",
+    "@react-native/debugger-shell@0.89.1",
+    "@react-native/dev-middleware@0.89.1",
+    "@react-native/gradle-plugin@0.89.1",
+    "@react-native/normalize-colors@0.89.1",
+    "@react-native/virtualized-lists@0.89.1",
+    "@react-navigation/bottom-tabs@7.23.0",
+    "@react-navigation/core@7.25.3",
+    "@react-navigation/elements@2.9.49",
+    "@react-navigation/native-stack@7.21.3",
+    "@react-navigation/native@7.5.4",
+    "@react-navigation/routers@7.6.6",
     "@rneui/base@5.0.0",
     "@rneui/themed@5.0.0",
     "@scure/base@1.1.1",
     "@scure/base@1.2.6",
     "@scure/base@2.0.0",
-    "@scure/base@2.4.0",
+    "@scure/base@2.5.1",
     "@scure/bip32@2.0.1",
-    "@scure/bip32@2.4.0",
+    "@scure/bip32@2.5.0",
     "@scure/bip39@2.0.1",
-    "@scure/bip39@2.4.0",
+    "@scure/bip39@2.5.0",
     "@shikijs/core@3.23.0",
     "@shikijs/engine-javascript@3.23.0",
     "@shikijs/engine-oniguruma@3.23.0",
@@ -5031,6 +5042,7 @@
     "@types/babel__template@7.4.4",
     "@types/babel__traverse@7.20.7",
     "@types/base64-js@1.5.0",
+    "@types/connect@3.4.38",
     "@types/dateformat@5.0.3",
     "@types/graceful-fs@4.1.9",
     "@types/hast@3.0.5",
@@ -5043,16 +5055,19 @@
     "@types/node@22.14.1",
     "@types/react-test-renderer@19.1.0",
     "@types/react@19.3.0",
+    "@types/source-map@0.5.2",
     "@types/stack-utils@2.0.3",
     "@types/unist@3.0.3",
+    "@types/ws@7.4.7",
     "@types/yargs-parser@21.0.3",
     "@types/yargs@17.0.33",
+    "@types/yargs@17.0.35",
     "@ungap/structured-clone@1.4.0",
     "@webbtc/webln-types@3.0.0",
     "@xmldom/xmldom@0.8.15",
     "abs-svg-path@0.1.1",
     "accepts@2.0.0",
-    "acorn@8.14.1",
+    "acorn@8.16.0",
     "aes-js@3.1.2",
     "aez@1.0.1",
     "agent-base@7.1.4",
@@ -5125,6 +5140,7 @@
     "camelcase@6.3.0",
     "caniuse-lite@1.0.30001810",
     "cbor-sync@1.0.4",
+    "cborg@5.1.1",
     "ccount@2.0.1",
     "chalk@4.1.2",
     "char-regex@1.0.2",
@@ -5161,7 +5177,7 @@
     "create-hmac@1.1.7",
     "create-jest@29.7.0",
     "cross-fetch@3.2.0",
-    "cross-spawn@7.0.6",
+    "cross-spawn@7.1.2",
     "crypto-js@4.2.0",
     "css-select@5.1.0",
     "css-tree@1.1.3",
@@ -5240,10 +5256,10 @@
     "find-up@4.1.0",
     "find-up@8.0.0",
     "flow-enums-runtime@0.0.6",
-    "flow-estree@0.327.0",
-    "flow-estree@0.331.0",
-    "flow-parser@0.327.0",
-    "flow-parser@0.331.0",
+    "flow-estree@0.336.0",
+    "flow-estree@0.340.0",
+    "flow-parser@0.336.0",
+    "flow-parser@0.340.0",
     "for-each@0.3.5",
     "fresh@0.5.2",
     "fs.realpath@1.0.0",
@@ -5269,7 +5285,7 @@
     "hasown@2.0.2",
     "hast-util-to-html@9.0.5",
     "hast-util-whitespace@3.0.0",
-    "hermes-compiler@260318099.0.5",
+    "hermes-compiler@260318099.0.9",
     "hmac-drbg@1.0.1",
     "hoist-non-react-statics@3.3.2",
     "html-escaper@2.0.2",
@@ -5277,7 +5293,7 @@
     "http-errors@2.0.0",
     "https-proxy-agent@7.0.6",
     "human-signals@2.1.0",
-    "humanize-duration@3.35.1",
+    "humanize-duration@3.36.1",
     "identicon.js@2.3.3",
     "ieee754@1.2.1",
     "import-fresh@3.3.1",
@@ -5356,11 +5372,10 @@
     "locate-path@5.0.0",
     "locate-path@8.0.0",
     "lodash.debounce@4.0.8",
-    "lodash.throttle@4.1.1",
     "lodash@4.18.1",
     "long@5.3.2",
     "loose-envify@1.4.0",
-    "lottie-react-native@7.5.1",
+    "lottie-react-native@7.5.2",
     "lower-case@2.0.2",
     "lru-cache@5.1.1",
     "make-dir@4.0.0",
@@ -5371,24 +5386,24 @@
     "mdn-data@2.0.14",
     "mdn-data@2.0.28",
     "mdn-data@2.0.30",
-    "memoize-one@5.2.1",
+    "memoize-one@6.0.0",
     "merge-options@3.0.4",
     "merge-stream@2.0.0",
     "message-port-polyfill@0.2.0",
-    "metro-babel-transformer@0.87.1",
-    "metro-cache-key@0.87.1",
-    "metro-cache@0.87.1",
-    "metro-config@0.87.1",
-    "metro-core@0.87.1",
-    "metro-file-map@0.87.1",
-    "metro-minify-terser@0.87.1",
-    "metro-resolver@0.87.1",
-    "metro-runtime@0.87.1",
-    "metro-source-map@0.87.1",
-    "metro-symbolicate@0.87.1",
-    "metro-transform-plugins@0.87.1",
-    "metro-transform-worker@0.87.1",
-    "metro@0.87.1",
+    "metro-babel-transformer@0.88.2",
+    "metro-cache-key@0.88.2",
+    "metro-cache@0.88.2",
+    "metro-config@0.88.2",
+    "metro-core@0.88.2",
+    "metro-file-map@0.88.2",
+    "metro-minify-terser@0.88.2",
+    "metro-resolver@0.88.2",
+    "metro-runtime@0.88.2",
+    "metro-source-map@0.88.2",
+    "metro-symbolicate@0.88.2",
+    "metro-transform-plugins@0.88.2",
+    "metro-transform-worker@0.88.2",
+    "metro@0.88.2",
     "micromark-util-character@2.1.1",
     "micromark-util-encode@2.0.1",
     "micromark-util-sanitize-uri@2.0.1",
@@ -5409,7 +5424,7 @@
     "moment@2.31.0",
     "ms@2.0.0",
     "ms@2.1.3",
-    "nanoid@3.3.18",
+    "nanoid@3.3.20",
     "natural-compare@1.4.0",
     "negotiator@1.0.0",
     "no-case@3.0.4",
@@ -5419,11 +5434,11 @@
     "node-releases@2.0.54",
     "normalize-path@3.0.0",
     "normalize-svg-path@1.1.0",
-    "nostr-tools@2.26.0",
+    "nostr-tools@2.26.1",
     "npm-run-path@4.0.1",
     "nth-check@2.1.1",
     "nullthrows@1.1.1",
-    "ob1@0.87.1",
+    "ob1@0.88.2",
     "object-assign@4.1.1",
     "object-hash@3.0.0",
     "object-inspect@1.13.4",
@@ -5484,66 +5499,67 @@
     "randombytes@2.1.0",
     "randomfill@1.0.4",
     "range-parser@1.2.1",
-    "react-devtools-core@6.1.5",
+    "react-devtools-core@8.0.1",
     "react-freeze@1.0.4",
     "react-is@16.13.1",
     "react-is@18.3.1",
-    "react-is@19.2.3",
+    "react-is@19.3.1",
     "react-native-biometrics@3.0.1",
     "react-native-blob-util@0.25.1",
     "react-native-circular-progress-indicator@4.4.2",
     "react-native-crypto@2.2.1",
     "react-native-device-info@15.0.2",
-    "react-native-draglist@3.11.0",
+    "react-native-draglist@3.11.1",
     "react-native-encrypted-storage@4.0.3",
     "react-native-fs@2.20.0",
-    "react-native-gesture-handler@3.5.0",
+    "react-native-gesture-handler@3.5.1",
     "react-native-get-random-values@2.1.0",
     "react-native-haptic-feedback@2.3.3",
     "react-native-hce@0.3.0",
     "react-native-image-picker@8.3.0",
     "react-native-is-edge-to-edge@1.3.1",
-    "react-native-keychain@10.0.0",
+    "react-native-keychain@11.0.0",
     "react-native-nfc-manager@3.17.5",
-    "react-native-nitro-tor@1.1.0",
+    "react-native-nitro-tor@1.1.1",
     "react-native-notifications@5.2.2",
     "react-native-print@0.11.0",
     "react-native-qr-kit@1.1.6",
-    "react-native-qrcode-svg@6.3.54",
+    "react-native-qrcode-svg@6.3.59",
     "react-native-randombytes@3.6.2",
     "react-native-reanimated-carousel@4.0.3",
-    "react-native-reanimated@4.7.1",
+    "react-native-reanimated@4.8.1",
     "react-native-redash@18.1.3",
-    "react-native-restart@0.0.29",
+    "react-native-restart@0.0.30",
     "react-native-safe-area-context@5.11.1",
-    "react-native-screens@4.30.1",
+    "react-native-screens@4.31.0",
     "react-native-share@12.3.1",
     "react-native-size-matters@0.4.2",
     "react-native-svg-transformer@1.5.3",
-    "react-native-svg@15.16.1",
-    "react-native-system-navigation-bar@3.0.1",
+    "react-native-svg@15.16.2",
+    "react-native-system-navigation-bar@3.1.0",
     "react-native-udp@4.1.7",
-    "react-native-view-shot@6.2.1",
+    "react-native-view-shot@6.4.1",
     "react-native-vision-camera@4.7.3",
-    "react-native-worklets@0.13.1",
-    "react-native@0.88.1",
+    "react-native-worklets@0.14.2",
+    "react-native@0.89.1",
     "react-refresh@0.14.2",
     "react@19.3.0",
     "readable-stream@1.1.14",
     "readable-stream@2.3.8",
     "readable-stream@3.6.2",
     "regenerate-unicode-properties@10.2.0",
-    "regenerate-unicode-properties@10.2.2",
-    "regenerate@1.4.2",
+    "regenerate-unicode-properties@10.3.0",
+    "regenerate@1.5.0",
     "regenerator-runtime@0.13.11",
     "regex-recursion@6.0.2",
     "regex-utilities@2.3.0",
     "regex@6.1.0",
     "regexpu-core@6.2.0",
-    "regexpu-core@6.4.0",
+    "regexpu-core@6.6.0",
     "regjsgen@0.8.0",
+    "regjsgen@0.9.0",
     "regjsparser@0.12.0",
-    "regjsparser@0.13.0",
+    "regjsparser@1.0.2",
     "require-directory@2.1.1",
     "require-main-filename@2.0.0",
     "resolve-cwd@3.0.0",
@@ -5560,8 +5576,8 @@
     "sax@1.5.0",
     "scheduler@0.28.0",
     "scrypt-js@3.0.1",
-    "semver@6.3.1",
-    "semver@7.8.5",
+    "semver@6.3.2",
+    "semver@7.8.6",
     "send@0.19.0",
     "serialize-error@2.1.0",
     "serve-static@1.16.2",
@@ -5598,7 +5614,7 @@
     "stack-utils@2.0.6",
     "stackframe@1.3.4",
     "stacktrace-parser@0.1.11",
-    "standard-navigation@0.0.8",
+    "standard-navigation@0.0.9",
     "static-browser-server@1.0.3",
     "statuses@1.5.0",
     "statuses@2.0.1",
@@ -5620,11 +5636,11 @@
     "svg-arc-to-cubic-bezier@3.2.0",
     "svg-parser@2.0.4",
     "svgo@3.3.5",
-    "terser@5.39.0",
+    "terser@5.51.4",
     "test-exclude@6.0.0",
     "text-encoding@0.7.0",
     "throat@5.0.0",
-    "tinyglobby@0.2.15",
+    "tinyglobby@0.2.17",
     "tmpl@1.0.5",
     "to-buffer@1.2.1",
     "to-buffer@1.2.2",
@@ -5657,7 +5673,6 @@
     "update-browserslist-db@1.3.2",
     "url@0.11.4",
     "use-latest-callback@0.2.6",
-    "use-sync-external-store@1.6.0",
     "utf8@3.0.0",
     "util-deprecate@1.0.2",
     "util@0.12.5",
@@ -5682,8 +5697,9 @@
     "wrap-ansi@7.0.0",
     "wrappy@1.0.2",
     "write-file-atomic@4.0.2",
-    "ws@7.5.11",
-    "ws@8.21.0",
+    "ws@7.5.14",
+    "ws@7.5.15",
+    "ws@8.21.3",
     "xmlbuilder@15.1.1",
     "xmlhttprequest-ssl@2.1.2",
     "y18n@4.0.3",
@@ -5703,7 +5719,7 @@
     "lottie-ios"
    ],
    "pods_from_npm_and_react_native": 114,
-   "total": 1445
+   "total": 1453
   }
  },
  "vendored": {
@@ -5745,11 +5761,12 @@
    "patches": [
     "@bugsnag+react-native+9.1.0.patch",
     "README.md",
-    "react-native-background-fetch+4.4.2.patch",
+    "react-native-background-fetch+4.5.0.patch",
     "react-native-context-menu-view+1.21.0.patch",
     "react-native-notifications+5.2.2.patch",
+    "react-native-prompt-android+1.0.0.patch",
     "react-native-reanimated+4.7.1.patch",
-    "react-native-screens+4.30.0.patch"
+    "react-native-screens+4.31.0.patch"
    ],
    "copied_lines": 5136
   },
@@ -5762,88 +5779,8 @@
   },
   "Muun": {
    "copied_packages": {
-    "falcon/app/Pods/AppAuth": {
-     "lines": 4726,
-     "counted": "source"
-    },
-    "falcon/app/Pods/Dip": {
-     "lines": 1191,
-     "counted": "source"
-    },
-    "falcon/app/Pods/Firebase": {
-     "lines": 51,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseAnalytics": {
-     "lines": 4098,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseCore": {
-     "lines": 1934,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseCoreExtension": {
-     "lines": 240,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseCoreInternal": {
-     "lines": 654,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseCrashlytics": {
-     "lines": 15302,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseInstallations": {
-     "lines": 2465,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseMessaging": {
-     "lines": 7008,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseRemoteConfigInterop": {
-     "lines": 46,
-     "counted": "source"
-    },
-    "falcon/app/Pods/FirebaseSessions": {
-     "lines": 1573,
-     "counted": "source"
-    },
     "falcon/app/Pods/GRDB.swift": {
      "lines": 19698,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GTMAppAuth": {
-     "lines": 911,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GTMSessionFetcher": {
-     "lines": 8312,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GoogleAPIClientForREST": {
-     "lines": 5604,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GoogleDataTransport": {
-     "lines": 4808,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GoogleSignIn": {
-     "lines": 3388,
-     "counted": "source"
-    },
-    "falcon/app/Pods/GoogleUtilities": {
-     "lines": 4263,
-     "counted": "source"
-    },
-    "falcon/app/Pods/PromisesObjC": {
-     "lines": 1740,
-     "counted": "source"
-    },
-    "falcon/app/Pods/PromisesSwift": {
-     "lines": 807,
      "counted": "source"
     },
     "falcon/app/Pods/RxBlocking": {
@@ -5857,75 +5794,20 @@
     "falcon/app/Pods/RxSwift": {
      "lines": 9293,
      "counted": "source"
-    },
-    "falcon/app/Pods/nanopb": {
-     "lines": 2335,
-     "counted": "source"
     }
    },
    "nested_licenses": [
-    "/falcon/app/Pods/AppAuth/LICENSE",
-    "/falcon/app/Pods/Dip/LICENSE",
-    "/falcon/app/Pods/Firebase/LICENSE",
-    "/falcon/app/Pods/FirebaseCore/LICENSE",
-    "/falcon/app/Pods/FirebaseCoreExtension/LICENSE",
-    "/falcon/app/Pods/FirebaseCoreInternal/LICENSE",
-    "/falcon/app/Pods/FirebaseCrashlytics/Crashlytics/LICENSE",
-    "/falcon/app/Pods/FirebaseInstallations/LICENSE",
-    "/falcon/app/Pods/FirebaseMessaging/LICENSE",
-    "/falcon/app/Pods/FirebaseRemoteConfigInterop/LICENSE",
-    "/falcon/app/Pods/FirebaseSessions/LICENSE",
     "/falcon/app/Pods/GRDB.swift/LICENSE",
-    "/falcon/app/Pods/GTMAppAuth/LICENSE",
-    "/falcon/app/Pods/GTMSessionFetcher/LICENSE",
-    "/falcon/app/Pods/GoogleAPIClientForREST/LICENSE",
-    "/falcon/app/Pods/GoogleDataTransport/LICENSE",
-    "/falcon/app/Pods/GoogleSignIn/LICENSE",
-    "/falcon/app/Pods/GoogleUtilities/LICENSE",
-    "/falcon/app/Pods/PromisesObjC/LICENSE",
-    "/falcon/app/Pods/PromisesSwift/LICENSE",
     "/falcon/app/Pods/RxBlocking/LICENSE.md",
     "/falcon/app/Pods/RxGRDB/LICENSE",
     "/falcon/app/Pods/RxSwift/LICENSE.md",
-    "/falcon/app/Pods/SwiftGen/LICENCE",
-    "/falcon/app/Pods/SwiftLint/LICENSE",
-    "/falcon/app/Pods/nanopb/LICENSE.txt",
     "/libwallet/LICENSE",
-    "/libwallet/data/emergency_kit/resources/fonts/LICENSE",
+    "/libwallet/subsystems/emergency_kit/internal/data/resources/fonts/LICENSE",
     "/prover/libs/plonky2-sha256/LICENSE"
    ],
-   "binaries": [
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64_x86_64-maccatalyst/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64_x86_64-simulator/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/macos-arm64_x86_64/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/tvos-arm64/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/tvos-arm64_x86_64-simulator/FirebaseAnalytics.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64_x86_64-maccatalyst/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64_x86_64-simulator/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/macos-arm64_x86_64/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/tvos-arm64/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/tvos-arm64_x86_64-simulator/GoogleAppMeasurement.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64_x86_64-maccatalyst/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64_x86_64-simulator/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/macos-arm64_x86_64/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/tvos-arm64/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/tvos-arm64_x86_64-simulator/GoogleAppMeasurementIdentitySupport.framework",
-    "/falcon/app/Pods/SwiftGen/lib/Commander.framework",
-    "/falcon/app/Pods/SwiftGen/lib/Kanna.framework",
-    "/falcon/app/Pods/SwiftGen/lib/PathKit.framework",
-    "/falcon/app/Pods/SwiftGen/lib/Stencil.framework",
-    "/falcon/app/Pods/SwiftGen/lib/StencilSwiftKit.framework",
-    "/falcon/app/Pods/SwiftGen/lib/SwiftGenKit.framework",
-    "/falcon/app/Pods/SwiftGen/lib/Yams.framework"
-   ],
+   "binaries": [],
    "patches": [],
-   "copied_lines": 101694
+   "copied_lines": 30238
   },
   "Phoenix": {
    "copied_packages": {},
@@ -5945,7 +5827,11 @@
    "copied_packages": {},
    "nested_licenses": [],
    "binaries": [],
-   "patches": [],
+   "patches": [
+    "react-native-macos@0.83.2.patch",
+    "react-native-screens@4.25.0.patch",
+    "react-native-svg@15.15.5.patch"
+   ],
    "copied_lines": 0
   },
   "Zeus": {
@@ -5971,11 +5857,12 @@
     "patch-jcenter.mjs",
     "patch-keychain-atomic-update.mjs",
     "patch-keychain-atomic-update.test.ts",
-    "patch-keychain-cloudsync.mjs",
     "patch-native-event-emitter.mjs",
     "patch-noble-hashes.mjs",
     "patch-react-native-notifications.mjs",
-    "patch-reanimated-set-fixes.mjs"
+    "patch-vision-camera-nullability.mjs",
+    "verify-keychain-cloudsync.mjs",
+    "verify-keychain-cloudsync.test.ts"
    ],
    "copied_lines": 4051
   }
@@ -6927,59 +6814,59 @@
  "drift": {
   "reviewed": "2026-10-02",
   "reviewed_latest": "2026-11-03",
-  "measured": "2026-11-24",
+  "measured": "2026-12-26",
   "citations": 441,
-  "same": 235,
-  "moved": 138,
-  "changed": 68,
-  "gone": 0,
+  "same": 156,
+  "moved": 169,
+  "changed": 105,
+  "gone": 11,
   "by_wallet": {
    "Winnow": {
-    "same": 14,
-    "moved": 25,
-    "changed": 34,
+    "same": 9,
+    "moved": 21,
+    "changed": 43,
     "gone": 0
    },
    "BlueWallet": {
-    "same": 8,
-    "moved": 41,
-    "changed": 9,
-    "gone": 0
+    "same": 4,
+    "moved": 42,
+    "changed": 11,
+    "gone": 1
    },
    "Green": {
-    "same": 44,
-    "moved": 7,
-    "changed": 3,
+    "same": 32,
+    "moved": 18,
+    "changed": 4,
     "gone": 0
    },
    "Muun": {
-    "same": 48,
-    "moved": 0,
-    "changed": 0,
-    "gone": 0
+    "same": 23,
+    "moved": 4,
+    "changed": 11,
+    "gone": 10
    },
    "Phoenix": {
-    "same": 53,
-    "moved": 0,
+    "same": 41,
+    "moved": 12,
     "changed": 0,
     "gone": 0
    },
    "Bitkit": {
-    "same": 26,
-    "moved": 15,
-    "changed": 11,
+    "same": 20,
+    "moved": 19,
+    "changed": 13,
     "gone": 0
    },
    "Blixt": {
-    "same": 33,
-    "moved": 10,
-    "changed": 2,
+    "same": 21,
+    "moved": 17,
+    "changed": 7,
     "gone": 0
    },
    "Zeus": {
-    "same": 9,
-    "moved": 40,
-    "changed": 9,
+    "same": 6,
+    "moved": 36,
+    "changed": 16,
     "gone": 0
    }
   },
@@ -7000,6 +6887,12 @@
     "wallet": "Winnow",
     "fact": "features.multisig",
     "cite": "winnow:LeanApp/WinnowApp/Signers.lean:123-134",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "features.hw_signer",
+    "cite": "winnow:LeanApp/WinnowApp/Main.lean:138-151",
     "status": "changed"
    },
    {
@@ -7118,14 +7011,44 @@
    },
    {
     "wallet": "Winnow",
+    "fact": "features.tor",
+    "cite": "winnow:Lean/Winnow/IO/Gateways.lean:6-11",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
     "fact": "features.seed_standard",
     "cite": "winnow:LeanApp/WinnowApp/Backup.lean:160-163",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "features.license",
+    "cite": "winnow:LICENSE:1",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "features.license",
+    "cite": "winnow:README.md:163",
+    "status": "changed"
+   },
+   {
+    "wallet": "BlueWallet",
+    "fact": "features.multisig",
+    "cite": "bluewallet:screen/wallets/WalletsAddMultisig.tsx:54-58",
     "status": "changed"
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.multisig",
     "cite": "bluewallet:screen/wallets/addMultisigStep2.tsx:226-232",
+    "status": "changed"
+   },
+   {
+    "wallet": "BlueWallet",
+    "fact": "features.coin_control",
+    "cite": "bluewallet:screen/send/SendDetails.tsx:1056-1061",
     "status": "changed"
    },
    {
@@ -7148,9 +7071,81 @@
    },
    {
     "wallet": "Green",
+    "fact": "features.hw_signer",
+    "cite": "green:gaios/HWFlow/Connect/ConnectViewModel.swift:62-78",
+    "status": "changed"
+   },
+   {
+    "wallet": "Green",
     "fact": "features.passphrase",
     "cite": "gdk:src/signer.cpp:32-47",
     "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.multisig",
+    "cite": "muun:libwallet/V4.go:47-48",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.hw_signer",
+    "cite": "muun:libwallet/domain/action/nfc/sign_message_security_card_action_v2.go:65-82",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.hw_signer",
+    "cite": "muun:libwallet/libwallet_init/init.go:170-175",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.fee_bump",
+    "cite": "muun:libwallet/operation/fees.go:84-88",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.taproot",
+    "cite": "muun:libwallet/V5.go:16-24",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.descriptors",
+    "cite": "muun:libwallet/emergencykit/descriptors.go:15-22",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.descriptors",
+    "cite": "muun:libwallet/emergencykit/emergencykit.go:39-44",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.own_server",
+    "cite": "muun:falcon/app/falcon/core/Environment.swift:42",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.own_server",
+    "cite": "muun:libwallet/libwallet_init/init.go:160-161",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.verifies_chain",
+    "cite": "muun:falcon/app/falcon/core/Domain/Action/RealTime/RealTimeDataAction.swift:58-63",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.seed_standard",
+    "cite": "muun:libwallet/recoverycode/recoverycode.go:37-53",
+    "status": "gone"
    },
    {
     "wallet": "Bitkit",
@@ -7162,6 +7157,18 @@
     "wallet": "Bitkit",
     "fact": "features.watch_only",
     "cite": "bitkit:Bitkit/Managers/HwWalletManager.swift:5-7",
+    "status": "changed"
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "features.passphrase",
+    "cite": "bitkit:Bitkit/Views/Onboarding/CreateWalletWithPassphraseView.swift:65",
+    "status": "changed"
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "features.coin_control",
+    "cite": "bitkit:Bitkit/Views/Wallets/Send/SendAmountView.swift:302-323",
     "status": "changed"
    },
    {
@@ -7213,9 +7220,33 @@
     "status": "changed"
    },
    {
+    "wallet": "Blixt",
+    "fact": "features.verifies_chain",
+    "cite": "blixt:src/state/index.ts:695-708",
+    "status": "changed"
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.tor",
+    "cite": "blixt:src/windows/Settings/Settings.tsx:1867-1877",
+    "status": "changed"
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.tor",
+    "cite": "blixt:src/state/index.ts:295-316",
+    "status": "changed"
+   },
+   {
     "wallet": "Zeus",
     "fact": "features.psbt",
     "cite": "zeus:utils/handleAnything.ts:1050-1051",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "features.own_server",
+    "cite": "zeus:utils/LndMobileUtils.ts:222-224",
     "status": "changed"
    },
    {
@@ -7240,6 +7271,12 @@
     "wallet": "Winnow",
     "fact": "profile.engine",
     "cite": "winnow:Lean/Winnow.lean:1-8",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "profile.engine",
+    "cite": "winnow:Lean/Winnow/IO/Transport.lean:3",
     "status": "changed"
    },
    {
@@ -7297,6 +7334,30 @@
     "status": "changed"
    },
    {
+    "wallet": "Winnow",
+    "fact": "profile.libraries",
+    "cite": "winnow:LeanApp/lean-toolchain:1",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "profile.libraries",
+    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:58",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "profile.libraries",
+    "cite": "leannative:framework/lean/LeanNativeShell/Manifest.lean:193",
+    "status": "changed"
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "profile.prebuilt",
+    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:58",
+    "status": "changed"
+   },
+   {
     "wallet": "BlueWallet",
     "fact": "profile.engine",
     "cite": "bluewallet:package.json:132-135",
@@ -7327,6 +7388,12 @@
     "status": "changed"
    },
    {
+    "wallet": "BlueWallet",
+    "fact": "profile.prebuilt",
+    "cite": "bluewallet:patches/react-native-background-fetch+4.4.2.patch:8-12",
+    "status": "gone"
+   },
+   {
     "wallet": "Green",
     "fact": "profile.engine",
     "cite": "green:tools/fetch_gdk_binaries.sh:29",
@@ -7336,6 +7403,66 @@
     "wallet": "Green",
     "fact": "profile.prebuilt",
     "cite": "green:tools/fetch_gdk_binaries.sh:29-37",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.engine",
+    "cite": "muun:libwallet/V5.go:16-24",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.chain_data",
+    "cite": "muun:falcon/app/falcon/core/Environment.swift:42",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.chain_data",
+    "cite": "muun:libwallet/libwallet_init/init.go:160-161",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.third_party",
+    "cite": "muun:libwallet/V4.go:47-48",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.third_party",
+    "cite": "muun:libwallet/V5.go:26-35",
+    "status": "gone"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.libraries",
+    "cite": "muun:falcon/app/Podfile:15-31",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.libraries",
+    "cite": "muun:falcon/app/SPM/Package.swift:15-18",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.libraries",
+    "cite": "muun:libwallet/go.mod:6-35",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.prebuilt",
+    "cite": "muun:falcon/app/pods_dependency_registry.txt:4",
+    "status": "changed"
+   },
+   {
+    "wallet": "Muun",
+    "fact": "profile.prebuilt",
+    "cite": "muun:falcon/app/pods_dependency_registry.txt:14",
     "status": "changed"
    },
    {
@@ -7357,6 +7484,36 @@
     "status": "changed"
    },
    {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:122",
+    "status": "changed"
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:134",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.engine",
+    "cite": "lnd-zeus:lnwallet/btcwallet/btcwallet.go:83-88",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.engine",
+    "cite": "zeus:utils/WalletCreationUtils.ts:71-78",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.chain_data",
+    "cite": "zeus:utils/LndMobileUtils.ts:222-224",
+    "status": "changed"
+   },
+   {
     "wallet": "Zeus",
     "fact": "profile.third_party",
     "cite": "zeus:backends/EmbeddedLND.ts:100-107",
@@ -7364,8 +7521,26 @@
    },
    {
     "wallet": "Zeus",
+    "fact": "profile.third_party",
+    "cite": "lnd-zeus:lnwallet/btcwallet/btcwallet.go:83-88",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
     "fact": "profile.libraries",
     "cite": "zeus:package.json:53",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.libraries",
+    "cite": "zeus:package.json:56",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.libraries",
+    "cite": "zeus:package.json:77",
     "status": "changed"
    },
    {
@@ -7403,17 +7578,17 @@
    },
    {
     "wallet": "Winnow",
-    "fact": "features.hw_signer",
-    "cite": "winnow:LeanApp/WinnowApp/Main.lean:138-151",
-    "status": "moved",
-    "now_at": 217
-   },
-   {
-    "wallet": "Winnow",
     "fact": "features.watch_only",
     "cite": "winnow:LeanApp/WinnowApp/View.lean:13-17",
     "status": "moved",
     "now_at": 16
+   },
+   {
+    "wallet": "Winnow",
+    "fact": "features.passphrase",
+    "cite": "winnow:Lean/Winnow/Keys/BIP39.lean:71-72",
+    "status": "moved",
+    "now_at": 109
    },
    {
     "wallet": "Winnow",
@@ -7427,14 +7602,14 @@
     "fact": "features.passphrase",
     "cite": "winnow:Lean/Winnow/Wallet/Wallet.lean:938",
     "status": "moved",
-    "now_at": 1296
+    "now_at": 1331
    },
    {
     "wallet": "Winnow",
     "fact": "features.coin_control",
     "cite": "winnow:Lean/Winnow/Wallet/Wallet.lean:685",
     "status": "moved",
-    "now_at": 1018
+    "now_at": 1029
    },
    {
     "wallet": "Winnow",
@@ -7448,7 +7623,7 @@
     "fact": "features.coin_control",
     "cite": "winnow:LeanApp/WinnowApp/Multisig.lean:661-665",
     "status": "moved",
-    "now_at": 731
+    "now_at": 739
    },
    {
     "wallet": "Winnow",
@@ -7462,7 +7637,7 @@
     "fact": "features.fee_bump",
     "cite": "winnow:Lean/Winnow/Wallet/Wallet.lean:809-814",
     "status": "moved",
-    "now_at": 1142
+    "now_at": 1153
    },
    {
     "wallet": "Winnow",
@@ -7490,14 +7665,14 @@
     "fact": "features.descriptors",
     "cite": "winnow:Lean/Winnow/Wallet/Wallet.lean:894",
     "status": "moved",
-    "now_at": 1235
+    "now_at": 1246
    },
    {
     "wallet": "Winnow",
     "fact": "features.tor",
     "cite": "winnow:README.md:54-56",
     "status": "moved",
-    "now_at": 77
+    "now_at": 83
    },
    {
     "wallet": "Winnow",
@@ -7525,56 +7700,42 @@
     "fact": "features.cloud_backup",
     "cite": "winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:397-399",
     "status": "moved",
-    "now_at": 422
+    "now_at": 433
    },
    {
     "wallet": "Winnow",
     "fact": "features.cloud_backup",
     "cite": "winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:460-463",
     "status": "moved",
-    "now_at": 488
-   },
-   {
-    "wallet": "Winnow",
-    "fact": "features.license",
-    "cite": "winnow:README.md:163",
-    "status": "moved",
-    "now_at": 287
+    "now_at": 499
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.multisig",
     "cite": "bluewallet:screen/wallets/Add.tsx:294",
     "status": "moved",
-    "now_at": 295
-   },
-   {
-    "wallet": "BlueWallet",
-    "fact": "features.multisig",
-    "cite": "bluewallet:screen/wallets/WalletsAddMultisig.tsx:54-58",
-    "status": "moved",
-    "now_at": 55
+    "now_at": 292
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.hw_signer",
     "cite": "bluewallet:class/wallets/abstract-wallet.ts:321-337",
     "status": "moved",
-    "now_at": 325
+    "now_at": 328
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.hw_signer",
     "cite": "bluewallet:class/wallets/abstract-wallet.ts:339-347",
     "status": "moved",
-    "now_at": 343
+    "now_at": 346
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.hw_signer",
     "cite": "bluewallet:screen/send/ScanQRCode.tsx:165-170",
     "status": "moved",
-    "now_at": 167
+    "now_at": 182
    },
    {
     "wallet": "BlueWallet",
@@ -7582,6 +7743,27 @@
     "cite": "bluewallet:screen/wallets/WalletDetails.tsx:813",
     "status": "moved",
     "now_at": 865
+   },
+   {
+    "wallet": "BlueWallet",
+    "fact": "features.psbt",
+    "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:259",
+    "status": "moved",
+    "now_at": 260
+   },
+   {
+    "wallet": "BlueWallet",
+    "fact": "features.psbt",
+    "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:270-280",
+    "status": "moved",
+    "now_at": 271
+   },
+   {
+    "wallet": "BlueWallet",
+    "fact": "features.psbt",
+    "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:314",
+    "status": "moved",
+    "now_at": 315
    },
    {
     "wallet": "BlueWallet",
@@ -7602,7 +7784,7 @@
     "fact": "features.passphrase",
     "cite": "bluewallet:navigation/AddWalletStack.tsx:246-262",
     "status": "moved",
-    "now_at": 253
+    "now_at": 245
    },
    {
     "wallet": "BlueWallet",
@@ -7610,13 +7792,6 @@
     "cite": "bluewallet:class/wallet-import.ts:146-148",
     "status": "moved",
     "now_at": 174
-   },
-   {
-    "wallet": "BlueWallet",
-    "fact": "features.coin_control",
-    "cite": "bluewallet:screen/send/SendDetails.tsx:1056-1061",
-    "status": "moved",
-    "now_at": 1077
    },
    {
     "wallet": "BlueWallet",
@@ -7651,14 +7826,14 @@
     "fact": "features.taproot",
     "cite": "bluewallet:navigation/AddWalletStack.tsx:155-159",
     "status": "moved",
-    "now_at": 151
+    "now_at": 143
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.taproot",
     "cite": "bluewallet:screen/wallets/Add.tsx:250-252",
     "status": "moved",
-    "now_at": 251
+    "now_at": 248
    },
    {
     "wallet": "BlueWallet",
@@ -7679,7 +7854,7 @@
     "fact": "features.descriptors",
     "cite": "bluewallet:class/wallets/multisig-hd-wallet.ts:634-640",
     "status": "moved",
-    "now_at": 662
+    "now_at": 670
    },
    {
     "wallet": "BlueWallet",
@@ -7707,21 +7882,21 @@
     "fact": "features.verifies_chain",
     "cite": "bluewallet:blue_modules/BlueElectrum.ts:1034-1038",
     "status": "moved",
-    "now_at": 951
+    "now_at": 1004
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.verifies_chain",
     "cite": "bluewallet:blue_modules/BlueElectrum.ts:1128-1131",
     "status": "moved",
-    "now_at": 1053
+    "now_at": 1123
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.verifies_chain",
     "cite": "bluewallet:blue_modules/BlueElectrum.ts:1609-1616",
     "status": "moved",
-    "now_at": 1551
+    "now_at": 1629
    },
    {
     "wallet": "BlueWallet",
@@ -7735,14 +7910,14 @@
     "fact": "features.tor",
     "cite": "bluewallet:loc/en.json:253",
     "status": "moved",
-    "now_at": 257
+    "now_at": 256
    },
    {
     "wallet": "BlueWallet",
     "fact": "features.tor",
     "cite": "bluewallet:blue_modules/BlueElectrum.ts:1453",
     "status": "moved",
-    "now_at": 1395
+    "now_at": 1473
    },
    {
     "wallet": "BlueWallet",
@@ -7756,7 +7931,7 @@
     "fact": "features.seed_standard",
     "cite": "bluewallet:screen/wallets/Add.tsx:284-286",
     "status": "moved",
-    "now_at": 285
+    "now_at": 282
    },
    {
     "wallet": "BlueWallet",
@@ -7770,7 +7945,7 @@
     "fact": "features.cloud_backup",
     "cite": "bluewallet:class/blue-app.ts:709",
     "status": "moved",
-    "now_at": 717
+    "now_at": 702
    },
    {
     "wallet": "BlueWallet",
@@ -7781,6 +7956,41 @@
    },
    {
     "wallet": "Green",
+    "fact": "features.hw_signer",
+    "cite": "green:hw/Jade/QrJadeConnection.swift:11",
+    "status": "moved",
+    "now_at": 10
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.psbt",
+    "cite": "green:gaios/Sendflow/ViewModels/SendTxConfirmViewModel.swift:131-133",
+    "status": "moved",
+    "now_at": 124
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.passphrase",
+    "cite": "green:gaios/Home/Controllers/LoginViewController.swift:485-492",
+    "status": "moved",
+    "now_at": 481
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.passphrase",
+    "cite": "green:gaios/Home/Controllers/LoginViewController.swift:579-580",
+    "status": "moved",
+    "now_at": 580
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.coin_control",
+    "cite": "green:gaios/Sendflow/Coordinators/SendCoordinator.swift:296-302",
+    "status": "moved",
+    "now_at": 300
+   },
+   {
+    "wallet": "Green",
     "fact": "features.taproot",
     "cite": "gdk:src/ga_auth_handlers.cpp:1257-1260",
     "status": "moved",
@@ -7788,17 +7998,31 @@
    },
    {
     "wallet": "Green",
+    "fact": "features.own_server",
+    "cite": "green:gaios/AppSettings/AppSettingsViewController.swift:73-78",
+    "status": "moved",
+    "now_at": 89
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.own_server",
+    "cite": "green:core/wallet/WalletManager.swift:423-425",
+    "status": "moved",
+    "now_at": 479
+   },
+   {
+    "wallet": "Green",
     "fact": "features.verifies_chain",
     "cite": "gdk:CHANGELOG.md:174-176",
     "status": "moved",
-    "now_at": 198
+    "now_at": 220
    },
    {
     "wallet": "Green",
     "fact": "features.verifies_chain",
     "cite": "gdk:src/ga_session.cpp:2313-2316",
     "status": "moved",
-    "now_at": 2322
+    "now_at": 2330
    },
    {
     "wallet": "Green",
@@ -7806,6 +8030,111 @@
     "cite": "gdk:src/session_impl.cpp:101-105",
     "status": "moved",
     "now_at": 102
+   },
+   {
+    "wallet": "Green",
+    "fact": "features.cloud_backup",
+    "cite": "gdk:src/ga_session.cpp:1048-1056",
+    "status": "moved",
+    "now_at": 1056
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.multisig",
+    "cite": "muun:falcon/app/falcon/core/Domain/Action/Address/AddressActions.swift:81-92",
+    "status": "moved",
+    "now_at": 83
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.hw_signer",
+    "cite": "muun:falcon/app/falcon/Presentation/Screen/NewOperation/NewOperationPresenter.swift:646-653",
+    "status": "moved",
+    "now_at": 656
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.watch_only",
+    "cite": "muun:falcon/app/falcon/Presentation/Screen/GetStarted/GetStartedViewController.swift:50-58",
+    "status": "moved",
+    "now_at": 54
+   },
+   {
+    "wallet": "Muun",
+    "fact": "features.cloud_backup",
+    "cite": "muun:falcon/app/falcon/Presentation/Screen/SecurityCenter/EmergencyKit/Share/ShareEmergencyKitPresenter.swift:96-115",
+    "status": "moved",
+    "now_at": 80
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.hw_signer",
+    "cite": "phoenix:phoenix-ios/phoenix-ios/views/configuration/advanced/wallet/SpendOnChainFunds.swift:583-604",
+    "status": "moved",
+    "now_at": 666
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.psbt",
+    "cite": "phoenix:phoenix-ios/phoenix-ios/views/configuration/advanced/wallet/SpendOnChainFunds.swift:583-604",
+    "status": "moved",
+    "now_at": 666
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.coin_control",
+    "cite": "phoenix:phoenix-ios/phoenix-ios/views/configuration/advanced/wallet/SpendOnChainFunds.swift:173",
+    "status": "moved",
+    "now_at": 192
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.coin_control",
+    "cite": "lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/ElectrumMiniWallet.kt:99-106",
+    "status": "moved",
+    "now_at": 119
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.coin_control",
+    "cite": "phoenix:phoenix-ios/phoenix-ios/views/configuration/advanced/wallet/SwapInWalletDetails.swift:223-246",
+    "status": "moved",
+    "now_at": 227
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.descriptors",
+    "cite": "lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/crypto/KeyManager.kt:268-270",
+    "status": "moved",
+    "now_at": 269
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.verifies_chain",
+    "cite": "lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/ElectrumMiniWallet.kt:197-200",
+    "status": "moved",
+    "now_at": 217
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.tor",
+    "cite": "phoenix:phoenix-shared/src/commonMain/kotlin/fr.acinq.phoenix/managers/PeerManager.kt:172",
+    "status": "moved",
+    "now_at": 175
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "features.license",
+    "cite": "phoenix:README.md:53",
+    "status": "moved",
+    "now_at": 52
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "features.multisig",
+    "cite": "synonym-ldk-node:src/builder.rs:1385-1404",
+    "status": "moved",
+    "now_at": 1500
    },
    {
     "wallet": "Bitkit",
@@ -7819,42 +8148,49 @@
     "fact": "features.psbt",
     "cite": "bitkit:Bitkit/Managers/HwWalletManager.swift:1177",
     "status": "moved",
-    "now_at": 1539
+    "now_at": 1664
    },
    {
     "wallet": "Bitkit",
     "fact": "features.psbt",
     "cite": "bitkit:Bitkit/Views/Settings/DevSettingsView.swift:59-61",
     "status": "moved",
-    "now_at": 57
+    "now_at": 46
    },
    {
     "wallet": "Bitkit",
-    "fact": "features.coin_control",
-    "cite": "bitkit:Bitkit/Views/Wallets/Send/SendAmountView.swift:302-323",
+    "fact": "features.passphrase",
+    "cite": "bitkit:Bitkit/Views/Onboarding/RestoreWalletView.swift:198-201",
     "status": "moved",
-    "now_at": 470
+    "now_at": 199
    },
    {
     "wallet": "Bitkit",
     "fact": "features.fee_bump",
     "cite": "bitkit:Bitkit/Views/Wallets/Activity/ActivityItemView.swift:562-572",
     "status": "moved",
-    "now_at": 569
+    "now_at": 604
    },
    {
     "wallet": "Bitkit",
     "fact": "features.fee_bump",
     "cite": "synonym-ldk-node:src/wallet/mod.rs:827",
     "status": "moved",
-    "now_at": 884
+    "now_at": 904
    },
    {
     "wallet": "Bitkit",
     "fact": "features.taproot",
     "cite": "bitkit:Bitkit/ViewModels/SettingsViewModel.swift:576",
     "status": "moved",
-    "now_at": 723
+    "now_at": 729
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "features.taproot",
+    "cite": "synonym-ldk-node:src/builder.rs:1399-1402",
+    "status": "moved",
+    "now_at": 1514
    },
    {
     "wallet": "Bitkit",
@@ -7882,63 +8218,119 @@
     "fact": "features.verifies_chain",
     "cite": "synonym-ldk-node:src/chain/electrum.rs:671",
     "status": "moved",
-    "now_at": 731
+    "now_at": 1173
    },
    {
     "wallet": "Bitkit",
     "fact": "features.verifies_chain",
     "cite": "synonym-ldk-node:src/chain/electrum.rs:785",
     "status": "moved",
-    "now_at": 924
+    "now_at": 1532
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "features.seed_standard",
+    "cite": "synonym-ldk-node:src/builder.rs:1385-1404",
+    "status": "moved",
+    "now_at": 1500
    },
    {
     "wallet": "Bitkit",
     "fact": "features.cloud_backup",
     "cite": "vss-rust-client-ffi:src/implementation.rs:248-256",
     "status": "moved",
-    "now_at": 252
+    "now_at": 268
    },
    {
     "wallet": "Bitkit",
     "fact": "features.license",
     "cite": "bitkit:README.md:258-261",
     "status": "moved",
-    "now_at": 262
+    "now_at": 265
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.multisig",
+    "cite": "blixt:src/state/index.ts:795-797",
+    "status": "moved",
+    "now_at": 788
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.hw_signer",
+    "cite": "blixt:src/state/index.ts:795-797",
+    "status": "moved",
+    "now_at": 788
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.hw_signer",
+    "cite": "blixt:src/state/index.ts:674-698",
+    "status": "moved",
+    "now_at": 667
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.watch_only",
+    "cite": "blixt:src/state/index.ts:778-782",
+    "status": "moved",
+    "now_at": 771
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.passphrase",
+    "cite": "blixt:src/windows/Welcome/Restore.tsx:310-314",
+    "status": "moved",
+    "now_at": 311
    },
    {
     "wallet": "Blixt",
     "fact": "features.own_server",
     "cite": "blixt:src/windows/Settings/Settings.tsx:1670-1680",
     "status": "moved",
-    "now_at": 1731
+    "now_at": 1758
    },
    {
     "wallet": "Blixt",
     "fact": "features.own_server",
     "cite": "blixt:src/windows/Settings/Settings.tsx:750-785",
     "status": "moved",
-    "now_at": 755
+    "now_at": 778
    },
    {
     "wallet": "Blixt",
-    "fact": "features.tor",
-    "cite": "blixt:src/windows/Settings/Settings.tsx:1867-1877",
+    "fact": "features.own_server",
+    "cite": "blixt:src/windows/Settings/PowerUserTools.tsx:696-704",
     "status": "moved",
-    "now_at": 1935
+    "now_at": 702
    },
    {
     "wallet": "Blixt",
     "fact": "features.tor",
     "cite": "blixt:locales/en.json:958",
     "status": "moved",
-    "now_at": 977
+    "now_at": 989
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.seed_standard",
+    "cite": "blixt:src/state/index.ts:628-632",
+    "status": "moved",
+    "now_at": 621
    },
    {
     "wallet": "Blixt",
     "fact": "features.cloud_backup",
     "cite": "blixt:locales/en.json:1241-1242",
     "status": "moved",
-    "now_at": 1260
+    "now_at": 1286
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.license",
+    "cite": "blixt:README.md:157-159",
+    "status": "moved",
+    "now_at": 160
    },
    {
     "wallet": "Zeus",
@@ -7966,7 +8358,7 @@
     "fact": "features.hw_signer",
     "cite": "zeus:locales/en.json:426",
     "status": "moved",
-    "now_at": 433
+    "now_at": 440
    },
    {
     "wallet": "Zeus",
@@ -7994,35 +8386,35 @@
     "fact": "features.watch_only",
     "cite": "zeus:utils/handleAnything.ts:1122-1129",
     "status": "moved",
-    "now_at": 1177
+    "now_at": 1234
    },
    {
     "wallet": "Zeus",
     "fact": "features.passphrase",
     "cite": "zeus:utils/LndMobileUtils.ts:1316-1322",
     "status": "moved",
-    "now_at": 1350
+    "now_at": 1121
    },
    {
     "wallet": "Zeus",
     "fact": "features.passphrase",
     "cite": "zeus:views/Settings/SeedRecovery.tsx:924-931",
     "status": "moved",
-    "now_at": 932
+    "now_at": 945
    },
    {
     "wallet": "Zeus",
     "fact": "features.passphrase",
     "cite": "zeus:utils/WalletCreationUtils.ts:126",
     "status": "moved",
-    "now_at": 129
+    "now_at": 224
    },
    {
     "wallet": "Zeus",
     "fact": "features.coin_control",
     "cite": "zeus:views/Send.tsx:1015-1020",
     "status": "moved",
-    "now_at": 1087
+    "now_at": 1226
    },
    {
     "wallet": "Zeus",
@@ -8036,35 +8428,35 @@
     "fact": "features.fee_bump",
     "cite": "lnd-zeus:lnrpc/walletrpc/walletkit.proto:316-321",
     "status": "moved",
-    "now_at": 323
+    "now_at": 324
    },
    {
     "wallet": "Zeus",
     "fact": "features.fee_bump",
     "cite": "zeus:backends/LdkNode.ts:2177",
     "status": "moved",
-    "now_at": 2385
+    "now_at": 2652
    },
    {
     "wallet": "Zeus",
     "fact": "features.taproot",
     "cite": "zeus:views/Receive.tsx:1127-1133",
     "status": "moved",
-    "now_at": 1290
+    "now_at": 1293
    },
    {
     "wallet": "Zeus",
     "fact": "features.taproot",
     "cite": "zeus:backends/EmbeddedLND.ts:586",
     "status": "moved",
-    "now_at": 689
+    "now_at": 709
    },
    {
     "wallet": "Zeus",
     "fact": "features.taproot",
     "cite": "zeus:backends/LdkNode.ts:2176",
     "status": "moved",
-    "now_at": 2384
+    "now_at": 2651
    },
    {
     "wallet": "Zeus",
@@ -8078,105 +8470,84 @@
     "fact": "features.descriptors",
     "cite": "zeus:utils/handleAnything.ts:1094-1118",
     "status": "moved",
-    "now_at": 1149
-   },
-   {
-    "wallet": "Zeus",
-    "fact": "features.own_server",
-    "cite": "zeus:utils/LndMobileUtils.ts:222-224",
-    "status": "moved",
-    "now_at": 225
+    "now_at": 1206
    },
    {
     "wallet": "Zeus",
     "fact": "features.own_server",
     "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:213-218",
     "status": "moved",
-    "now_at": 211
+    "now_at": 232
    },
    {
     "wallet": "Zeus",
     "fact": "features.own_server",
     "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:258-270",
     "status": "moved",
-    "now_at": 256
+    "now_at": 279
    },
    {
     "wallet": "Zeus",
     "fact": "features.verifies_chain",
     "cite": "zeus:utils/LndMobileUtils.ts:270",
     "status": "moved",
-    "now_at": 273
+    "now_at": 200
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "features.verifies_chain",
+    "cite": "lnd-zeus:config_builder.go:1876",
+    "status": "moved",
+    "now_at": 2007
    },
    {
     "wallet": "Zeus",
     "fact": "features.tor",
     "cite": "zeus:views/Settings/WalletConfiguration.tsx:1462-1465",
     "status": "moved",
-    "now_at": 1641
+    "now_at": 1788
    },
    {
     "wallet": "Zeus",
     "fact": "features.tor",
     "cite": "zeus:stores/SettingsStore.ts:1608",
     "status": "moved",
-    "now_at": 1683
+    "now_at": 1762
    },
    {
     "wallet": "Zeus",
     "fact": "features.seed_standard",
     "cite": "zeus:utils/LndMobileUtils.ts:1295",
     "status": "moved",
-    "now_at": 1328
+    "now_at": 1099
    },
    {
     "wallet": "Zeus",
     "fact": "features.seed_standard",
     "cite": "zeus:views/Settings/Seed.tsx:319-321",
     "status": "moved",
-    "now_at": 321
+    "now_at": 379
    },
    {
     "wallet": "Zeus",
     "fact": "features.cloud_backup",
     "cite": "zeus:stores/ChannelBackupStore.ts:95",
     "status": "moved",
-    "now_at": 156
+    "now_at": 158
    },
    {
     "wallet": "Zeus",
     "fact": "features.cloud_backup",
     "cite": "zeus:utils/LdkNodeUtils.ts:47",
     "status": "moved",
-    "now_at": 48
-   },
-   {
-    "wallet": "Winnow",
-    "fact": "profile.libraries",
-    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:58",
-    "status": "moved",
-    "now_at": 68
-   },
-   {
-    "wallet": "Winnow",
-    "fact": "profile.libraries",
-    "cite": "leannative:framework/lean/LeanNativeShell/Manifest.lean:193",
-    "status": "moved",
-    "now_at": 219
-   },
-   {
-    "wallet": "Winnow",
-    "fact": "profile.prebuilt",
-    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:58",
-    "status": "moved",
-    "now_at": 68
+    "now_at": 150
    },
    {
     "wallet": "Winnow",
     "fact": "profile.prebuilt",
     "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:67-78",
     "status": "moved",
-    "now_at": 77
+    "now_at": 453
    },
    {
     "wallet": "BlueWallet",
@@ -8190,7 +8561,7 @@
     "fact": "profile.engine",
     "cite": "bluewallet:package.json:144",
     "status": "moved",
-    "now_at": 147
+    "now_at": 151
    },
    {
     "wallet": "BlueWallet",
@@ -8225,7 +8596,7 @@
     "fact": "profile.third_party",
     "cite": "bluewallet:class/wallets/lightning-ark-wallet.ts:94",
     "status": "moved",
-    "now_at": 97
+    "now_at": 99
    },
    {
     "wallet": "Green",
@@ -8249,93 +8620,121 @@
     "now_at": 866
    },
    {
+    "wallet": "Green",
+    "fact": "profile.libraries",
+    "cite": "green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:77",
+    "status": "moved",
+    "now_at": 59
+   },
+   {
+    "wallet": "Green",
+    "fact": "profile.libraries",
+    "cite": "green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:149",
+    "status": "moved",
+    "now_at": 131
+   },
+   {
+    "wallet": "Green",
+    "fact": "profile.libraries",
+    "cite": "green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:68",
+    "status": "moved",
+    "now_at": 50
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "profile.engine",
+    "cite": "phoenix:phoenix-shared/build.gradle.kts:85",
+    "status": "moved",
+    "now_at": 79
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "profile.libraries",
+    "cite": "phoenix:phoenix-shared/build.gradle.kts:85-93",
+    "status": "moved",
+    "now_at": 79
+   },
+   {
+    "wallet": "Phoenix",
+    "fact": "profile.prebuilt",
+    "cite": "phoenix:phoenix-shared/build.gradle.kts:85-93",
+    "status": "moved",
+    "now_at": 79
+   },
+   {
+    "wallet": "Bitkit",
+    "fact": "profile.engine",
+    "cite": "synonym-ldk-node:src/builder.rs:1384-1402",
+    "status": "moved",
+    "now_at": 1499
+   },
+   {
     "wallet": "Bitkit",
     "fact": "profile.chain_data",
     "cite": "bitkit:Bitkit/Constants/Env.swift:191",
     "status": "moved",
-    "now_at": 222
+    "now_at": 215
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.engine",
+    "cite": "lnd-blixt:lnwallet/btcwallet/btcwallet.go:83-88",
+    "status": "moved",
+    "now_at": 84
    },
    {
     "wallet": "Blixt",
     "fact": "profile.chain_data",
     "cite": "blixt:src/windows/Settings/Settings.tsx:1670-1680",
     "status": "moved",
-    "now_at": 1731
+    "now_at": 1758
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:70",
+    "status": "moved",
+    "now_at": 73
    },
    {
     "wallet": "Blixt",
     "fact": "profile.libraries",
     "cite": "blixt:package.json:104",
     "status": "moved",
-    "now_at": 103
-   },
-   {
-    "wallet": "Blixt",
-    "fact": "profile.libraries",
-    "cite": "blixt:package.json:122",
-    "status": "moved",
-    "now_at": 121
-   },
-   {
-    "wallet": "Blixt",
-    "fact": "profile.libraries",
-    "cite": "blixt:package.json:134",
-    "status": "moved",
-    "now_at": 133
+    "now_at": 106
    },
    {
     "wallet": "Blixt",
     "fact": "profile.libraries",
     "cite": "blixt:package.json:145",
     "status": "moved",
-    "now_at": 144
+    "now_at": 146
    },
    {
     "wallet": "Zeus",
     "fact": "profile.engine",
     "cite": "zeus:utils/WalletCreationUtils.ts:109-126",
     "status": "moved",
-    "now_at": 112
-   },
-   {
-    "wallet": "Zeus",
-    "fact": "profile.engine",
-    "cite": "zeus:utils/WalletCreationUtils.ts:71-78",
-    "status": "moved",
-    "now_at": 74
+    "now_at": 207
    },
    {
     "wallet": "Zeus",
     "fact": "profile.chain_data",
     "cite": "zeus:stores/SettingsStore.ts:1476-1482",
     "status": "moved",
-    "now_at": 1543
-   },
-   {
-    "wallet": "Zeus",
-    "fact": "profile.chain_data",
-    "cite": "zeus:utils/LndMobileUtils.ts:222-224",
-    "status": "moved",
-    "now_at": 225
+    "now_at": 1620
    },
    {
     "wallet": "Zeus",
     "fact": "profile.chain_data",
     "cite": "zeus:utils/LdkNodeUtils.ts:26-27",
     "status": "moved",
-    "now_at": 27
+    "now_at": 129
    },
    {
     "wallet": "Zeus",
     "fact": "profile.libraries",
     "cite": "zeus:package.json:55",
-    "status": "moved",
-    "now_at": 65
-   },
-   {
-    "wallet": "Zeus",
-    "fact": "profile.libraries",
-    "cite": "zeus:package.json:56",
     "status": "moved",
     "now_at": 66
    },
@@ -8344,14 +8743,7 @@
     "fact": "profile.libraries",
     "cite": "zeus:package.json:59",
     "status": "moved",
-    "now_at": 69
-   },
-   {
-    "wallet": "Zeus",
-    "fact": "profile.libraries",
-    "cite": "zeus:package.json:77",
-    "status": "moved",
-    "now_at": 87
+    "now_at": 70
    },
    {
     "wallet": "Zeus",
@@ -10591,6 +10983,131 @@
      "cc_gt_30": 82,
      "max_cc": 246,
      "packages": 1445,
+     "vendored_lines": 4051
+    }
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "method": 2,
+   "sources": {
+    "winnow": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+    "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+    "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
+    "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+    "bitkit": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
+    "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
+    "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+    "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+    "paykit-rs": "0b9c63d25dbd0cd5e7cf6ec577bc170732d350be",
+    "vss-rust-client-ffi": "3f821780c63de0faf9eb2590336eababf2e3277b",
+    "blixt": "2f5cf402cc7da167cdb458444945d2cba2ea6d6f",
+    "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
+    "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+    "zeus": "bf475fb58417db983db1542c0ceb9441976f88f2",
+    "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
+    "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+    "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
+    "bluewallet": "aa6a8f6b5d4843f6894040618ca2473878bc8583",
+    "green": "0e7714726277974d3ce110ea99f941885e7351a9",
+    "gdk": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+    "muun": "d96360342238e918c5eedcecc60a695f4491a39d"
+   },
+   "wallets": {
+    "Winnow": {
+     "lines": 30470,
+     "lines_app": 12900,
+     "lines_bitcoin": 17570,
+     "lines_engine": 10125,
+     "characters": 1346282,
+     "functions": 3951,
+     "cc_gt_12": 176,
+     "cc_gt_30": 17,
+     "max_cc": 51,
+     "packages": 0,
+     "vendored_lines": 0
+    },
+    "BlueWallet": {
+     "lines": 61515,
+     "lines_app": 61515,
+     "characters": 1780442,
+     "functions": 1938,
+     "cc_gt_12": 151,
+     "cc_gt_30": 48,
+     "max_cc": 289,
+     "packages": 915,
+     "vendored_lines": 5136
+    },
+    "Green": {
+     "lines": 71519,
+     "lines_app": 71519,
+     "lines_engine": 34692,
+     "characters": 2058887,
+     "functions": 6960,
+     "cc_gt_12": 87,
+     "cc_gt_30": 7,
+     "max_cc": 45,
+     "packages": 149,
+     "vendored_lines": 0
+    },
+    "Muun": {
+     "lines": 110234,
+     "lines_app": 59374,
+     "lines_bitcoin": 50860,
+     "characters": 3076143,
+     "functions": 7987,
+     "cc_gt_12": 62,
+     "cc_gt_30": 0,
+     "max_cc": 26,
+     "packages": 137,
+     "vendored_lines": 30238
+    },
+    "Phoenix": {
+     "lines": 72987,
+     "lines_app": 72987,
+     "lines_engine": 29245,
+     "characters": 1906647,
+     "functions": 4707,
+     "cc_gt_12": 77,
+     "cc_gt_30": 9,
+     "max_cc": 155,
+     "packages": 58,
+     "vendored_lines": 0
+    },
+    "Bitkit": {
+     "lines": 148483,
+     "lines_app": 148483,
+     "lines_engine": 131130,
+     "characters": 4472509,
+     "functions": 9439,
+     "cc_gt_12": 242,
+     "cc_gt_30": 40,
+     "max_cc": 129,
+     "packages": 770,
+     "vendored_lines": 0
+    },
+    "Blixt": {
+     "lines": 37873,
+     "lines_app": 37873,
+     "lines_engine": 239985,
+     "characters": 990700,
+     "functions": 1142,
+     "cc_gt_12": 62,
+     "cc_gt_30": 20,
+     "max_cc": 152,
+     "packages": 686,
+     "vendored_lines": 0
+    },
+    "Zeus": {
+     "lines": 215132,
+     "lines_app": 215132,
+     "lines_engine": 271130,
+     "characters": 4297087,
+     "functions": 5884,
+     "cc_gt_12": 413,
+     "cc_gt_30": 89,
+     "max_cc": 246,
+     "packages": 1453,
      "vendored_lines": 4051
     }
    }
