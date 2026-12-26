@@ -37,11 +37,12 @@
   "patches": [
    "@bugsnag+react-native+9.1.0.patch",
    "README.md",
-   "react-native-background-fetch+4.4.2.patch",
+   "react-native-background-fetch+4.5.0.patch",
    "react-native-context-menu-view+1.21.0.patch",
    "react-native-notifications+5.2.2.patch",
+   "react-native-prompt-android+1.0.0.patch",
    "react-native-reanimated+4.7.1.patch",
-   "react-native-screens+4.30.0.patch"
+   "react-native-screens+4.31.0.patch"
   ],
   "copied_lines": 5136
  },
@@ -54,88 +55,8 @@
  },
  "Muun": {
   "copied_packages": {
-   "falcon/app/Pods/AppAuth": {
-    "lines": 4726,
-    "counted": "source"
-   },
-   "falcon/app/Pods/Dip": {
-    "lines": 1191,
-    "counted": "source"
-   },
-   "falcon/app/Pods/Firebase": {
-    "lines": 51,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseAnalytics": {
-    "lines": 4098,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseCore": {
-    "lines": 1934,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseCoreExtension": {
-    "lines": 240,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseCoreInternal": {
-    "lines": 654,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseCrashlytics": {
-    "lines": 15302,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseInstallations": {
-    "lines": 2465,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseMessaging": {
-    "lines": 7008,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseRemoteConfigInterop": {
-    "lines": 46,
-    "counted": "source"
-   },
-   "falcon/app/Pods/FirebaseSessions": {
-    "lines": 1573,
-    "counted": "source"
-   },
    "falcon/app/Pods/GRDB.swift": {
     "lines": 19698,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GTMAppAuth": {
-    "lines": 911,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GTMSessionFetcher": {
-    "lines": 8312,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GoogleAPIClientForREST": {
-    "lines": 5604,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GoogleDataTransport": {
-    "lines": 4808,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GoogleSignIn": {
-    "lines": 3388,
-    "counted": "source"
-   },
-   "falcon/app/Pods/GoogleUtilities": {
-    "lines": 4263,
-    "counted": "source"
-   },
-   "falcon/app/Pods/PromisesObjC": {
-    "lines": 1740,
-    "counted": "source"
-   },
-   "falcon/app/Pods/PromisesSwift": {
-    "lines": 807,
     "counted": "source"
    },
    "falcon/app/Pods/RxBlocking": {
@@ -149,75 +70,20 @@
    "falcon/app/Pods/RxSwift": {
     "lines": 9293,
     "counted": "source"
-   },
-   "falcon/app/Pods/nanopb": {
-    "lines": 2335,
-    "counted": "source"
    }
   },
   "nested_licenses": [
-   "/falcon/app/Pods/AppAuth/LICENSE",
-   "/falcon/app/Pods/Dip/LICENSE",
-   "/falcon/app/Pods/Firebase/LICENSE",
-   "/falcon/app/Pods/FirebaseCore/LICENSE",
-   "/falcon/app/Pods/FirebaseCoreExtension/LICENSE",
-   "/falcon/app/Pods/FirebaseCoreInternal/LICENSE",
-   "/falcon/app/Pods/FirebaseCrashlytics/Crashlytics/LICENSE",
-   "/falcon/app/Pods/FirebaseInstallations/LICENSE",
-   "/falcon/app/Pods/FirebaseMessaging/LICENSE",
-   "/falcon/app/Pods/FirebaseRemoteConfigInterop/LICENSE",
-   "/falcon/app/Pods/FirebaseSessions/LICENSE",
    "/falcon/app/Pods/GRDB.swift/LICENSE",
-   "/falcon/app/Pods/GTMAppAuth/LICENSE",
-   "/falcon/app/Pods/GTMSessionFetcher/LICENSE",
-   "/falcon/app/Pods/GoogleAPIClientForREST/LICENSE",
-   "/falcon/app/Pods/GoogleDataTransport/LICENSE",
-   "/falcon/app/Pods/GoogleSignIn/LICENSE",
-   "/falcon/app/Pods/GoogleUtilities/LICENSE",
-   "/falcon/app/Pods/PromisesObjC/LICENSE",
-   "/falcon/app/Pods/PromisesSwift/LICENSE",
    "/falcon/app/Pods/RxBlocking/LICENSE.md",
    "/falcon/app/Pods/RxGRDB/LICENSE",
    "/falcon/app/Pods/RxSwift/LICENSE.md",
-   "/falcon/app/Pods/SwiftGen/LICENCE",
-   "/falcon/app/Pods/SwiftLint/LICENSE",
-   "/falcon/app/Pods/nanopb/LICENSE.txt",
    "/libwallet/LICENSE",
-   "/libwallet/data/emergency_kit/resources/fonts/LICENSE",
+   "/libwallet/subsystems/emergency_kit/internal/data/resources/fonts/LICENSE",
    "/prover/libs/plonky2-sha256/LICENSE"
   ],
-  "binaries": [
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64_x86_64-maccatalyst/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/ios-arm64_x86_64-simulator/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/macos-arm64_x86_64/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/tvos-arm64/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/FirebaseAnalytics/Frameworks/FirebaseAnalytics.xcframework/tvos-arm64_x86_64-simulator/FirebaseAnalytics.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64_x86_64-maccatalyst/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/ios-arm64_x86_64-simulator/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/macos-arm64_x86_64/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/tvos-arm64/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurement.xcframework/tvos-arm64_x86_64-simulator/GoogleAppMeasurement.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64_x86_64-maccatalyst/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/ios-arm64_x86_64-simulator/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/macos-arm64_x86_64/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/tvos-arm64/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/GoogleAppMeasurement/Frameworks/GoogleAppMeasurementIdentitySupport.xcframework/tvos-arm64_x86_64-simulator/GoogleAppMeasurementIdentitySupport.framework",
-   "/falcon/app/Pods/SwiftGen/lib/Commander.framework",
-   "/falcon/app/Pods/SwiftGen/lib/Kanna.framework",
-   "/falcon/app/Pods/SwiftGen/lib/PathKit.framework",
-   "/falcon/app/Pods/SwiftGen/lib/Stencil.framework",
-   "/falcon/app/Pods/SwiftGen/lib/StencilSwiftKit.framework",
-   "/falcon/app/Pods/SwiftGen/lib/SwiftGenKit.framework",
-   "/falcon/app/Pods/SwiftGen/lib/Yams.framework"
-  ],
+  "binaries": [],
   "patches": [],
-  "copied_lines": 101694
+  "copied_lines": 30238
  },
  "Phoenix": {
   "copied_packages": {},
@@ -237,7 +103,11 @@
   "copied_packages": {},
   "nested_licenses": [],
   "binaries": [],
-  "patches": [],
+  "patches": [
+   "react-native-macos@0.83.2.patch",
+   "react-native-screens@4.25.0.patch",
+   "react-native-svg@15.15.5.patch"
+  ],
   "copied_lines": 0
  },
  "Zeus": {
@@ -263,11 +133,12 @@
    "patch-jcenter.mjs",
    "patch-keychain-atomic-update.mjs",
    "patch-keychain-atomic-update.test.ts",
-   "patch-keychain-cloudsync.mjs",
    "patch-native-event-emitter.mjs",
    "patch-noble-hashes.mjs",
    "patch-react-native-notifications.mjs",
-   "patch-reanimated-set-fixes.mjs"
+   "patch-vision-camera-nullability.mjs",
+   "verify-keychain-cloudsync.mjs",
+   "verify-keychain-cloudsync.test.ts"
   ],
   "copied_lines": 4051
  }

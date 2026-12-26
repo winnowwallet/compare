@@ -22,6 +22,7 @@ from common import CONFIG, DATA, ROOT, resolve, source_dir, write_json
 
 MAVEN_MIRRORS = ['https://repo.maven.apache.org/maven2', 'https://maven-central.storage-download.googleapis.com/maven2']
 MAVEN_CACHE = ROOT / '.cache/maven'
+GO_PROXY = f'{(ROOT / "locks/goproxy").as_uri()},https://proxy.golang.org,direct'
 KOTLIN_RUNTIME = {'org.jetbrains.kotlin:kotlin-stdlib', 'org.jetbrains.kotlin:kotlin-stdlib-common'}
 
 
@@ -209,10 +210,17 @@ def maven(spec):
 
 
 # ── Rust and Go ───────────────────────────────────────────────
+def listing(command, **kwargs):
+    """What `command` prints. If it fails, stop with the end of its own error message."""
+    done = subprocess.run(command, capture_output=True, text=True, **kwargs)
+    if done.returncode:
+        raise SystemExit(f'{" ".join(command)}\nfailed: ' + '\n'.join(done.stderr.strip().splitlines()[-20:]))
+    return done.stdout
+
+
 def cargo(crate):
-    out = subprocess.run(['cargo', 'tree', '--manifest-path', str(source_dir(crate['source']) / crate.get('dir', '') / 'Cargo.toml'), *crate['args'],
-                          '-e', 'normal', '--target', CONFIG['cargo_target'], '--prefix', 'none', '--format', '{p}', '--locked'],
-                         capture_output=True, text=True, check=True).stdout
+    out = listing(['cargo', 'tree', '--manifest-path', str(source_dir(crate['source']) / crate.get('dir', '') / 'Cargo.toml'), *crate['args'],
+                   '-e', 'normal', '--target', CONFIG['cargo_target'], '--prefix', 'none', '--format', '{p}', '--locked'])
     engine = re.compile(CONFIG['cargo_engine_crates'])
     return sorted({re.sub(r' \(\*\)$', '', l).strip() for l in out.splitlines()
                    if l.strip() and '(/' not in l and not engine.match(l)})
@@ -220,14 +228,14 @@ def cargo(crate):
 
 def go_modules(source, own=None):
     """Modules linked into a Go library's iOS build. `own` overrides the LND settings in sources.json
-    (the directory, package, build tags and first-party module prefix)."""
+    (the directory, packages, build tags and first-party module prefix). GO_PROXY's first part serves modules
+    that were deleted upstream; go checks what it serves against the source's own go.sum."""
     spec = {**CONFIG['go'], **(own or {})}
     # A module replaced by another (a fork's go.mod often does this) is listed as the replacement.
     template = ('{{with .Module}}{{if not .Main}}{{.Path}} {{with .Replace}}{{.Path}}@{{.Version}}'
                 '{{else}}{{.Path}}@{{.Version}}{{end}}\n{{end}}{{end}}')
-    out = subprocess.run(['go', 'list', '-deps', f'-tags={spec["tags"]}', '-f', template, spec['package']],
-                         cwd=source_dir(source) / spec.get('dir', ''), env={**os.environ, **spec['env']},
-                         capture_output=True, text=True, check=True).stdout
+    out = listing(['go', 'list', '-deps', f'-tags={spec["tags"]}', '-f', template, *spec['package'].split()],
+                  cwd=source_dir(source) / spec.get('dir', ''), env={**os.environ, 'GOPROXY': GO_PROXY, **spec['env']})
     return sorted({line.split()[1] for line in out.splitlines() if line.strip() and not line.startswith(spec['first_party'])})
 
 

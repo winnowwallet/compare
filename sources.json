@@ -1,72 +1,72 @@
 {
- "snapshot": "2026-11-24",
+ "snapshot": "2026-12-26",
  "method": 2,
  "sources": {
   "winnow": {
    "repo": "https://github.com/winnowwallet/winnow-lean",
    "track": {"tag_latest": "v(\\d+(?:\\.\\d+)*)"},
-   "rev": "3faedc6d5510e5d722597035c39bf4d894c40b48",
-   "label": "winnowwallet/winnow-lean v0.9.31",
-   "date": "2026-11-22",
-   "tag": "v0.9.31",
-   "version": "0.9.31"
+   "rev": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+   "label": "winnowwallet/winnow-lean v0.9.46",
+   "date": "2026-12-23",
+   "tag": "v0.9.46",
+   "version": "0.9.46"
   },
   "leannative": {
    "repo": "https://github.com/LeanNative/leannative",
    "track": {"from": "winnow:LeanApp/lake-manifest.json", "lake": "leannative"},
-   "rev": "eac6c00bf0d33ed043e3e77250a47d0637f744ae",
-   "label": "LeanNative/leannative@eac6c00",
-   "date": "2026-11-22"
+   "rev": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+   "label": "LeanNative/leannative@b7eb9f8",
+   "date": "2026-12-23"
   },
   "phoenix": {
    "repo": "https://github.com/ACINQ/phoenix",
    "track": {"tag_latest": "ios-v(\\d+(?:\\.\\d+)*)"},
-   "rev": "c3b0ae7882ad256c0b35e94c66d5f1f27305c208",
-   "label": "ACINQ/phoenix ios-v2.8.4",
-   "date": "2026-10-02",
-   "tag": "ios-v2.8.4",
-   "version": "2.8.4"
+   "rev": "581729a996a17e037d5974601ff1fb436a45f5ca",
+   "label": "ACINQ/phoenix ios-v2.9.1",
+   "date": "2026-12-18",
+   "tag": "ios-v2.9.1",
+   "version": "2.9.1"
   },
   "lightning-kmp": {
    "repo": "https://github.com/ACINQ/lightning-kmp",
    "track": {"from": "phoenix:gradle/libs.versions.toml", "toml": "versions.lightningkmp", "tag": "v{}"},
-   "rev": "9dacdc0b4ac981dcb8fed9be23b53e6994eab27a",
-   "tag": "v1.13.2",
-   "version": "1.13.2",
-   "label": "ACINQ/lightning-kmp v1.13.2",
-   "date": "2026-09-24"
+   "rev": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+   "tag": "v1.14.3",
+   "version": "1.14.3",
+   "label": "ACINQ/lightning-kmp v1.14.3",
+   "date": "2026-12-18"
   },
   "bitkit": {
    "repo": "https://github.com/synonymdev/bitkit-ios",
    "track": {"branch": "HEAD"},
-   "rev": "cdfbca1cf8a49b86a824d89df6c4e3f27125b130",
-   "label": "synonymdev/bitkit-ios@cdfbca1",
-   "date": "2026-11-24"
+   "rev": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
+   "label": "synonymdev/bitkit-ios@5e52d96",
+   "date": "2026-12-24"
   },
   "synonym-ldk-node": {
    "repo": "https://github.com/synonymdev/ldk-node",
    "track": {"from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved", "spm": "ldk-node"},
-   "rev": "366d56ef3c735406146ed12a34aba291776d29f6",
-   "version": "0.7.0-rc.81",
-   "label": "synonymdev/ldk-node 0.7.0-rc.81",
-   "date": "2026-11-23"
+   "rev": "54d4435b0a66c130464e17487597b55747659377",
+   "version": "0.7.0-rc.94",
+   "label": "synonymdev/ldk-node 0.7.0-rc.94",
+   "date": "2026-12-09"
   },
   "rust-lightning": {
    "repo": "https://github.com/lightningdevkit/rust-lightning",
    "track": {"from": "synonym-ldk-node:Cargo.lock", "cargo": "lightning", "tag": "v{}"},
-   "rev": "254bc9687dd190375956ad790f87239b97ebd058",
-   "tag": "v0.2.8",
-   "version": "0.2.8",
-   "label": "lightningdevkit/rust-lightning v0.2.8",
-   "date": "2026-11-11"
+   "rev": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+   "tag": "v0.2.9",
+   "version": "0.2.9",
+   "label": "lightningdevkit/rust-lightning v0.2.9",
+   "date": "2026-12-08"
   },
   "bitkit-core": {
    "repo": "https://github.com/synonymdev/bitkit-core",
    "track": {"from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved", "spm": "bitkit-core"},
-   "rev": "045c7ff68529d9ffb8135de3b27916447f64b0c4",
-   "version": "0.8.0-rc15",
-   "label": "synonymdev/bitkit-core 0.8.0-rc15",
-   "date": "2026-11-11"
+   "rev": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+   "version": "0.8.0-rc26",
+   "label": "synonymdev/bitkit-core 0.8.0-rc26",
+   "date": "2026-12-18"
   },
   "paykit-rs": {
    "repo": "https://github.com/pubky/paykit-rs",
@@ -79,100 +79,100 @@
   "vss-rust-client-ffi": {
    "repo": "https://github.com/synonymdev/vss-rust-client-ffi",
    "track": {"from": "bitkit:Bitkit.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved", "spm": "vss-rust-client-ffi"},
-   "rev": "cf5b5cdfb8aaa79c06953fc57e98d96236c57d25",
-   "version": "0.5.26-rc2",
-   "label": "synonymdev/vss-rust-client-ffi 0.5.26-rc2",
-   "date": "2026-11-09"
+   "rev": "3f821780c63de0faf9eb2590336eababf2e3277b",
+   "version": "0.5.29",
+   "label": "synonymdev/vss-rust-client-ffi 0.5.29",
+   "date": "2026-12-22"
   },
   "blixt": {
    "repo": "https://github.com/hsjoberg/blixt-wallet",
    "track": {"branch": "HEAD"},
-   "rev": "b0408dd1d45a24d7e5a38221adeb79d6309f0e87",
-   "label": "hsjoberg/blixt-wallet@b0408dd",
-   "date": "2026-10-17"
+   "rev": "2f5cf402cc7da167cdb458444945d2cba2ea6d6f",
+   "label": "hsjoberg/blixt-wallet@2f5cf40",
+   "date": "2026-12-25"
   },
   "turbo-lnd": {
    "repo": "https://github.com/hsjoberg/react-native-turbo-lnd",
    "track": {"from": "blixt:bun.lock", "bun": "react-native-turbo-lnd", "tag": "v{}"},
-   "rev": "87ed562a0e9369c0933cfe8383cf5cd22388de46",
-   "tag": "v0.0.22",
-   "version": "0.0.22",
-   "label": "hsjoberg/react-native-turbo-lnd v0.0.22",
-   "date": "2026-08-03"
+   "rev": "363429609a903d2a63aa1bba42b7ca9190949983",
+   "tag": "v0.0.23",
+   "version": "0.0.23",
+   "label": "hsjoberg/react-native-turbo-lnd v0.0.23",
+   "date": "2026-08-22"
   },
   "lnd-blixt": {
    "repo": "https://github.com/hsjoberg/lnd",
    "track": {"from": "turbo-lnd:lnd-source.properties", "properties": {"repo": "https://github.com/{repository}", "rev": "{ref}"}},
    "version_from": {"path": "build/version.go", "pattern": "AppMajor uint = (\\d+)[\\s\\S]*?AppMinor uint = (\\d+)[\\s\\S]*?AppPatch uint = (\\d+)"},
-   "rev": "ae185f27e097a4106d04437f0a2be6edacf40910",
-   "label": "hsjoberg/lnd@ae185f2 (0.21.1)",
-   "date": "2026-08-03",
-   "version": "0.21.1"
+   "rev": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+   "label": "hsjoberg/lnd@3a70753 (0.21.2)",
+   "date": "2026-08-22",
+   "version": "0.21.2"
   },
   "zeus": {
    "repo": "https://github.com/ZeusLN/zeus",
    "track": {"branch": "HEAD"},
-   "rev": "2a5b5f3bc3ea48727e0224320f354fbccab16d68",
-   "label": "ZeusLN/zeus@2a5b5f3",
-   "date": "2026-11-24"
+   "rev": "bf475fb58417db983db1542c0ceb9441976f88f2",
+   "label": "ZeusLN/zeus@bf475fb",
+   "date": "2026-12-26"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
    "track": {"from": "zeus:fetch-libraries-versions.json", "json": "embedded-lnd.version", "tag": "{}"},
    "version_from": {"path": "build/version.go", "pattern": "AppMajor uint = (\\d+)[\\s\\S]*?AppMinor uint = (\\d+)[\\s\\S]*?AppPatch uint = (\\d+)"},
-   "rev": "6300671c3003c473893a0751bf8ea44cd00368a4",
-   "tag": "v0.21.8-beta-zeus",
-   "version": "0.21.8",
-   "label": "ZeusLN/lnd v0.21.8-beta-zeus",
-   "date": "2026-11-11"
+   "rev": "f672f74f588fa204716c6f73c27b942550cf82c9",
+   "tag": "v0.22.0-beta-zeus.1",
+   "version": "0.22.0",
+   "label": "ZeusLN/lnd v0.22.0-beta-zeus.1",
+   "date": "2026-12-18"
   },
   "zeus-ldk-node": {
    "repo": "https://github.com/ZeusLN/ldk-node",
    "track": {"from": "zeus:fetch-libraries-versions.json", "json": "ldk-node.version", "tag": "{}"},
-   "rev": "afa6b97ccf6c0ef121f5d86fd095027f5abed5a6",
-   "tag": "v0.7.1-zeus-rl-0.2.8",
-   "version": "0.7.1-zeus-rl-0.2.8",
-   "label": "ZeusLN/ldk-node v0.7.1-zeus-rl-0.2.8",
-   "date": "2026-11-10"
+   "rev": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+   "tag": "v0.7.1-zeus-splicing",
+   "version": "0.7.1-zeus-splicing",
+   "label": "ZeusLN/ldk-node v0.7.1-zeus-splicing",
+   "date": "2026-12-18"
   },
   "cdk": {
    "repo": "https://github.com/cashubtc/cdk",
    "track": {"from": "zeus:fetch-libraries-versions.json", "json": "cdk.version", "tag": "v{}"},
-   "rev": "b2035a3525c98b22226926bdc20fa128a1351ae5",
-   "tag": "v0.18.3",
-   "version": "0.18.3",
-   "label": "cashubtc/cdk v0.18.3",
-   "date": "2026-10-28"
+   "rev": "4defb4911c1ed1662112c19678bda5363ea38830",
+   "tag": "v0.18.8",
+   "version": "0.18.8",
+   "label": "cashubtc/cdk v0.18.8",
+   "date": "2026-12-11"
   },
   "bluewallet": {
    "repo": "https://github.com/BlueWallet/BlueWallet",
    "track": {"branch": "HEAD"},
-   "rev": "2432b4585d5b15fa7f314377e9f8da9d07605fe1",
-   "label": "BlueWallet/BlueWallet@2432b45",
-   "date": "2026-11-23"
+   "rev": "aa6a8f6b5d4843f6894040618ca2473878bc8583",
+   "label": "BlueWallet/BlueWallet@aa6a8f6",
+   "date": "2026-12-25"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",
    "track": {"branch": "HEAD"},
-   "rev": "b6429b6ee48a40dc1891dd08105a9818563b48aa",
-   "label": "Blockstream/green_ios@b6429b6",
-   "date": "2026-11-06"
+   "rev": "0e7714726277974d3ce110ea99f941885e7351a9",
+   "label": "Blockstream/green_ios@0e77147",
+   "date": "2026-11-26"
   },
   "gdk": {
    "repo": "https://github.com/Blockstream/gdk",
    "track": {"from": "green:tools/fetch_gdk_binaries.sh", "regex": "TAGNAME=\"([^\"]+)\"", "tag": "{}"},
-   "rev": "8fcf0f7cb5295e7ded7244697d475f2b21dd9dd2",
-   "tag": "release_0.78.1",
-   "version": "0.78.1",
-   "label": "Blockstream/gdk release_0.78.1",
-   "date": "2026-11-04"
+   "rev": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+   "tag": "release_0.78.2",
+   "version": "0.78.2",
+   "label": "Blockstream/gdk release_0.78.2",
+   "date": "2026-11-17"
   },
   "muun": {
    "repo": "https://github.com/muun/falcon",
    "track": {"branch": "HEAD"},
-   "rev": "d6719c00f96d2ecbde2ab6588f95e54975ceea0e",
-   "label": "muun/falcon@d6719c0",
-   "date": "2026-09-28"
+   "rev": "d96360342238e918c5eedcecc60a695f4491a39d",
+   "label": "muun/falcon@d963603",
+   "date": "2026-12-09"
   }
  },
  "wallets": {
@@ -197,10 +197,11 @@
      "leannative:framework/native/c"
     ]
    },
-   "skip": ["winnow:Lean/Oracle", "winnow:Lean/TestKit", "winnow:Lean/Vectors", "winnow:LeanApp/Journeys", "winnow:LeanApp/ios"],
+   "skip": ["winnow:Lean/Oracle", "winnow:Lean/SecretLeak", "winnow:Lean/TestKit", "winnow:Lean/Vectors", "winnow:LeanApp/Journeys", "winnow:LeanApp/ios"],
    "deps": {"lake": "winnow:LeanApp/lake-manifest.json", "lake_engine": "leannative"},
    "complete": ["winnow:Lean", "winnow:LeanApp"],
    "tests": [
+    "winnow:Lean/SecretLeak",
     "winnow:Lean/TestKit",
     "winnow:Lean/TestKit.lean",
     "winnow:Lean/Fuzz.lean",
@@ -262,7 +263,7 @@
     "go": {
      "source": "muun",
      "dir": "libwallet",
-     "package": ".",
+     "package": "./legacy ./legacy/newop ./app_provided_data ./libwallet_init",
      "tags": "",
      "first_party": "github.com/muun/libwallet",
      "env": {"GOOS": "ios", "GOARCH": "arm64", "CGO_ENABLED": "1"}

@@ -1,15 +1,15 @@
 {
  "Winnow": {
   "app": {
-   "functions": 1483,
-   "mean_cc": 3.88,
+   "functions": 1526,
+   "mean_cc": 3.84,
    "p90_cc": 9,
    "max_cc": 51,
-   "cc_le_2": 871,
-   "cc_3_12": 516,
-   "cc_gt_12": 96,
-   "cc_gt_30": 13,
-   "files": 46,
+   "cc_le_2": 899,
+   "cc_3_12": 529,
+   "cc_gt_12": 98,
+   "cc_gt_30": 12,
+   "files": 45,
    "files_with_parse_errors": 0,
    "most_complex": [
     {
@@ -30,25 +30,25 @@
     {
      "cc": 42,
      "function": "step",
-     "at": "winnow/LeanApp/WinnowApp/Update.lean:385"
+     "at": "winnow/LeanApp/WinnowApp/Update.lean:395"
     },
     {
-     "cc": 41,
-     "function": "performShell",
-     "at": "winnow/LeanApp/WinnowApp/Main.lean:623"
+     "cc": 39,
+     "function": "Model.onSyncHost",
+     "at": "winnow/LeanApp/WinnowApp/Update.lean:126"
     }
    ]
   },
   "bitcoin": {
-   "functions": 2226,
-   "mean_cc": 3.42,
+   "functions": 2425,
+   "mean_cc": 3.3,
    "p90_cc": 8,
    "max_cc": 34,
-   "cc_le_2": 1265,
-   "cc_3_12": 884,
-   "cc_gt_12": 77,
+   "cc_le_2": 1418,
+   "cc_3_12": 929,
+   "cc_gt_12": 78,
    "cc_gt_30": 5,
-   "files": 108,
+   "files": 116,
    "files_with_parse_errors": 0,
    "most_complex": [
     {
@@ -74,41 +74,41 @@
     {
      "cc": 31,
      "function": "handleInbound",
-     "at": "winnow/Lean/Winnow/IO/Transport.lean:284"
+     "at": "winnow/Lean/Winnow/IO/Transport.lean:341"
     }
    ]
   },
   "all": {
-   "functions": 3709,
-   "mean_cc": 3.6,
+   "functions": 3951,
+   "mean_cc": 3.51,
    "p90_cc": 8,
    "max_cc": 51,
-   "cc_le_2": 2136,
-   "cc_3_12": 1400,
-   "cc_gt_12": 173,
-   "cc_gt_30": 18
+   "cc_le_2": 2317,
+   "cc_3_12": 1458,
+   "cc_gt_12": 176,
+   "cc_gt_30": 17
   }
  },
  "BlueWallet": {
   "app": {
-   "functions": 1903,
+   "functions": 1938,
    "mean_cc": 5.33,
    "p90_cc": 10,
-   "max_cc": 264,
-   "cc_le_2": 1083,
-   "cc_3_12": 671,
-   "cc_gt_12": 149,
-   "cc_gt_30": 47,
-   "files": 389,
+   "max_cc": 289,
+   "cc_le_2": 1102,
+   "cc_3_12": 685,
+   "cc_gt_12": 151,
+   "cc_gt_30": 48,
+   "files": 403,
    "files_with_parse_errors": 5,
    "most_complex": [
     {
-     "cc": 264,
+     "cc": 289,
      "function": "(arrow_function)",
-     "at": "bluewallet/screen/transactions/TransactionStatus.tsx:186"
+     "at": "bluewallet/screen/transactions/TransactionStatus.tsx:161"
     },
     {
-     "cc": 246,
+     "cc": 235,
      "function": "(arrow_function)",
      "at": "bluewallet/screen/send/SendDetails.tsx:81"
     },
@@ -118,7 +118,7 @@
      "at": "bluewallet/screen/wallets/WalletDetails.tsx:77"
     },
     {
-     "cc": 133,
+     "cc": 131,
      "function": "(arrow_function)",
      "at": "bluewallet/screen/settings/ElectrumSettings.tsx:45"
     },
@@ -130,36 +130,36 @@
    ]
   },
   "all": {
-   "functions": 1903,
+   "functions": 1938,
    "mean_cc": 5.33,
    "p90_cc": 10,
-   "max_cc": 264,
-   "cc_le_2": 1083,
-   "cc_3_12": 671,
-   "cc_gt_12": 149,
-   "cc_gt_30": 47
+   "max_cc": 289,
+   "cc_le_2": 1102,
+   "cc_3_12": 685,
+   "cc_gt_12": 151,
+   "cc_gt_30": 48
   }
  },
  "Green": {
   "app": {
-   "functions": 6905,
-   "mean_cc": 2.19,
+   "functions": 6960,
+   "mean_cc": 2.2,
    "p90_cc": 4,
    "max_cc": 45,
-   "cc_le_2": 5351,
-   "cc_3_12": 1469,
-   "cc_gt_12": 85,
+   "cc_le_2": 5368,
+   "cc_3_12": 1505,
+   "cc_gt_12": 87,
    "cc_gt_30": 7,
-   "files": 674,
-   "files_with_parse_errors": 34,
+   "files": 680,
+   "files_with_parse_errors": 35,
    "most_complex": [
     {
      "cc": 45,
      "function": "validateTransaction",
-     "at": "green/gaios/Sendflow/ViewModels/SendAmountViewModelLegacy.swift:351"
+     "at": "green/gaios/Sendflow/ViewModels/SendAmountViewModelLegacy.swift:352"
     },
     {
-     "cc": 41,
+     "cc": 42,
      "function": "description",
      "at": "green/gaios/Extensions/Error.swift:11"
     },
@@ -174,35 +174,35 @@
      "at": "green/gaios/Survey/SurveyViewController.swift:53"
     },
     {
-     "cc": 37,
+     "cc": 38,
      "function": "configure",
-     "at": "green/gaios/WalletTabBar/Tabs/Cells/AlertCardCell/AlertCardCell.swift:67"
+     "at": "green/gaios/WalletTabBar/Tabs/Cells/AlertCardCell/AlertCardCell.swift:68"
     }
    ]
   },
   "all": {
-   "functions": 6905,
-   "mean_cc": 2.19,
+   "functions": 6960,
+   "mean_cc": 2.2,
    "p90_cc": 4,
    "max_cc": 45,
-   "cc_le_2": 5351,
-   "cc_3_12": 1469,
-   "cc_gt_12": 85,
+   "cc_le_2": 5368,
+   "cc_3_12": 1505,
+   "cc_gt_12": 87,
    "cc_gt_30": 7
   }
  },
  "Muun": {
   "app": {
-   "functions": 5094,
-   "mean_cc": 1.63,
+   "functions": 5267,
+   "mean_cc": 1.65,
    "p90_cc": 3,
    "max_cc": 22,
-   "cc_le_2": 4419,
-   "cc_3_12": 656,
+   "cc_le_2": 4533,
+   "cc_3_12": 715,
    "cc_gt_12": 19,
    "cc_gt_30": 0,
-   "files": 682,
-   "files_with_parse_errors": 20,
+   "files": 708,
+   "files_with_parse_errors": 21,
    "most_complex": [
     {
      "cc": 22,
@@ -232,63 +232,63 @@
    ]
   },
   "bitcoin": {
-   "functions": 1478,
-   "mean_cc": 2.77,
-   "p90_cc": 6,
+   "functions": 2720,
+   "mean_cc": 2.58,
+   "p90_cc": 5,
    "max_cc": 26,
-   "cc_le_2": 974,
-   "cc_3_12": 471,
-   "cc_gt_12": 33,
+   "cc_le_2": 1865,
+   "cc_3_12": 812,
+   "cc_gt_12": 43,
    "cc_gt_30": 0,
-   "files": 301,
-   "files_with_parse_errors": 0,
+   "files": 516,
+   "files_with_parse_errors": 31,
    "most_complex": [
     {
      "cc": 26,
      "function": "do",
-     "at": "muun/libwallet/service/client.go:70"
+     "at": "muun/libwallet/base/data/houston/client.go:71"
+    },
+    {
+     "cc": 25,
+     "function": "secp256k1_ecmult_strauss_wnaf",
+     "at": "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/ecmult_impl.h:252"
     },
     {
      "cc": 25,
      "function": "GetPaymentURI",
-     "at": "muun/libwallet/address.go:52"
+     "at": "muun/libwallet/legacy/address.go:53"
     },
     {
-     "cc": 24,
-     "function": "resolveOutpoints",
-     "at": "muun/libwallet/domain/action/lightning/external_tx_checker.go:81"
+     "cc": 23,
+     "function": "secp256k1_scalar_mul_shift_var",
+     "at": "muun/libwallet/base/domain/cryptography/musig/internal/libsecp256k1/upstream/src/scalar_8x32_impl.h:790"
     },
     {
-     "cc": 21,
-     "function": "SignInput",
-     "at": "muun/libwallet/incoming_swap.go:340"
-    },
-    {
-     "cc": 21,
-     "function": "Verify",
-     "at": "muun/libwallet/partiallysignedtransaction.go:320"
+     "cc": 22,
+     "function": "toAttribute",
+     "at": "muun/libwallet/platform/observability/tracing/attrs.go:18"
     }
    ]
   },
   "all": {
-   "functions": 6572,
-   "mean_cc": 1.89,
+   "functions": 7987,
+   "mean_cc": 1.96,
    "p90_cc": 4,
    "max_cc": 26,
-   "cc_le_2": 5393,
-   "cc_3_12": 1127,
-   "cc_gt_12": 52,
+   "cc_le_2": 6398,
+   "cc_3_12": 1527,
+   "cc_gt_12": 62,
    "cc_gt_30": 0
   }
  },
  "Phoenix": {
   "app": {
-   "functions": 4703,
-   "mean_cc": 2.52,
+   "functions": 4707,
+   "mean_cc": 2.53,
    "p90_cc": 5,
    "max_cc": 155,
    "cc_le_2": 3414,
-   "cc_3_12": 1212,
+   "cc_3_12": 1216,
    "cc_gt_12": 77,
    "cc_gt_30": 9,
    "files": 518,
@@ -322,84 +322,84 @@
    ]
   },
   "all": {
-   "functions": 4703,
-   "mean_cc": 2.52,
+   "functions": 4707,
+   "mean_cc": 2.53,
    "p90_cc": 5,
    "max_cc": 155,
    "cc_le_2": 3414,
-   "cc_3_12": 1212,
+   "cc_3_12": 1216,
    "cc_gt_12": 77,
    "cc_gt_30": 9
   }
  },
  "Bitkit": {
   "app": {
-   "functions": 8308,
-   "mean_cc": 3.26,
+   "functions": 9439,
+   "mean_cc": 3.32,
    "p90_cc": 6,
-   "max_cc": 130,
-   "cc_le_2": 4886,
-   "cc_3_12": 3218,
-   "cc_gt_12": 204,
-   "cc_gt_30": 32,
-   "files": 672,
-   "files_with_parse_errors": 12,
+   "max_cc": 129,
+   "cc_le_2": 5475,
+   "cc_3_12": 3722,
+   "cc_gt_12": 242,
+   "cc_gt_30": 40,
+   "files": 696,
+   "files_with_parse_errors": 14,
    "most_complex": [
     {
-     "cc": 130,
+     "cc": 129,
      "function": "(computed_property)",
-     "at": "bitkit/Bitkit/MainNavView.swift:508"
+     "at": "bitkit/Bitkit/MainNavView.swift:518"
     },
     {
-     "cc": 89,
+     "cc": 97,
      "function": "handleScannedData",
-     "at": "bitkit/Bitkit/ViewModels/AppViewModel.swift:836"
+     "at": "bitkit/Bitkit/ViewModels/AppViewModel.swift:953"
+    },
+    {
+     "cc": 75,
+     "function": "performPayment",
+     "at": "bitkit/Bitkit/Views/Wallets/Send/SendConfirmationView.swift:2131"
     },
     {
      "cc": 71,
      "function": "init",
-     "at": "bitkit/Bitkit/Utilities/Errors.swift:243"
+     "at": "bitkit/Bitkit/Utilities/Errors.swift:237"
     },
     {
-     "cc": 70,
-     "function": "performPayment",
-     "at": "bitkit/Bitkit/Views/Wallets/Send/SendConfirmationView.swift:1911"
-    },
-    {
-     "cc": 56,
-     "function": "reconcile",
-     "at": "bitkit/Bitkit/Services/PaykitUsdtPaymentService.swift:437"
+     "cc": 69,
+     "function": "signAndBroadcast",
+     "at": "bitkit/Bitkit/ViewModels/HwFundingSigner.swift:588"
     }
    ]
   },
   "all": {
-   "functions": 8308,
-   "mean_cc": 3.26,
+   "functions": 9439,
+   "mean_cc": 3.32,
    "p90_cc": 6,
-   "max_cc": 130,
-   "cc_le_2": 4886,
-   "cc_3_12": 3218,
-   "cc_gt_12": 204,
-   "cc_gt_30": 32
+   "max_cc": 129,
+   "cc_le_2": 5475,
+   "cc_3_12": 3722,
+   "cc_gt_12": 242,
+   "cc_gt_30": 40
   }
  },
  "Blixt": {
   "app": {
-   "functions": 1067,
-   "mean_cc": 3.59,
+   "functions": 1142,
+   "mean_cc": 3.56,
    "p90_cc": 7,
-   "max_cc": 139,
-   "cc_le_2": 788,
-   "cc_3_12": 221,
-   "cc_gt_12": 58,
-   "cc_gt_30": 19,
-   "files": 301,
-   "files_with_parse_errors": 11,
+   "max_cc": 152,
+   "cc_le_2": 847,
+   "cc_3_12": 233,
+   "cc_gt_12": 62,
+   "cc_gt_30": 20,
+   "files": 335,
+   "files_with_parse_errors": 12,
    "most_complex": [
     {
-     "cc": 139,
+     "cc": 152,
      "function": "Settings",
-     "at": "blixt/src/windows/Settings/Settings.tsx:75"
+     "at": "blixt/src/windows/Settings/Settings.tsx:77"
     },
     {
      "cc": 62,
@@ -409,80 +409,80 @@
     {
      "cc": 62,
      "function": "PaymentCard",
-     "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:36"
+     "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:35"
     },
     {
      "cc": 61,
      "function": "(arrow_function)",
-     "at": "blixt/src/state/index.ts:201"
+     "at": "blixt/src/state/index.ts:202"
     },
     {
-     "cc": 57,
+     "cc": 60,
      "function": "PowerUserTools",
      "at": "blixt/src/windows/Settings/PowerUserTools.tsx:68"
     }
    ]
   },
   "all": {
-   "functions": 1067,
-   "mean_cc": 3.59,
+   "functions": 1142,
+   "mean_cc": 3.56,
    "p90_cc": 7,
-   "max_cc": 139,
-   "cc_le_2": 788,
-   "cc_3_12": 221,
-   "cc_gt_12": 58,
-   "cc_gt_30": 19
+   "max_cc": 152,
+   "cc_le_2": 847,
+   "cc_3_12": 233,
+   "cc_gt_12": 62,
+   "cc_gt_30": 20
   }
  },
  "Zeus": {
   "app": {
-   "functions": 5359,
-   "mean_cc": 4.73,
+   "functions": 5884,
+   "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3016,
-   "cc_3_12": 1951,
-   "cc_gt_12": 392,
-   "cc_gt_30": 82,
-   "files": 616,
-   "files_with_parse_errors": 13,
+   "cc_le_2": 3280,
+   "cc_3_12": 2191,
+   "cc_gt_12": 413,
+   "cc_gt_30": 89,
+   "files": 667,
+   "files_with_parse_errors": 14,
    "most_complex": [
     {
      "cc": 246,
      "function": "render",
-     "at": "zeus/views/Receive.tsx:1142"
+     "at": "zeus/views/Receive.tsx:1144"
     },
     {
-     "cc": 226,
+     "cc": 227,
      "function": "render",
-     "at": "zeus/views/Settings/WalletConfiguration.tsx:1568"
+     "at": "zeus/views/Settings/WalletConfiguration.tsx:1715"
     },
     {
-     "cc": 181,
+     "cc": 191,
      "function": "fetchDataCore",
-     "at": "zeus/views/Wallet/Wallet.tsx:612"
+     "at": "zeus/views/Wallet/Wallet.tsx:699"
     },
     {
-     "cc": 168,
+     "cc": 187,
      "function": "(arrow_function)",
-     "at": "zeus/utils/handleAnything.ts:382"
+     "at": "zeus/utils/handleAnything.ts:384"
     },
     {
-     "cc": 148,
+     "cc": 146,
      "function": "render",
-     "at": "zeus/views/Settings/SeedRecovery.tsx:505"
+     "at": "zeus/views/Settings/SeedRecovery.tsx:526"
     }
    ]
   },
   "all": {
-   "functions": 5359,
-   "mean_cc": 4.73,
+   "functions": 5884,
+   "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3016,
-   "cc_3_12": 1951,
-   "cc_gt_12": 392,
-   "cc_gt_30": 82
+   "cc_le_2": 3280,
+   "cc_3_12": 2191,
+   "cc_gt_12": 413,
+   "cc_gt_30": 89
   }
  }
 }
