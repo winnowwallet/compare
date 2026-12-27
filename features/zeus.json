@@ -3,72 +3,72 @@
  "features": {
   "multisig": {
    "value": "no",
-   "evidence": "zeus:views/Tools/Accounts/ImportAccount.tsx:34-42; zeus:utils/AddressUtils.ts:73-79",
+   "evidence": "zeus:views/Tools/Accounts/ImportAccount.tsx:34-42; zeus:utils/AddressUtils.ts:76-82",
    "note": "Single-key accounts only; account import takes one xpub or a wpkh/sh(wpkh) descriptor; no m-of-n or MuSig2 code in the app"
   },
   "hw_signer": {
    "value": "yes",
-   "evidence": "zeus:views/HandleAnythingQRScanner.tsx:114; zeus:views/PSBT.tsx:201-206; zeus:locales/en.json:426",
+   "evidence": "zeus:views/HandleAnythingQRScanner.tsx:120; zeus:views/PSBT.tsx:203-208; zeus:locales/en.json:440",
    "note": "Imports signer xpub and fingerprint by QR (BC-UR, JSON export) and signs by PSBT QR; no named-device pairing; labelled experimental"
   },
   "psbt": {
    "value": "yes",
-   "evidence": "zeus:views/PSBT.tsx:201-206; zeus:utils/handleAnything.ts:1050-1051; zeus:views/HandleAnythingQRScanner.tsx:161-166",
+   "evidence": "zeus:views/PSBT.tsx:203-208; zeus:utils/handleAnything.ts:547-552; zeus:views/HandleAnythingQRScanner.tsx:143-148",
    "note": "Unsigned PSBT shown as animated QR (BC-UR, BBQr) or copied; signed PSBT scanned back and broadcast; for imported accounts only"
   },
   "watch_only": {
    "value": "yes",
-   "evidence": "zeus:views/Tools/Accounts/ImportingAccount.tsx:164-165; zeus:components/LayerBalances/index.tsx:496-501; zeus:utils/handleAnything.ts:1122-1129",
+   "evidence": "zeus:views/Tools/Accounts/ImportingAccount.tsx:164-165; zeus:components/LayerBalances/index.tsx:497-502; zeus:utils/handleAnything.ts:1234-1241",
    "note": "Imports an xpub or wpkh/sh(wpkh) descriptor as a watch-only LND account with its own balance; embedded LND rescans from a chosen height"
   },
   "passphrase": {
    "value": "no",
-   "evidence": "zeus:utils/LndMobileUtils.ts:1316-1322; zeus:views/Settings/SeedRecovery.tsx:924-931; zeus:utils/WalletCreationUtils.ts:126",
+   "evidence": "zeus:utils/LndMobileUtils.ts:1121-1127; zeus:views/Settings/SeedRecovery.tsx:945-952; zeus:utils/WalletCreationUtils.ts:224",
    "note": "initWallet accepts a passphrase argument but no create or restore screen collects one; same for LDK Node"
   },
   "coin_control": {
    "value": "yes",
-   "evidence": "zeus:views/Send.tsx:1015-1020; zeus:components/UTXOPicker.tsx:208-228",
+   "evidence": "zeus:views/Send.tsx:1226-1231; zeus:components/UTXOPicker.tsx:208-228",
    "note": "On-chain Send has a UTXO picker to tick coins; each account also has a Coins list; LDK Node has it too"
   },
   "fee_bump": {
    "value": "yes",
-   "evidence": "zeus:views/Transaction.tsx:404-413; lnd-zeus:lnrpc/walletrpc/walletkit.proto:316-321; zeus:backends/LdkNode.ts:2177",
+   "evidence": "zeus:views/Transaction.tsx:401-410; lnd-zeus:lnrpc/walletrpc/walletkit.proto:324-329; zeus:backends/LdkNode.ts:2652",
    "note": "Speed up button on unconfirmed txs calls LND BumpFee on a wallet output (CPFP); LDK Node has no bump"
   },
   "taproot": {
    "value": "yes",
-   "evidence": "zeus:views/Receive.tsx:1127-1133; zeus:backends/EmbeddedLND.ts:586; zeus:backends/LdkNode.ts:2176",
+   "evidence": "zeus:views/Receive.tsx:1293-1299; zeus:backends/EmbeddedLND.ts:709; zeus:backends/LdkNode.ts:2651",
    "note": "Receive settings offer Taproot (P2TR) beside P2WPKH and nested SegWit; P2WPKH is the default; LDK Node issues P2WPKH only"
   },
   "descriptors": {
    "value": "partial",
-   "evidence": "zeus:utils/AddressUtils.ts:73-79; zeus:utils/handleAnything.ts:1094-1118",
+   "evidence": "zeus:utils/AddressUtils.ts:76-82; zeus:utils/handleAnything.ts:1206-1230",
    "note": "Imports single-key wpkh() and sh(wpkh()) descriptors as an account; no descriptor export; no tr(), pkh or multi-key forms"
   },
   "own_server": {
    "value": "yes",
-   "evidence": "zeus:utils/LndMobileUtils.ts:222-224; zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:213-218; zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:258-270",
+   "evidence": "zeus:utils/LndMobileUtils.ts:149-154; zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:232-237; zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:279-291",
    "note": "Add Neutrino peers by host and switch on 'don't allow other peers' to use only yours; LDK Node takes a custom Esplora URL"
   },
   "verifies_chain": {
    "value": "yes",
-   "evidence": "zeus:utils/LndMobileUtils.ts:270; lnd-zeus:config_builder.go:1876",
+   "evidence": "zeus:utils/LndMobileUtils.ts:200; lnd-zeus:config_builder.go:2007",
    "note": "Embedded LND runs Neutrino: headers and BIP 157/158 filters checked on the phone; LDK Node and remote nodes trust Esplora or the node"
   },
   "tor": {
    "value": "no",
-   "evidence": "zeus:views/Settings/WalletConfiguration.tsx:1462-1465; zeus:stores/SettingsStore.ts:1608; zeus:views/Settings/EmbeddedNode/Advanced.tsx:66",
+   "evidence": "zeus:views/Settings/WalletConfiguration.tsx:1788-1791; zeus:stores/SettingsStore.ts:1762; zeus:views/Settings/EmbeddedNode/Advanced.tsx:66",
    "note": "No Tor toggle for the embedded node (embeddedTor stays false); the built-in Tor client is offered only for remote nodes"
   },
   "seed_standard": {
    "value": "partial",
-   "evidence": "zeus:utils/LndMobileUtils.ts:1295; lnd-zeus:aezeed/README.md:5-12; zeus:views/Settings/Seed.tsx:319-321",
+   "evidence": "zeus:utils/LndMobileUtils.ts:1099; lnd-zeus:aezeed/README.md:5-12; zeus:views/Settings/Seed.tsx:379-381",
    "note": "Embedded LND shows a 24-word aezeed (LND format, not BIP 39); the LDK Node option shows a BIP 39 phrase"
   },
   "cloud_backup": {
    "value": "partial",
-   "evidence": "zeus:stores/ChannelBackupStore.ts:63-69; zeus:stores/ChannelBackupStore.ts:95; zeus:utils/LdkNodeUtils.ts:47",
+   "evidence": "zeus:stores/ChannelBackupStore.ts:110-125; zeus:stores/ChannelBackupStore.ts:158; zeus:utils/LdkNodeUtils.ts:150",
    "note": "Embedded LND uploads only encrypted channel state to Olympus, no on-chain data or keys; LDK Node keeps node state on a VSS server"
   },
   "license": {

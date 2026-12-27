@@ -3,32 +3,32 @@
  "features": {
   "multisig": {
    "value": "no",
-   "evidence": "blixt:src/state/index.ts:795-797; blixt:src/state/OnChain.ts:165-174",
+   "evidence": "blixt:src/state/index.ts:788-790; blixt:src/state/OnChain.ts:165-174",
    "note": "One wallet from one 24-word seed; the app has no m-of-n or MuSig2 account (LND signing RPCs are never called)"
   },
   "hw_signer": {
    "value": "no",
-   "evidence": "blixt:src/state/index.ts:795-797; blixt:src/state/index.ts:674-698",
+   "evidence": "blixt:src/state/index.ts:788-790; blixt:src/state/index.ts:667-691",
    "note": "Keys come from the on-phone seed; the generated lnd.conf has no remote signer and no device code exists in the app"
   },
   "psbt": {
    "value": "no",
-   "evidence": "blixt:src/windows/OnChain/Withdraw.tsx:50-65; blixt:src/state/OnChain.ts:217-226",
+   "evidence": "blixt:src/windows/OnChain/Withdraw.tsx:57-74; blixt:src/state/OnChain.ts:217-226",
    "note": "Withdraw signs and broadcasts through LND sendCoins; there is no PSBT import, export or share"
   },
   "watch_only": {
    "value": "no",
-   "evidence": "blixt:src/windows/Welcome/Restore.tsx:69-73; blixt:src/state/index.ts:778-782",
+   "evidence": "blixt:src/windows/Welcome/Restore.tsx:69-73; blixt:src/state/index.ts:771-775",
    "note": "Restore accepts a 24-word seed only; no xpub, descriptor or address import in the app"
   },
   "passphrase": {
    "value": "partial",
-   "evidence": "blixt:src/windows/Welcome/Start.tsx:63-92; blixt:src/windows/Welcome/Restore.tsx:310-314; lnd-blixt:aezeed/errors.go:10-12",
+   "evidence": "blixt:src/windows/Welcome/Start.tsx:63-92; blixt:src/windows/Welcome/Restore.tsx:311-315; lnd-blixt:aezeed/errors.go:10-12",
    "note": "Optional aezeed passphrase on create and restore; not BIP 39: a wrong one is rejected, it does not open another wallet"
   },
   "coin_control": {
    "value": "no",
-   "evidence": "blixt:src/state/OnChain.ts:217-226; blixt:src/windows/OnChain/Withdraw.tsx:50-65",
+   "evidence": "blixt:src/state/OnChain.ts:217-226; blixt:src/windows/OnChain/Withdraw.tsx:57-74",
    "note": "sendCoins gets address, amount and fee rate only, no outpoints; no coin list in the app (LND would accept outpoints)"
   },
   "fee_bump": {
@@ -48,32 +48,32 @@
   },
   "own_server": {
    "value": "yes",
-   "evidence": "blixt:src/windows/Settings/Settings.tsx:1670-1680; blixt:src/windows/Settings/Settings.tsx:750-785; blixt:src/windows/Settings/PowerUserTools.tsx:696-704",
+   "evidence": "blixt:src/windows/Settings/Settings.tsx:1758-1768; blixt:src/windows/Settings/Settings.tsx:778-813; blixt:src/windows/Settings/PowerUserTools.tsx:702-710",
    "note": "Settings > Bitcoin Node takes any BIP 157 peer. A bitcoind mode sits behind a hidden debug gate; the fee URL is fixed"
   },
   "verifies_chain": {
    "value": "yes",
-   "evidence": "blixt:src/state/index.ts:695-708; lnd-blixt:config_builder.go:1872",
+   "evidence": "blixt:src/state/index.ts:687-701; lnd-blixt:config_builder.go:1872",
    "note": "Embedded LND runs neutrino (BIP 157/158): headers and filters are checked on the phone, not a server's balances"
   },
   "tor": {
    "value": "yes",
-   "evidence": "blixt:src/windows/Settings/Settings.tsx:1867-1877; blixt:src/state/index.ts:295-316; blixt:locales/en.json:958",
+   "evidence": "blixt:src/windows/Settings/Settings.tsx:1962-1973; blixt:src/state/index.ts:302-310; blixt:locales/en.json:989",
    "note": "Experimental toggle starts embedded Tor; Bitcoin and LN peers use it, rates and mempool.space calls stay clearnet"
   },
   "seed_standard": {
    "value": "partial",
-   "evidence": "blixt:src/state/index.ts:628-632; blixt:src/windows/Welcome/Restore.tsx:70-76; lnd-blixt:aezeed/cipherseed.go:15-26",
+   "evidence": "blixt:src/state/index.ts:621-625; blixt:src/windows/Welcome/Restore.tsx:70-76; lnd-blixt:aezeed/cipherseed.go:15-26",
    "note": "24-word aezeed phrase (LND), not BIP 39; BIP 39 wallets cannot restore it and the app cannot import a BIP 39 phrase"
   },
   "cloud_backup": {
    "value": "no",
-   "evidence": "blixt:src/state/ICloudBackup.ts:102-108; blixt:locales/en.json:1241-1242",
+   "evidence": "blixt:src/state/ICloudBackup.ts:102-108; blixt:locales/en.json:1286-1287",
    "note": "iCloud backup holds encrypted channel state only (off-chain funds); on-chain funds restore from the written phrase"
   },
   "license": {
    "value": "MIT",
-   "evidence": "blixt:README.md:157-159; blixt:LICENSE:3",
+   "evidence": "blixt:README.md:160-162; blixt:LICENSE:3",
    "note": "README states MIT; LICENSE carries the MIT permission text, copyright Hampus Sjoberg"
   }
  }
