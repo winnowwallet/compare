@@ -3,9 +3,9 @@
  "reviewed_latest": "2026-12-27",
  "measured": "2026-12-27",
  "citations": 450,
- "same": 438,
- "moved": 12,
- "changed": 0,
+ "same": 436,
+ "moved": 13,
+ "changed": 1,
  "gone": 0,
  "by_wallet": {
   "Winnow": {
@@ -51,13 +51,20 @@
    "gone": 0
   },
   "Zeus": {
-   "same": 58,
-   "moved": 0,
-   "changed": 0,
+   "same": 56,
+   "moved": 1,
+   "changed": 1,
    "gone": 0
   }
  },
- "changed_or_gone": [],
+ "changed_or_gone": [
+  {
+   "wallet": "Zeus",
+   "fact": "features.own_server",
+   "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:279-291",
+   "status": "changed"
+  }
+ ],
  "moved_within_file": [
   {
    "wallet": "Blixt",
@@ -107,6 +114,13 @@
    "cite": "blixt:src/state/index.ts:621-625",
    "status": "moved",
    "now_at": 604
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.own_server",
+   "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:232-237",
+   "status": "moved",
+   "now_at": 250
   },
   {
    "wallet": "Blixt",

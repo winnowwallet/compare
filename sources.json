@@ -39,9 +39,9 @@
   "bitkit": {
    "repo": "https://github.com/synonymdev/bitkit-ios",
    "track": {"branch": "HEAD"},
-   "rev": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
-   "label": "synonymdev/bitkit-ios@5e52d96",
-   "date": "2026-12-24"
+   "rev": "fdb82fda15a50f3395079d6c4229024e63d44d40",
+   "label": "synonymdev/bitkit-ios@fdb82fd",
+   "date": "2026-12-27"
   },
   "synonym-ldk-node": {
    "repo": "https://github.com/synonymdev/ldk-node",
@@ -112,9 +112,9 @@
   "zeus": {
    "repo": "https://github.com/ZeusLN/zeus",
    "track": {"branch": "HEAD"},
-   "rev": "bf475fb58417db983db1542c0ceb9441976f88f2",
-   "label": "ZeusLN/zeus@bf475fb",
-   "date": "2026-12-26"
+   "rev": "bbb3e291e19e11e5bed78ab8e13bb07838e40ea0",
+   "label": "ZeusLN/zeus@bbb3e29",
+   "date": "2026-12-27"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",

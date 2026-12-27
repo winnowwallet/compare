@@ -334,12 +334,12 @@
  },
  "Bitkit": {
   "app": {
-   "functions": 9439,
+   "functions": 9446,
    "mean_cc": 3.32,
    "p90_cc": 6,
    "max_cc": 129,
-   "cc_le_2": 5475,
-   "cc_3_12": 3722,
+   "cc_le_2": 5481,
+   "cc_3_12": 3723,
    "cc_gt_12": 242,
    "cc_gt_30": 40,
    "files": 696,
@@ -348,7 +348,7 @@
     {
      "cc": 129,
      "function": "(computed_property)",
-     "at": "bitkit/Bitkit/MainNavView.swift:518"
+     "at": "bitkit/Bitkit/MainNavView.swift:519"
     },
     {
      "cc": 97,
@@ -373,12 +373,12 @@
    ]
   },
   "all": {
-   "functions": 9439,
+   "functions": 9446,
    "mean_cc": 3.32,
    "p90_cc": 6,
    "max_cc": 129,
-   "cc_le_2": 5475,
-   "cc_3_12": 3722,
+   "cc_le_2": 5481,
+   "cc_3_12": 3723,
    "cc_gt_12": 242,
    "cc_gt_30": 40
   }
@@ -436,13 +436,13 @@
  },
  "Zeus": {
   "app": {
-   "functions": 5884,
+   "functions": 5887,
    "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3280,
-   "cc_3_12": 2191,
-   "cc_gt_12": 413,
+   "cc_le_2": 3281,
+   "cc_3_12": 2192,
+   "cc_gt_12": 414,
    "cc_gt_30": 89,
    "files": 667,
    "files_with_parse_errors": 14,
@@ -475,13 +475,13 @@
    ]
   },
   "all": {
-   "functions": 5884,
+   "functions": 5887,
    "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3280,
-   "cc_3_12": 2191,
-   "cc_gt_12": 413,
+   "cc_le_2": 3281,
+   "cc_3_12": 2192,
+   "cc_gt_12": 414,
    "cc_gt_30": 89
   }
  }

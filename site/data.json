@@ -51,9 +51,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
-   "label": "synonymdev/bitkit-ios@5e52d96",
-   "date": "2026-12-24"
+   "rev": "fdb82fda15a50f3395079d6c4229024e63d44d40",
+   "label": "synonymdev/bitkit-ios@fdb82fd",
+   "date": "2026-12-27"
   },
   "synonym-ldk-node": {
    "repo": "https://github.com/synonymdev/ldk-node",
@@ -157,9 +157,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "bf475fb58417db983db1542c0ceb9441976f88f2",
-   "label": "ZeusLN/zeus@bf475fb",
-   "date": "2026-12-26"
+   "rev": "bbb3e291e19e11e5bed78ab8e13bb07838e40ea0",
+   "label": "ZeusLN/zeus@bbb3e29",
+   "date": "2026-12-27"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -419,11 +419,11 @@
   },
   "Bitkit": {
    "app": {
-    "code": 148483,
-    "chars": 4472509,
+    "code": 148511,
+    "chars": 4474284,
     "files": 696,
     "languages": {
-     "Swift": 148483
+     "Swift": 148511
     },
     "generated_excluded": []
    },
@@ -489,8 +489,8 @@
   },
   "Zeus": {
    "app": {
-    "code": 215132,
-    "chars": 4297087,
+    "code": 215152,
+    "chars": 4297841,
     "files": 666,
     "languages": {
      "C/C++ Header": 50,
@@ -498,7 +498,7 @@
      "Objective-C": 1554,
      "Objective-C++": 593,
      "Swift": 4373,
-     "TypeScript": 208513
+     "TypeScript": 208533
     },
     "generated_excluded": [
      "zeus/ios/LdkNodeMobile/LDKNode.swift"
@@ -584,9 +584,9 @@
   },
   "Bitkit": {
    "Lean": 0.0,
-   "Swift": 53.1,
+   "Swift": 53.11,
    "Kotlin": 0.0,
-   "Rust": 46.9,
+   "Rust": 46.89,
    "Go": 0.0,
    "TypeScript/JS": 0.0,
    "C family": 0.0
@@ -946,12 +946,12 @@
   },
   "Bitkit": {
    "app": {
-    "functions": 9439,
+    "functions": 9446,
     "mean_cc": 3.32,
     "p90_cc": 6,
     "max_cc": 129,
-    "cc_le_2": 5475,
-    "cc_3_12": 3722,
+    "cc_le_2": 5481,
+    "cc_3_12": 3723,
     "cc_gt_12": 242,
     "cc_gt_30": 40,
     "files": 696,
@@ -960,7 +960,7 @@
      {
       "cc": 129,
       "function": "(computed_property)",
-      "at": "bitkit/Bitkit/MainNavView.swift:518"
+      "at": "bitkit/Bitkit/MainNavView.swift:519"
      },
      {
       "cc": 97,
@@ -985,12 +985,12 @@
     ]
    },
    "all": {
-    "functions": 9439,
+    "functions": 9446,
     "mean_cc": 3.32,
     "p90_cc": 6,
     "max_cc": 129,
-    "cc_le_2": 5475,
-    "cc_3_12": 3722,
+    "cc_le_2": 5481,
+    "cc_3_12": 3723,
     "cc_gt_12": 242,
     "cc_gt_30": 40
    }
@@ -1048,13 +1048,13 @@
   },
   "Zeus": {
    "app": {
-    "functions": 5884,
+    "functions": 5887,
     "mean_cc": 4.71,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3280,
-    "cc_3_12": 2191,
-    "cc_gt_12": 413,
+    "cc_le_2": 3281,
+    "cc_3_12": 2192,
+    "cc_gt_12": 414,
     "cc_gt_30": 89,
     "files": 667,
     "files_with_parse_errors": 14,
@@ -1087,13 +1087,13 @@
     ]
    },
    "all": {
-    "functions": 5884,
+    "functions": 5887,
     "mean_cc": 4.71,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3280,
-    "cc_3_12": 2191,
-    "cc_gt_12": 413,
+    "cc_le_2": 3281,
+    "cc_3_12": 2192,
+    "cc_gt_12": 414,
     "cc_gt_30": 89
    }
   }
@@ -1144,10 +1144,10 @@
    "generated_excluded": []
   },
   "Bitkit": {
-   "code": 122588,
-   "files": 311,
+   "code": 122880,
+   "files": 312,
    "languages": {
-    "Swift": 122588
+    "Swift": 122880
    },
    "generated_excluded": []
   },
@@ -1162,12 +1162,12 @@
    "generated_excluded": []
   },
   "Zeus": {
-   "code": 182570,
-   "files": 445,
+   "code": 183167,
+   "files": 447,
    "languages": {
     "JavaScript": 1018,
     "Objective-C": 47,
-    "TypeScript": 181505
+    "TypeScript": 182102
    },
    "generated_excluded": []
   }
@@ -6816,9 +6816,9 @@
   "reviewed_latest": "2026-12-27",
   "measured": "2026-12-27",
   "citations": 450,
-  "same": 438,
-  "moved": 12,
-  "changed": 0,
+  "same": 436,
+  "moved": 13,
+  "changed": 1,
   "gone": 0,
   "by_wallet": {
    "Winnow": {
@@ -6864,13 +6864,20 @@
     "gone": 0
    },
    "Zeus": {
-    "same": 58,
-    "moved": 0,
-    "changed": 0,
+    "same": 56,
+    "moved": 1,
+    "changed": 1,
     "gone": 0
    }
   },
-  "changed_or_gone": [],
+  "changed_or_gone": [
+   {
+    "wallet": "Zeus",
+    "fact": "features.own_server",
+    "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:279-291",
+    "status": "changed"
+   }
+  ],
   "moved_within_file": [
    {
     "wallet": "Blixt",
@@ -6920,6 +6927,13 @@
     "cite": "blixt:src/state/index.ts:621-625",
     "status": "moved",
     "now_at": 604
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "features.own_server",
+    "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:232-237",
+    "status": "moved",
+    "now_at": 250
    },
    {
     "wallet": "Blixt",
@@ -9324,7 +9338,7 @@
     "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
     "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
     "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
-    "bitkit": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
+    "bitkit": "fdb82fda15a50f3395079d6c4229024e63d44d40",
     "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
     "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
     "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
@@ -9333,7 +9347,7 @@
     "blixt": "7b0f2d43f2e8e317cedd29b45c4fc0aa18ffabf7",
     "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
     "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
-    "zeus": "bf475fb58417db983db1542c0ceb9441976f88f2",
+    "zeus": "bbb3e291e19e11e5bed78ab8e13bb07838e40ea0",
     "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
     "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
     "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
@@ -9404,11 +9418,11 @@
      "vendored_lines": 0
     },
     "Bitkit": {
-     "lines": 148483,
-     "lines_app": 148483,
+     "lines": 148511,
+     "lines_app": 148511,
      "lines_engine": 131130,
-     "characters": 4472509,
-     "functions": 9439,
+     "characters": 4474284,
+     "functions": 9446,
      "cc_gt_12": 242,
      "cc_gt_30": 40,
      "max_cc": 129,
@@ -9428,12 +9442,12 @@
      "vendored_lines": 0
     },
     "Zeus": {
-     "lines": 215132,
-     "lines_app": 215132,
+     "lines": 215152,
+     "lines_app": 215152,
      "lines_engine": 271130,
-     "characters": 4297087,
-     "functions": 5884,
-     "cc_gt_12": 413,
+     "characters": 4297841,
+     "functions": 5887,
+     "cc_gt_12": 414,
      "cc_gt_30": 89,
      "max_cc": 246,
      "packages": 1453,
