@@ -4,63 +4,63 @@
   "Winnow": {
    "built_with": "Lean 4, drawn by LeanNative's generated Objective-C/UIKit shell; no Swift",
    "engine": {
-    "text": "Its own, in Lean 4 (Lean/Winnow, and Lean/Secp, a secp256k1 whose field and curve arithmetic carry machine-checked proofs), in the same repository: keys, PSBTs, scripts, compact-filter sync, peer networking over Lean's libuv TCP",
-    "cite": "winnow:Lean/lakefile.toml:5-9; winnow:Lean/Winnow.lean:1-8; winnow:Lean/Winnow/IO/Transport.lean:3; winnow:Lean/Winnow/Keys/Secp256k1.lean:4-8; winnow:Lean/Secp/Proofs/Gate.lean:1-8"
+    "text": "Its own, in Lean 4 (Lean/Winnow, and Lean/SecpCt, a secp256k1 with each operation proved against the curve as specified in Lean/Secp), in the same repository: keys, PSBTs, scripts, compact-filter sync, peer networking over Lean's libuv TCP",
+    "cite": "winnow:Lean/lakefile.toml:23-30; winnow:Lean/Winnow.lean:1-9; winnow:Lean/Winnow/IO/Transport.lean:3; winnow:Lean/Winnow/Keys/Secp256k1.lean:7-9; winnow:Lean/Secp/Proofs/Gate.lean:11-19"
    },
    "chain_data": {
-    "text": "BIP157/158 compact filters from Bitcoin peers found through the census peer list shipped with the build (its signature checked when the build is made) and DNS seeds; Advanced mode adds your own peers",
-    "cite": "winnow:Lean/Winnow/IO/Pool.lean:10-15; winnow:Lean/Winnow/IO/Census.lean:217-220; winnow:scripts/import-census:10-12; winnow:LeanApp/WinnowApp/Settings.lean:161-165"
+    "text": "BIP157/158 compact filters from Bitcoin peers found through the census peer list shipped with the build (its signature checked when the build is made) and DNS seeds; the person can add their own peers",
+    "cite": "winnow:Lean/Winnow/IO/Pool.lean:10-15; winnow:Lean/Winnow/IO/Census.lean:217-220; winnow:scripts/import-census:10-12; winnow:LeanApp/WinnowApp/Settings.lean:183-186"
    },
    "third_party": {
     "text": "Nobody for the everyday wallet; multisig accounts need their other signers (phones, Ledgers or keys someone sent), with no co-signing server",
-    "cite": "winnow:README.md:4-6; winnow:LeanApp/WinnowApp/Send.lean:115-117; winnow:LeanApp/WinnowApp/Multisig.lean:580-582"
+    "cite": "winnow:README.md:4-6; winnow:LeanApp/WinnowApp/Send.lean:124-126; winnow:LeanApp/WinnowApp/Multisig.lean:641-643"
    },
    "distribution": {
     "text": "App Store, in the listing the Swift app used (com.btcswift.app); tagged builds upload to TestFlight",
-    "cite": "winnow:README.md:11-12; winnow:LeanApp/WinnowApp/Project.lean:19-23; winnow:.github/workflows/release.yml:1-6; winnow:.github/workflows/release.yml:210-220"
+    "cite": "winnow:README.md:11-12; winnow:LeanApp/WinnowApp/Project.lean:19-23; winnow:.github/workflows/release.yml:1-9; winnow:.github/workflows/release.yml:31-43"
    },
    "libraries": {
-    "text": "LeanNative 700b388 (its Lean framework, C shim and printed Objective-C shell) and Lean 4.35.0's runtime and standard library (libLean, libStd, libInit, libleanrt) with the toolchain's libuv and GMP; no package from a registry",
-    "cite": "winnow:LeanApp/lakefile.toml:10-19; winnow:LeanApp/lean-toolchain:1; winnow:Lean/lake-manifest.json:3; leannative:framework/native/scripts/ios_lean_sources.sh:58; leannative:framework/lean/LeanNativeShell/Manifest.lean:193"
+    "text": "LeanNative b7eb9f8 (its Lean framework, C shim and printed Objective-C shell) and the runtime and standard library of a Lean 4.38.0 fork (leanplusplus/lean4) with libuv, GMP and CaDiCaL; no package from a registry",
+    "cite": "winnow:LeanApp/lakefile.toml:18-26; winnow:LeanApp/lean-toolchain:1; winnow:Lean/lake-manifest.json:3; leannative:framework/native/scripts/ios_lean_sources.sh:411-420; leannative:framework/lean/LeanNativeShell/Manifest.lean:281-282; winnow:scripts/ios-toolchain-libs:10-19"
    },
    "bitcoin_library_not_counted": null,
    "prebuilt": {
-    "text": "None in the repository; the build links the Lean toolchain's static libraries (libLean, libStd, libInit, libleanrt, libuv, libgmp), macOS arm64 objects retargeted to iOS by LeanNative's retarget_ar.py",
-    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:15-19; leannative:framework/native/scripts/ios_lean_sources.sh:58; leannative:framework/native/scripts/ios_lean_sources.sh:67-78"
+    "text": "None in the repository; the build links the Lean toolchain's static libraries (libleanrt, libuv, libgmp and, unless the release's lean-silicon compiler has rebuilt them, libLean, libStd, libInit), macOS arm64 objects retargeted to iOS by LeanNative's retarget_ar.py",
+    "cite": "leannative:framework/native/scripts/ios_lean_sources.sh:15-19; leannative:framework/native/scripts/ios_lean_sources.sh:411-420; leannative:framework/native/scripts/ios_lean_sources.sh:453-464; winnow:.github/workflows/release.yml:47-51"
    },
-   "patched": "No patch files; the build rewrites the platform (LC_BUILD_VERSION) of Lean's macOS static libraries to iOS, which Lean does not support"
+   "patched": "No patch files; the build uses a fork of the Lean compiler (leanplusplus/lean4) and rewrites the platform (LC_BUILD_VERSION) of its macOS static libraries to iOS, which Lean does not support"
   },
   "BlueWallet": {
    "built_with": "React Native (TypeScript) with small native modules",
    "engine": {
     "text": "Its own TypeScript (class/wallets) on bitcoinjs-lib 7 and @noble/secp256k1; chain data through a fork of the Electrum client",
-    "cite": "bluewallet:class/wallets/abstract-hd-electrum-wallet.ts:1075; bluewallet:package.json:132-135; bluewallet:package.json:144"
+    "cite": "bluewallet:class/wallets/abstract-hd-electrum-wallet.ts:1079; bluewallet:package.json:139-142; bluewallet:package.json:109; bluewallet:package.json:151"
    },
    "chain_data": {
     "text": "Electrum servers: electrum1.bluewallet.io by default, a short hardcoded fallback list; any host and port can be set in Settings > Network",
-    "cite": "bluewallet:blue_modules/BlueElectrum.ts:90-97; bluewallet:screen/settings/ElectrumSettings.tsx:193-212"
+    "cite": "bluewallet:blue_modules/BlueElectrum.ts:66-73; bluewallet:screen/settings/ElectrumSettings.tsx:247-266"
    },
    "third_party": {
     "text": "Nobody for on-chain funds. The optional LNDhub (custodial) and Ark wallet types depend on their own servers",
-    "cite": "bluewallet:class/wallets/abstract-hd-electrum-wallet.ts:1075; bluewallet:class/wallets/lightning-custodian-wallet.ts:80; bluewallet:class/wallets/lightning-ark-wallet.ts:94"
+    "cite": "bluewallet:class/wallets/abstract-hd-electrum-wallet.ts:1079; bluewallet:class/wallets/lightning-custodian-wallet.ts:83; bluewallet:class/wallets/lightning-ark-wallet.ts:99"
    },
-   "distribution": {"text": "App Store; builds go through TestFlight", "cite": "bluewallet:README.md:10; bluewallet:fastlane/Fastfile:1306-1344"},
+   "distribution": {"text": "App Store; builds go through TestFlight", "cite": "bluewallet:README.md:10; bluewallet:fastlane/Fastfile:1253-1260"},
    "libraries": {
     "text": "bitcoinjs-lib, bip32, bip39, ecpair, @noble/secp256k1, BlueWallet forks of coinselect, rn-electrum-client, bip47, SilentPayments and slip39-js, aezeed, bolt11, payjoin-client, bc-ur (Keystone and NGRAVE), realm, react-native-keychain, @arkade-os/sdk and boltz-swap, Bugsnag.",
-    "cite": "bluewallet:package.json:93-190"
+    "cite": "bluewallet:package.json:99-200"
    },
    "bitcoin_library_not_counted": "bitcoinjs-lib, bip32 and @noble/secp256k1, from npm",
    "prebuilt": {
-    "text": "No binaries are checked in. The build links React Native's prebuilt Hermes and React-Core-prebuilt pods, and the patched react-native-background-fetch pod vendors the npm package's TSBackgroundFetch.xcframework.",
-    "cite": "bluewallet:ios/Podfile.lock:28-30; bluewallet:ios/Podfile.lock:97; bluewallet:patches/react-native-background-fetch+4.4.2.patch:8-12"
+    "text": "No binaries are checked in. The build links React Native's prebuilt Hermes and React-Core-prebuilt pods, and the patched react-native-background-fetch pod vendors TSBackgroundFetch.xcframework from that package's 4.4.2 npm release.",
+    "cite": "bluewallet:ios/Podfile.lock:40-42; bluewallet:ios/Podfile.lock:111-112; bluewallet:patches/react-native-background-fetch+4.5.0.patch:8-15; bluewallet:ios/Podfile:12-17"
    },
-   "patched": "Four patch-package patches on npm packages: react-native-background-fetch (iOS xcframework with Catalyst), react-native-notifications (Android token), react-native-context-menu-view (Android menus), react-native-screens (iOS accessibility id; patch is for 4.27.0 while package.json pins 4.28.0). Several dependencies also come from BlueWallet forks pinned to git commits."
+   "patched": "Seven patch-package patches on npm packages. Four reach iOS: react-native-background-fetch (its framework, with Catalyst), react-native-screens (accessibility id), react-native-reanimated (an import check) and react-native-prompt-android (the prompt itself); @bugsnag/react-native, react-native-context-menu-view and react-native-notifications are Android fixes. Several dependencies also come from BlueWallet forks pinned to git commits."
   },
   "Green": {
    "built_with": "Swift (UIKit) over Blockstream's gdk",
    "engine": {
     "text": "gdk {version:gdk} (C++ for multisig, Rust for singlesig), linked as a prebuilt static library",
-    "cite": "green:tools/fetch_gdk_binaries.sh:29; gdk:src/session_impl.cpp:79-82"
+    "cite": "green:tools/fetch_gdk_binaries.sh:29; gdk:src/session_impl.cpp:80-83"
    },
    "chain_data": {
     "text": "Singlesig: Blockstream's Electrum server, or your own in Settings. Multisig: Blockstream's backend, not replaceable",
@@ -68,12 +68,12 @@
    },
    "third_party": {
     "text": "Nobody for singlesig. Multisig (2-of-2, 2-of-3) needs Blockstream's server to co-sign every spend",
-    "cite": "gdk:src/ga_auth_handlers.cpp:808; gdk:src/ga_auth_handlers.cpp:835-844"
+    "cite": "gdk:src/ga_auth_handlers.cpp:839; gdk:src/ga_auth_handlers.cpp:866-875"
    },
    "distribution": "App Store",
    "libraries": {
     "text": "gdk (libwally-core, rust-bitcoin, Tor), Liquid Wallet Kit, Greenlight SDK, Firebase, Countly, Zendesk, Rive, Charts, SwiftCBOR, AsyncBluetooth",
-    "cite": "green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:77; green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:149; green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:68"
+    "cite": "green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:59; green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:131; green:gaios.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved:50"
    },
    "bitcoin_library_not_counted": "libwally-core, rust-bitcoin, rust-elements (inside the prebuilt gdk)",
    "prebuilt": {
@@ -86,33 +86,33 @@
    "built_with": "Swift (UIKit) with a Go library, libwallet",
    "engine": {
     "text": "libwallet, Muun's own Go library in the same repository: keys, 2-of-2 and MuSig2 signing, addresses, fees. Muun's server holds the second key",
-    "cite": "muun:README.md:26; muun:libwallet/V5.go:16-24"
+    "cite": "muun:README.md:26; muun:libwallet/legacy/V5.go:22-30"
    },
    "chain_data": {
     "text": "Muun's own server (Houston API): history, spendable coins, fees and block height. The person cannot change it",
-    "cite": "muun:falcon/app/falcon/core/Environment.swift:42; muun:falcon/app/falcon/Presentation/Screen/Settings/SettingsPresenter.swift:154-168; muun:libwallet/libwallet_init/init.go:160-161"
+    "cite": "muun:falcon/app/falcon/core/Environment.swift:36-37; muun:falcon/app/falcon/Presentation/Screen/Settings/SettingsPresenter.swift:154-168; muun:libwallet/libwallet_init/init.go:154-161"
    },
    "third_party": {
     "text": "Muun's server must co-sign every spend. Without it the person needs the Emergency Kit, the Recovery Code and Muun's separate Recovery Tool",
-    "cite": "muun:libwallet/V4.go:47-48; muun:libwallet/V5.go:26-35; muun:falcon/app/falcon/Presentation/Screen/SecurityCenter/EmergencyKit/RecoveryTool/RecoveryToolViewController.swift:69"
+    "cite": "muun:libwallet/legacy/V4.go:47-48; muun:libwallet/legacy/V5.go:32-41; muun:falcon/app/falcon/Presentation/Screen/SecurityCenter/EmergencyKit/RecoveryTool/RecoveryToolViewController.swift:69"
    },
    "distribution": "App Store, per its fastlane release lane",
    "libraries": {
-    "text": "Swift: Firebase (Analytics, Crashlytics, Messaging), GoogleSignIn and Google Drive API, GRDB.swift, RxSwift, Dip, grpc-swift, Lottie. Go: btcd, lnd (lnwire, zpay32), lightning-onion, go-lnurl, gofpdf, pdfcpu, gorm with SQLite, gRPC.",
-    "cite": "muun:falcon/app/Podfile:15-31; muun:falcon/app/SPM/Package.swift:15-18; muun:libwallet/go.mod:6-35"
+    "text": "Swift: Firebase (Analytics, Crashlytics, Messaging), GoogleSignIn, AppAuth and Google Drive API, GRDB.swift, RxSwift, Dip, grpc-swift, Lottie. Go: btcd, lnd (lnwire, zpay32), lightning-onion, go-lnurl, gofpdf, pdfcpu, gorm with SQLite, cbor, OpenTelemetry, gRPC.",
+    "cite": "muun:falcon/app/Podfile:13-17; muun:falcon/app/SPM/Package.swift:16-32; muun:libwallet/go.mod:5-36"
    },
    "bitcoin_library_not_counted": "btcd and lnd, as Go modules. Copies inside libwallet (btcsuitew, musig2v040) are counted",
    "prebuilt": {
-    "text": "Rust zero-knowledge proof verifier (plonky2) linked as the static library multi-apple-ios-librs.a, built by libwallet/librs/makelibs.sh and not in the tree; FirebaseAnalytics and GoogleAppMeasurement xcframeworks from dl.google.com",
-    "cite": "muun:libwallet/librs/librs.go:16; muun:falcon/app/pods_dependency_registry.txt:4; muun:falcon/app/pods_dependency_registry.txt:14"
+    "text": "Rust zero-knowledge proof verifier (plonky2) linked as the static library multi-apple-ios-librs.a, built by libwallet/librs/makelibs.sh and not in the tree; Firebase Analytics, a Swift package that ships its measurement code as binaries",
+    "cite": "muun:libwallet/librs/librs.go:16; muun:falcon/app/SPM/Package.swift:31-32; muun:falcon/app/SPM/Package.swift:45-47"
    },
-   "patched": "Go 1.24.7 toolchain is patched for cgo struct alignment (falcon/0001-align-to-ptrsize.patch); golang.org/x/mobile is replaced by the muun/mobile fork (libwallet/go.mod:200)"
+   "patched": "Go 1.24.7 toolchain is patched for cgo struct alignment (falcon/0001-align-to-ptrsize.patch); golang.org/x/mobile is replaced by the muun/mobile fork (libwallet/go.mod:203)"
   },
   "Phoenix": {
    "built_with": "Swift (SwiftUI) over Kotlin Multiplatform shared code",
    "engine": {
     "text": "lightning-kmp {version:lightning-kmp} (Kotlin Multiplatform): Electrum client, swap-in wallet and final (BIP84) wallet",
-    "cite": "phoenix:phoenix-shared/build.gradle.kts:85; lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/SwapInWallet.kt:14-28; lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/FinalWallet.kt:15-26"
+    "cite": "phoenix:phoenix-shared/build.gradle.kts:79; lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/SwapInWallet.kt:14-28; lightning-kmp:modules/core/src/commonMain/kotlin/fr/acinq/lightning/blockchain/electrum/FinalWallet.kt:15-26"
    },
    "chain_data": {
     "text": "An Electrum server picked at random from a built-in list of 15, trusted as given; the person can enter their own server in Settings",
@@ -125,12 +125,12 @@
    "distribution": "App Store",
    "libraries": {
     "text": "bitcoin-kmp with secp256k1-kmp, Ktor, kotlinx-serialization, SQLDelight (Kotlin side); Firebase Messaging and a few small SwiftUI packages (Swift side)",
-    "cite": "lightning-kmp:modules/core/build.gradle.kts:88-100; phoenix:phoenix-shared/build.gradle.kts:85-93; phoenix:phoenix-ios/phoenix-ios.xcodeproj/project.pbxproj:387"
+    "cite": "lightning-kmp:modules/core/build.gradle.kts:88-100; phoenix:phoenix-shared/build.gradle.kts:79-87; phoenix:phoenix-ios/phoenix-ios.xcodeproj/project.pbxproj:387"
    },
    "bitcoin_library_not_counted": "bitcoin-kmp",
    "prebuilt": {
     "text": "Kotlin libraries (lightning-kmp, bitcoin-kmp, secp256k1-kmp native code, Ktor, SQLDelight) as compiled klibs from Maven Central; Firebase through Swift Package Manager",
-    "cite": "phoenix:phoenix-shared/build.gradle.kts:85-93; phoenix:build.gradle.kts:18-20"
+    "cite": "phoenix:phoenix-shared/build.gradle.kts:79-87; phoenix:build.gradle.kts:18-20"
    },
    "patched": "None"
   },
@@ -138,22 +138,22 @@
    "built_with": "Swift (SwiftUI) on Rust libraries",
    "engine": {
     "text": "LDK Node {version:synonym-ldk-node} (Synonym's fork, Rust); its on-chain wallet is BDK",
-    "cite": "synonym-ldk-node:Cargo.toml:48-51; synonym-ldk-node:src/builder.rs:1384-1402"
+    "cite": "synonym-ldk-node:Cargo.toml:48-51; synonym-ldk-node:src/builder.rs:1499-1517"
    },
    "chain_data": {
     "text": "Synonym's Electrum server (bitkit.to); the person can change it in Settings > Advanced > Electrum Server",
-    "cite": "bitkit:Bitkit/Constants/Env.swift:191; bitkit:Bitkit/Views/Settings/Advanced/ElectrumSettingsScreen.swift:56-84"
+    "cite": "bitkit:Bitkit/Constants/Env.swift:215; bitkit:Bitkit/Views/Settings/Advanced/ElectrumSettingsScreen.swift:56-84"
    },
-   "third_party": {"text": "Nobody", "cite": "bitkit:Bitkit/Services/LightningService.swift:796-803"},
+   "third_party": {"text": "Nobody for on-chain savings. A spending balance held on Spark needs its operators (Lightspark, Breez and Flashnet) to cooperate, or an on-chain exit", "cite": "bitkit:Bitkit/Services/LightningService.swift:1595-1600; bitkit:Bitkit/Managers/SparkManager.swift:9-13; bitkit:Bitkit/Resources/Localization/en.lproj/Localizable.strings:388"},
    "distribution": "App Store",
    "libraries": {
-    "text": "LDK Node (with BDK), bitkit-core, Paykit, VSS client, Lottie, swift-secp256k1",
-    "cite": "bitkit:Bitkit.xcodeproj/project.pbxproj:1176-1223"
+    "text": "LDK Node (with BDK), Breez SDK for Spark, bitkit-core, Paykit, VSS client, Lottie, swift-secp256k1",
+    "cite": "bitkit:Bitkit.xcodeproj/project.pbxproj:1287-1344"
    },
    "bitcoin_library_not_counted": "BDK, rust-bitcoin",
    "prebuilt": {
     "text": "LDK Node, bitkit-core, Paykit and the VSS client, as XCFrameworks",
-    "cite": "synonym-ldk-node:Package.swift:28; bitkit-core:Package.swift:29; paykit-rs:Package.swift:27; vss-rust-client-ffi:Package.swift:28"
+    "cite": "synonym-ldk-node:Package.swift:28; bitkit-core:Package.swift:34-43; paykit-rs:Package.swift:27; vss-rust-client-ffi:Package.swift:28"
    },
    "patched": "None"
   },
@@ -161,50 +161,50 @@
    "built_with": "React Native (TypeScript) with Go (LND)",
    "engine": {
     "text": "Embedded LND {version:lnd-blixt} (Go); the on-chain wallet is btcwallet, run in-process through react-native-turbo-lnd",
-    "cite": "lnd-blixt:lnwallet/btcwallet/btcwallet.go:83-88"
+    "cite": "lnd-blixt:lnwallet/btcwallet/btcwallet.go:84-89"
    },
    "chain_data": {
     "text": "Neutrino (BIP157/158) through six default peers, four run by Blixt; the person can change the peers in Settings",
-    "cite": "blixt:src/utils/constants.ts:30-38; blixt:src/windows/Settings/Settings.tsx:1670-1680"
+    "cite": "blixt:src/utils/constants.ts:30-38; blixt:src/windows/Settings/Settings.tsx:1758-1768"
    },
    "third_party": {"text": "Nobody", "cite": "blixt:src/state/OnChain.ts:217-226"},
    "distribution": "TestFlight",
    "libraries": {
     "text": "React Native, react-native-turbo-lnd, @bufbuild/protobuf, secp256k1, bech32, react-native-nitro-tor, react-native-keychain, easy-peasy",
-    "cite": "blixt:package.json:70; blixt:package.json:104; blixt:package.json:122; blixt:package.json:134; blixt:package.json:145"
+    "cite": "blixt:package.json:73; blixt:package.json:106; blixt:package.json:124; blixt:package.json:135; blixt:package.json:146"
    },
    "bitcoin_library_not_counted": "btcwallet (with btcd, neutrino) under LND",
    "prebuilt": {
     "text": "Lndmobile.xcframework (LND), downloaded from the react-native-turbo-lnd release for the pinned LND commit",
     "cite": "turbo-lnd:react-native-turbo-lnd.podspec:19"
    },
-   "patched": "None in the app (no patch files); LND is Blixt's own fork (hsjoberg/lnd) with an added gossip speedloader"
+   "patched": "One patch on an npm package, react-native-svg (macOS build); LND is Blixt's own fork (hsjoberg/lnd) with an added gossip speedloader"
   },
   "Zeus": {
    "built_with": "React Native (TypeScript) with native modules and prebuilt Go and Rust libraries",
    "engine": {
     "text": "Embedded LND {version:lnd-zeus} (Go, Zeus's fork); the on-chain wallet is btcwallet. LDK Node (BDK) is an option, and remote nodes can be driven too",
-    "cite": "lnd-zeus:lnwallet/btcwallet/btcwallet.go:83-88; zeus:utils/WalletCreationUtils.ts:109-126; zeus:utils/WalletCreationUtils.ts:71-78"
+    "cite": "lnd-zeus:lnwallet/btcwallet/btcwallet.go:105-109; zeus:utils/WalletCreationUtils.ts:207-224; zeus:utils/WalletCreationUtils.ts:142-165"
    },
    "chain_data": {
     "text": "Neutrino (BIP157/158) through five default peers, two run by Olympus; the person can add peers or allow only their own. The LDK Node option uses an Esplora server",
-    "cite": "zeus:stores/SettingsStore.ts:1476-1482; zeus:utils/LndMobileUtils.ts:222-224; zeus:utils/LdkNodeUtils.ts:26-27"
+    "cite": "zeus:stores/SettingsStore.ts:1620-1626; zeus:utils/LndMobileUtils.ts:149-154; zeus:utils/LdkNodeUtils.ts:129-130"
    },
    "third_party": {
     "text": "Nobody for on-chain funds; they sit in the embedded wallet under one key on the phone",
-    "cite": "zeus:backends/EmbeddedLND.ts:100-107; lnd-zeus:lnwallet/btcwallet/btcwallet.go:83-88"
+    "cite": "zeus:backends/EmbeddedLND.ts:116-125; lnd-zeus:lnwallet/btcwallet/btcwallet.go:105-109"
    },
    "distribution": "App Store",
    "libraries": {
     "text": "React Native, bitcoinjs-lib, noble and scure cryptography, bc-ur registries (Keystone, NGRAVE), Nostr (NDK), react-native-nitro-tor, Cashu CDK",
-    "cite": "zeus:package.json:53; zeus:package.json:55; zeus:package.json:56; zeus:package.json:59; zeus:package.json:77; zeus:package.json:86; zeus:package.json:117; zeus:package.json:148"
+    "cite": "zeus:package.json:64; zeus:package.json:66; zeus:package.json:67; zeus:package.json:70; zeus:package.json:88; zeus:package.json:97; zeus:package.json:128; zeus:package.json:158"
    },
    "bitcoin_library_not_counted": "btcwallet (with btcd, neutrino) under LND; bitcoinjs-lib; BDK in the optional LDK Node",
    "prebuilt": {
     "text": "Lndmobile.xcframework (LND), LDKNodeFFI.xcframework (LDK Node), and the Cashu CDK and restore xcframeworks, downloaded from release archives pinned by SHA-256",
-    "cite": "zeus:fetch-libraries-versions.json:2-6; zeus:fetch-libraries.sh:37-38"
+    "cite": "zeus:fetch-libraries-versions.json:2-25; zeus:fetch-libraries.sh:36-37"
    },
-   "patched": "Six postinstall scripts rewrite installed npm packages (two are Android-only: jcenter and notifications; four reach iOS: NativeEventEmitter, keychain cloudSync, noble-hashes exports, reanimated C++); rn-nodeify shims crypto, stream and dgram"
+   "patched": "Seven postinstall scripts rewrite installed npm packages (three are Android-only: jcenter, notifications and blob-util; four reach iOS: NativeEventEmitter, keychain overwrites, noble-hashes exports and vision-camera nullability); rn-nodeify shims crypto, stream and dgram"
   }
  },
  "not_compared": [

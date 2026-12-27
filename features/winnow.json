@@ -3,78 +3,78 @@
  "features": {
   "multisig": {
    "value": "yes",
-   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:475-484; winnow:LeanApp/WinnowApp/Multisig.lean:580-587; winnow:LeanApp/WinnowApp/Signers.lean:123-134",
-   "note": "k-of-n Taproot accounts in Advanced mode, members from this phone, paired Ledgers and keys others sent; MuSig2 removed"
+   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:527-539; winnow:LeanApp/WinnowApp/Multisig.lean:641-648; winnow:LeanApp/WinnowApp/Signers.lean:124-135",
+   "note": "k-of-n accounts, Taproot (or SegWit v0 when joined), with members from this phone, paired Ledgers and keys others sent"
   },
   "hw_signer": {
    "value": "yes",
-   "evidence": "winnow:LeanApp/WinnowApp/Real/LedgerTransport.lean:102-106; winnow:LeanApp/WinnowApp/Main.lean:138-151; winnow:LeanApp/WinnowApp/Signers.lean:152-160; winnow:LeanApp/WinnowApp/Multisig.lean:709-711",
-   "note": "Pairs a Ledger over Bluetooth as a multisig member, registers the account on it and has it sign; the everyday wallet signs in-app; this build has paired only a simulated Ledger so far"
+   "evidence": "winnow:LeanApp/WinnowApp/Real/LedgerTransport.lean:103-107; winnow:LeanApp/WinnowApp/Main.lean:337-342; winnow:LeanApp/WinnowApp/Signers.lean:185-194; winnow:LeanApp/WinnowApp/Multisig.lean:798-800",
+   "note": "Pairs a Ledger over Bluetooth as a multisig member, registers the account on it and has it sign; the everyday wallet signs in-app"
   },
   "psbt": {
    "value": "partial",
-   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:716-726; winnow:LeanApp/WinnowApp/Multisig.lean:654-657; winnow:LeanApp/WinnowApp/Send.lean:63-65",
+   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:805-815; winnow:LeanApp/WinnowApp/Multisig.lean:728-735; winnow:LeanApp/WinnowApp/Send.lean:63-65",
    "note": "Multisig accounts only: copy a BIP174 v0 PSBT to share and paste co-signers' PSBTs back; the everyday wallet signs in-app"
   },
   "watch_only": {
    "value": "partial",
-   "evidence": "winnow:LeanApp/WinnowApp/View.lean:13-17; winnow:Lean/Winnow/Wallet/Wallet.lean:954-959; winnow:LeanApp/WinnowApp/Real/Multisig.lean:207-211",
-   "note": "Descriptor-only backup JSON restores watch-only; no xpub or address entry; joined accounts must include this phone's key"
+   "evidence": "winnow:LeanApp/WinnowApp/View.lean:16-20; winnow:Lean/Winnow/Wallet/Wallet.lean:1347-1352; winnow:LeanApp/WinnowApp/Real/Multisig.lean:386-391; winnow:LeanApp/WinnowApp/Backup.lean:106",
+   "note": "Descriptor-only backup JSON restores watch-only, and accounts from the person's other devices show as such; no xpub or address entry"
   },
   "passphrase": {
    "value": "no",
-   "evidence": "winnow:Lean/Winnow/Keys/BIP39.lean:71-72; winnow:Lean/Winnow/Wallet/Wallet.lean:226; winnow:Lean/Winnow/Wallet/Wallet.lean:938",
+   "evidence": "winnow:Lean/Winnow/Keys/BIP39.lean:109-110; winnow:Lean/Winnow/Wallet/Wallet.lean:234; winnow:Lean/Winnow/Wallet/Wallet.lean:1331",
    "note": "Seed is derived with BIP39's empty default passphrase on create and import; no passphrase field anywhere in the app"
   },
   "coin_control": {
    "value": "no",
-   "evidence": "winnow:Lean/Winnow/Wallet/CoinSelection.lean:118-130; winnow:Lean/Winnow/Wallet/Wallet.lean:685; winnow:Lean/Winnow/Wallet/MultisigAccount.lean:1185; winnow:LeanApp/WinnowApp/Multisig.lean:661-665",
+   "evidence": "winnow:Lean/Winnow/Wallet/CoinSelection.lean:158-170; winnow:Lean/Winnow/Wallet/Wallet.lean:1029; winnow:Lean/Winnow/Wallet/MultisigAccount.lean:240; winnow:LeanApp/WinnowApp/Multisig.lean:739-743",
    "note": "Send picks coins automatically, largest first, for the wallet and multisig accounts; an account's coin list is read-only"
   },
   "fee_bump": {
    "value": "partial",
-   "evidence": "winnow:LeanApp/WinnowApp/Home.lean:317-322; winnow:Lean/Winnow/Wallet/Wallet.lean:304-311; winnow:Lean/Winnow/Wallet/Wallet.lean:809-814; winnow:LeanApp/WinnowApp/Home.lean:279-282",
-   "note": "RBF Bump fee in Advanced mode for own pending sends with unspent change; accounts only rebroadcast or give up; no CPFP"
+   "evidence": "winnow:LeanApp/WinnowApp/Home.lean:447-459; winnow:Lean/Winnow/Wallet/Wallet.lean:311-318; winnow:Lean/Winnow/Wallet/Wallet.lean:1153-1158; winnow:LeanApp/WinnowApp/Home.lean:409-412",
+   "note": "RBF Bump fee for the wallet's own pending sends with unspent change; accounts only rebroadcast or give up; no CPFP"
   },
   "taproot": {
    "value": "yes",
-   "evidence": "winnow:Lean/Winnow/Wallet/Wallet.lean:226-230; winnow:Lean/Winnow/Wallet/Wallet.lean:166-169; winnow:Lean/Winnow/Wallet/MultisigAccount.lean:10",
+   "evidence": "winnow:Lean/Winnow/Wallet/Wallet.lean:234-238; winnow:Lean/Winnow/Wallet/Wallet.lean:174-177; winnow:Lean/Winnow/Wallet/MultisigAccount.lean:9",
    "note": "Receives to BIP86 bc1p addresses by default; multisig accounts are Taproot too (script path, NUMS internal key)"
   },
   "descriptors": {
    "value": "partial",
-   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:517-519; winnow:LeanApp/WinnowApp/Multisig.lean:666-667; winnow:LeanApp/WinnowApp/Multisig.lean:577; winnow:Lean/Winnow/Wallet/Wallet.lean:894",
-   "note": "Multisig accounts join from and share a tr() descriptor; the everyday wallet's is only inside its backup file"
+   "evidence": "winnow:LeanApp/WinnowApp/Multisig.lean:572-574; winnow:LeanApp/WinnowApp/Multisig.lean:744-745; winnow:LeanApp/WinnowApp/Multisig.lean:638; winnow:Lean/Winnow/Wallet/Wallet.lean:1246",
+   "note": "Multisig accounts join from a tr() or wsh() descriptor and share theirs; the everyday wallet's is only inside its backup file"
   },
   "own_server": {
    "value": "yes",
-   "evidence": "winnow:LeanApp/WinnowApp/Settings.lean:161-165; winnow:LeanApp/WinnowApp/Pure.lean:463; winnow:Lean/Winnow/IO/Pool.lean:215-218",
-   "note": "Manual host:port peers under Advanced mode, tried first; peer must serve compact filters; pool still fills from others"
+   "evidence": "winnow:LeanApp/WinnowApp/Settings.lean:183-186; winnow:LeanApp/WinnowApp/Pure.lean:584-588; winnow:Lean/Winnow/IO/Pool.lean:230-234",
+   "note": "Manual host:port peers in Settings, tried first; a peer must serve compact filters; the pool still fills from others"
   },
   "verifies_chain": {
    "value": "yes",
-   "evidence": "winnow:Lean/Winnow/Net/HeaderChain.lean:12-15; winnow:Lean/Winnow/IO/Filters.lean:5-11; winnow:LeanApp/WinnowApp/Real/Stack.lean:307",
+   "evidence": "winnow:Lean/Winnow/Net/HeaderChain.lean:12-19; winnow:Lean/Winnow/IO/Filters.lean:5-11; winnow:LeanApp/WinnowApp/Real/Stack.lean:765-770",
    "note": "Checks header work, cross-checks filter headers across peers, matches filters locally; merkle-checks fetched blocks"
   },
   "tor": {
    "value": "partial",
-   "evidence": "winnow:README.md:54-56; winnow:LeanApp/WinnowApp/Settings.lean:130-138; winnow:Lean/Winnow/IO/Gateways.lean:6-11",
+   "evidence": "winnow:README.md:83-85; winnow:LeanApp/WinnowApp/Settings.lean:155-163; winnow:Lean/Winnow/IO/Gateways.lean:6-12",
    "note": "No bundled Tor or I2P client; routes peers through SOCKS gateways you run, found on Tailscale or set by hand"
   },
   "seed_standard": {
    "value": "yes",
-   "evidence": "winnow:Lean/Winnow/Wallet/Wallet.lean:83; winnow:Lean/Winnow/Wallet/Wallet.lean:224-229; winnow:LeanApp/WinnowApp/Backup.lean:160-163",
-   "note": "12-word BIP39 phrase on BIP86 paths, shown in Advanced mode; the app restores only from its backup file, not the words alone"
+   "evidence": "winnow:Lean/Winnow/Wallet/Wallet.lean:86; winnow:Lean/Winnow/Wallet/Wallet.lean:232-237; winnow:LeanApp/WinnowApp/Backup.lean:179-182",
+   "note": "12-word BIP39 phrase on BIP86 paths, shown in Settings; the app restores only from its backups, not the words alone"
   },
   "cloud_backup": {
    "value": "yes",
-   "evidence": "winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:104; winnow:Lean/Winnow/Wallet/CloudWalletBackup.lean:7-10; winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:397-399; winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:460-463",
+   "evidence": "winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:118; winnow:Lean/Winnow/Wallet/CloudWalletBackup.lean:7-10; winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:433-435; winnow:LeanApp/WinnowApp/Real/CloudBackup.lean:499-502",
    "note": "On by default: AES-256-GCM copy in the person's private CloudKit database, key in iCloud Keychain; backup file too"
   },
   "license": {
-   "value": "MIT",
-   "evidence": "winnow:LICENSE:1; winnow:README.md:163",
-   "note": "MIT License"
+   "value": "AGPL-3.0",
+   "evidence": "winnow:LICENSE:1-2; winnow:README.md:301",
+   "note": "GNU Affero General Public License v3"
   }
  }
 }
