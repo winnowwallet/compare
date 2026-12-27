@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-26",
+ "snapshot": "2026-12-27",
  "method": 2,
  "sources": {
   "winnow": {
@@ -87,9 +87,9 @@
   "blixt": {
    "repo": "https://github.com/hsjoberg/blixt-wallet",
    "track": {"branch": "HEAD"},
-   "rev": "2f5cf402cc7da167cdb458444945d2cba2ea6d6f",
-   "label": "hsjoberg/blixt-wallet@2f5cf40",
-   "date": "2026-12-25"
+   "rev": "7b0f2d43f2e8e317cedd29b45c4fc0aa18ffabf7",
+   "label": "hsjoberg/blixt-wallet@7b0f2d4",
+   "date": "2026-12-26"
   },
   "turbo-lnd": {
    "repo": "https://github.com/hsjoberg/react-native-turbo-lnd",
@@ -147,9 +147,9 @@
   "bluewallet": {
    "repo": "https://github.com/BlueWallet/BlueWallet",
    "track": {"branch": "HEAD"},
-   "rev": "aa6a8f6b5d4843f6894040618ca2473878bc8583",
-   "label": "BlueWallet/BlueWallet@aa6a8f6",
-   "date": "2026-12-25"
+   "rev": "67a96ddd855bcd2ee669de783ae5560018a36ac3",
+   "label": "BlueWallet/BlueWallet@67a96dd",
+   "date": "2026-12-26"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",

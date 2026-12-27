@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-26",
+ "snapshot": "2026-12-27",
  "sources": {
   "winnow": {
    "repo": "https://github.com/winnowwallet/winnow-lean",
@@ -117,9 +117,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "2f5cf402cc7da167cdb458444945d2cba2ea6d6f",
-   "label": "hsjoberg/blixt-wallet@2f5cf40",
-   "date": "2026-12-25"
+   "rev": "7b0f2d43f2e8e317cedd29b45c4fc0aa18ffabf7",
+   "label": "hsjoberg/blixt-wallet@7b0f2d4",
+   "date": "2026-12-26"
   },
   "turbo-lnd": {
    "repo": "https://github.com/hsjoberg/react-native-turbo-lnd",
@@ -209,9 +209,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "aa6a8f6b5d4843f6894040618ca2473878bc8583",
-   "label": "BlueWallet/BlueWallet@aa6a8f6",
-   "date": "2026-12-25"
+   "rev": "67a96ddd855bcd2ee669de783ae5560018a36ac3",
+   "label": "BlueWallet/BlueWallet@67a96dd",
+   "date": "2026-12-26"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",
@@ -311,8 +311,8 @@
   },
   "BlueWallet": {
    "app": {
-    "code": 61515,
-    "chars": 1780442,
+    "code": 61518,
+    "chars": 1780641,
     "files": 403,
     "languages": {
      "C/C++ Header": 19,
@@ -320,7 +320,7 @@
      "Objective-C": 26,
      "Objective-C++": 99,
      "Swift": 4358,
-     "TypeScript": 56390
+     "TypeScript": 56393
     },
     "generated_excluded": []
    }
@@ -439,9 +439,9 @@
   },
   "Blixt": {
    "app": {
-    "code": 37873,
-    "chars": 990700,
-    "files": 335,
+    "code": 38016,
+    "chars": 994627,
+    "files": 336,
     "languages": {
      "C++": 47,
      "C/C++ Header": 87,
@@ -449,7 +449,7 @@
      "Objective-C": 155,
      "Objective-C++": 166,
      "Swift": 803,
-     "TypeScript": 32473
+     "TypeScript": 32616
     },
     "generated_excluded": [
      "blixt/speedloader-turbomodule/liblnd/arm64-v8a/liblnd.h",
@@ -596,8 +596,8 @@
    "Swift": 0.29,
    "Kotlin": 0.0,
    "Rust": 0.0,
-   "Go": 86.37,
-   "TypeScript/JS": 13.18,
+   "Go": 86.33,
+   "TypeScript/JS": 13.22,
    "C family": 0.16
   },
   "Zeus": {
@@ -997,15 +997,15 @@
   },
   "Blixt": {
    "app": {
-    "functions": 1142,
-    "mean_cc": 3.56,
+    "functions": 1149,
+    "mean_cc": 3.6,
     "p90_cc": 7,
     "max_cc": 152,
     "cc_le_2": 847,
-    "cc_3_12": 233,
-    "cc_gt_12": 62,
+    "cc_3_12": 237,
+    "cc_gt_12": 65,
     "cc_gt_30": 20,
-    "files": 335,
+    "files": 336,
     "files_with_parse_errors": 12,
     "most_complex": [
      {
@@ -1024,25 +1024,25 @@
       "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:35"
      },
      {
-      "cc": 61,
-      "function": "(arrow_function)",
-      "at": "blixt/src/state/index.ts:202"
-     },
-     {
       "cc": 60,
       "function": "PowerUserTools",
       "at": "blixt/src/windows/Settings/PowerUserTools.tsx:68"
+     },
+     {
+      "cc": 59,
+      "function": "(arrow_function)",
+      "at": "blixt/src/state/index.ts:202"
      }
     ]
    },
    "all": {
-    "functions": 1142,
-    "mean_cc": 3.56,
+    "functions": 1149,
+    "mean_cc": 3.6,
     "p90_cc": 7,
     "max_cc": 152,
     "cc_le_2": 847,
-    "cc_3_12": 233,
-    "cc_gt_12": 62,
+    "cc_3_12": 237,
+    "cc_gt_12": 65,
     "cc_gt_30": 20
    }
   },
@@ -6814,10 +6814,10 @@
  "drift": {
   "reviewed": "2026-12-27",
   "reviewed_latest": "2026-12-27",
-  "measured": "2026-12-26",
+  "measured": "2026-12-27",
   "citations": 450,
-  "same": 450,
-  "moved": 0,
+  "same": 438,
+  "moved": 12,
   "changed": 0,
   "gone": 0,
   "by_wallet": {
@@ -6858,8 +6858,8 @@
     "gone": 0
    },
    "Blixt": {
-    "same": 45,
-    "moved": 0,
+    "same": 33,
+    "moved": 12,
     "changed": 0,
     "gone": 0
    },
@@ -6871,7 +6871,92 @@
    }
   },
   "changed_or_gone": [],
-  "moved_within_file": []
+  "moved_within_file": [
+   {
+    "wallet": "Blixt",
+    "fact": "features.multisig",
+    "cite": "blixt:src/state/index.ts:788-790",
+    "status": "moved",
+    "now_at": 771
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.hw_signer",
+    "cite": "blixt:src/state/index.ts:788-790",
+    "status": "moved",
+    "now_at": 771
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.hw_signer",
+    "cite": "blixt:src/state/index.ts:667-691",
+    "status": "moved",
+    "now_at": 650
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.watch_only",
+    "cite": "blixt:src/state/index.ts:771-775",
+    "status": "moved",
+    "now_at": 754
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.verifies_chain",
+    "cite": "blixt:src/state/index.ts:687-701",
+    "status": "moved",
+    "now_at": 670
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.tor",
+    "cite": "blixt:src/state/index.ts:302-310",
+    "status": "moved",
+    "now_at": 285
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "features.seed_standard",
+    "cite": "blixt:src/state/index.ts:621-625",
+    "status": "moved",
+    "now_at": 604
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:73",
+    "status": "moved",
+    "now_at": 86
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:106",
+    "status": "moved",
+    "now_at": 119
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:124",
+    "status": "moved",
+    "now_at": 137
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:135",
+    "status": "moved",
+    "now_at": 148
+   },
+   {
+    "wallet": "Blixt",
+    "fact": "profile.libraries",
+    "cite": "blixt:package.json:146",
+    "status": "moved",
+    "now_at": 159
+   }
+  ]
  },
  "history": [
   {
@@ -9212,6 +9297,131 @@
      "characters": 990700,
      "functions": 1142,
      "cc_gt_12": 62,
+     "cc_gt_30": 20,
+     "max_cc": 152,
+     "packages": 686,
+     "vendored_lines": 0
+    },
+    "Zeus": {
+     "lines": 215132,
+     "lines_app": 215132,
+     "lines_engine": 271130,
+     "characters": 4297087,
+     "functions": 5884,
+     "cc_gt_12": 413,
+     "cc_gt_30": 89,
+     "max_cc": 246,
+     "packages": 1453,
+     "vendored_lines": 4051
+    }
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "method": 2,
+   "sources": {
+    "winnow": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+    "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+    "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
+    "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+    "bitkit": "5e52d9600e47112273f19ac6fb5d0a069df034d1",
+    "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
+    "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+    "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+    "paykit-rs": "0b9c63d25dbd0cd5e7cf6ec577bc170732d350be",
+    "vss-rust-client-ffi": "3f821780c63de0faf9eb2590336eababf2e3277b",
+    "blixt": "7b0f2d43f2e8e317cedd29b45c4fc0aa18ffabf7",
+    "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
+    "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+    "zeus": "bf475fb58417db983db1542c0ceb9441976f88f2",
+    "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
+    "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+    "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
+    "bluewallet": "67a96ddd855bcd2ee669de783ae5560018a36ac3",
+    "green": "0e7714726277974d3ce110ea99f941885e7351a9",
+    "gdk": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+    "muun": "d96360342238e918c5eedcecc60a695f4491a39d"
+   },
+   "wallets": {
+    "Winnow": {
+     "lines": 30470,
+     "lines_app": 12900,
+     "lines_bitcoin": 17570,
+     "lines_engine": 10125,
+     "characters": 1346282,
+     "functions": 3951,
+     "cc_gt_12": 176,
+     "cc_gt_30": 17,
+     "max_cc": 51,
+     "packages": 0,
+     "vendored_lines": 0
+    },
+    "BlueWallet": {
+     "lines": 61518,
+     "lines_app": 61518,
+     "characters": 1780641,
+     "functions": 1938,
+     "cc_gt_12": 151,
+     "cc_gt_30": 48,
+     "max_cc": 289,
+     "packages": 915,
+     "vendored_lines": 5136
+    },
+    "Green": {
+     "lines": 71519,
+     "lines_app": 71519,
+     "lines_engine": 34692,
+     "characters": 2058887,
+     "functions": 6960,
+     "cc_gt_12": 87,
+     "cc_gt_30": 7,
+     "max_cc": 45,
+     "packages": 149,
+     "vendored_lines": 0
+    },
+    "Muun": {
+     "lines": 110234,
+     "lines_app": 59374,
+     "lines_bitcoin": 50860,
+     "characters": 3076143,
+     "functions": 7987,
+     "cc_gt_12": 62,
+     "cc_gt_30": 0,
+     "max_cc": 26,
+     "packages": 137,
+     "vendored_lines": 30238
+    },
+    "Phoenix": {
+     "lines": 72987,
+     "lines_app": 72987,
+     "lines_engine": 29245,
+     "characters": 1906647,
+     "functions": 4707,
+     "cc_gt_12": 77,
+     "cc_gt_30": 9,
+     "max_cc": 155,
+     "packages": 58,
+     "vendored_lines": 0
+    },
+    "Bitkit": {
+     "lines": 148483,
+     "lines_app": 148483,
+     "lines_engine": 131130,
+     "characters": 4472509,
+     "functions": 9439,
+     "cc_gt_12": 242,
+     "cc_gt_30": 40,
+     "max_cc": 129,
+     "packages": 770,
+     "vendored_lines": 0
+    },
+    "Blixt": {
+     "lines": 38016,
+     "lines_app": 38016,
+     "lines_engine": 239985,
+     "characters": 994627,
+     "functions": 1149,
+     "cc_gt_12": 65,
      "cc_gt_30": 20,
      "max_cc": 152,
      "packages": 686,

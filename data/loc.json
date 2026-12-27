@@ -64,8 +64,8 @@
  },
  "BlueWallet": {
   "app": {
-   "code": 61515,
-   "chars": 1780442,
+   "code": 61518,
+   "chars": 1780641,
    "files": 403,
    "languages": {
     "C/C++ Header": 19,
@@ -73,7 +73,7 @@
     "Objective-C": 26,
     "Objective-C++": 99,
     "Swift": 4358,
-    "TypeScript": 56390
+    "TypeScript": 56393
    },
    "generated_excluded": []
   }
@@ -192,9 +192,9 @@
  },
  "Blixt": {
   "app": {
-   "code": 37873,
-   "chars": 990700,
-   "files": 335,
+   "code": 38016,
+   "chars": 994627,
+   "files": 336,
    "languages": {
     "C++": 47,
     "C/C++ Header": 87,
@@ -202,7 +202,7 @@
     "Objective-C": 155,
     "Objective-C++": 166,
     "Swift": 803,
-    "TypeScript": 32473
+    "TypeScript": 32616
    },
    "generated_excluded": [
     "blixt/speedloader-turbomodule/liblnd/arm64-v8a/liblnd.h",
