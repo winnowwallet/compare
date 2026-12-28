@@ -91,11 +91,11 @@
  },
  "BlueWallet": {
   "app": {
-   "functions": 1938,
-   "mean_cc": 5.33,
+   "functions": 1976,
+   "mean_cc": 5.24,
    "p90_cc": 10,
    "max_cc": 289,
-   "cc_le_2": 1102,
+   "cc_le_2": 1140,
    "cc_3_12": 685,
    "cc_gt_12": 151,
    "cc_gt_30": 48,
@@ -130,11 +130,11 @@
    ]
   },
   "all": {
-   "functions": 1938,
-   "mean_cc": 5.33,
+   "functions": 1976,
+   "mean_cc": 5.24,
    "p90_cc": 10,
    "max_cc": 289,
-   "cc_le_2": 1102,
+   "cc_le_2": 1140,
    "cc_3_12": 685,
    "cc_gt_12": 151,
    "cc_gt_30": 48
@@ -338,8 +338,8 @@
    "mean_cc": 3.32,
    "p90_cc": 6,
    "max_cc": 129,
-   "cc_le_2": 5481,
-   "cc_3_12": 3723,
+   "cc_le_2": 5480,
+   "cc_3_12": 3724,
    "cc_gt_12": 242,
    "cc_gt_30": 40,
    "files": 696,
@@ -377,27 +377,27 @@
    "mean_cc": 3.32,
    "p90_cc": 6,
    "max_cc": 129,
-   "cc_le_2": 5481,
-   "cc_3_12": 3723,
+   "cc_le_2": 5480,
+   "cc_3_12": 3724,
    "cc_gt_12": 242,
    "cc_gt_30": 40
   }
  },
  "Blixt": {
   "app": {
-   "functions": 1149,
+   "functions": 1212,
    "mean_cc": 3.6,
    "p90_cc": 7,
-   "max_cc": 152,
-   "cc_le_2": 847,
-   "cc_3_12": 237,
-   "cc_gt_12": 65,
+   "max_cc": 153,
+   "cc_le_2": 877,
+   "cc_3_12": 267,
+   "cc_gt_12": 68,
    "cc_gt_30": 20,
-   "files": 336,
-   "files_with_parse_errors": 12,
+   "files": 337,
+   "files_with_parse_errors": 13,
    "most_complex": [
     {
-     "cc": 152,
+     "cc": 153,
      "function": "Settings",
      "at": "blixt/src/windows/Settings/Settings.tsx:77"
     },
@@ -412,7 +412,7 @@
      "at": "blixt/src/windows/LNURL/PayRequest/PaymentCard.tsx:35"
     },
     {
-     "cc": 60,
+     "cc": 62,
      "function": "PowerUserTools",
      "at": "blixt/src/windows/Settings/PowerUserTools.tsx:68"
     },
@@ -424,24 +424,24 @@
    ]
   },
   "all": {
-   "functions": 1149,
+   "functions": 1212,
    "mean_cc": 3.6,
    "p90_cc": 7,
-   "max_cc": 152,
-   "cc_le_2": 847,
-   "cc_3_12": 237,
-   "cc_gt_12": 65,
+   "max_cc": 153,
+   "cc_le_2": 877,
+   "cc_3_12": 267,
+   "cc_gt_12": 68,
    "cc_gt_30": 20
   }
  },
  "Zeus": {
   "app": {
-   "functions": 5887,
+   "functions": 5889,
    "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
    "cc_le_2": 3281,
-   "cc_3_12": 2192,
+   "cc_3_12": 2194,
    "cc_gt_12": 414,
    "cc_gt_30": 89,
    "files": 667,
@@ -475,12 +475,12 @@
    ]
   },
   "all": {
-   "functions": 5887,
+   "functions": 5889,
    "mean_cc": 4.71,
    "p90_cc": 10,
    "max_cc": 246,
    "cc_le_2": 3281,
-   "cc_3_12": 2192,
+   "cc_3_12": 2194,
    "cc_gt_12": 414,
    "cc_gt_30": 89
   }

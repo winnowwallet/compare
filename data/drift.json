@@ -1,10 +1,10 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2026-12-27",
+ "measured": "2026-12-28",
  "citations": 450,
- "same": 436,
- "moved": 13,
+ "same": 434,
+ "moved": 15,
  "changed": 1,
  "gone": 0,
  "by_wallet": {
@@ -51,8 +51,8 @@
    "gone": 0
   },
   "Zeus": {
-   "same": 56,
-   "moved": 1,
+   "same": 54,
+   "moved": 3,
    "changed": 1,
    "gone": 0
   }
@@ -114,6 +114,20 @@
    "cite": "blixt:src/state/index.ts:621-625",
    "status": "moved",
    "now_at": 604
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.fee_bump",
+   "cite": "zeus:backends/LdkNode.ts:2652",
+   "status": "moved",
+   "now_at": 2682
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.taproot",
+   "cite": "zeus:backends/LdkNode.ts:2651",
+   "status": "moved",
+   "now_at": 2681
   },
   {
    "wallet": "Zeus",

@@ -64,8 +64,8 @@
  },
  "BlueWallet": {
   "app": {
-   "code": 61518,
-   "chars": 1780641,
+   "code": 61556,
+   "chars": 1783503,
    "files": 403,
    "languages": {
     "C/C++ Header": 19,
@@ -73,7 +73,7 @@
     "Objective-C": 26,
     "Objective-C++": 99,
     "Swift": 4358,
-    "TypeScript": 56393
+    "TypeScript": 56431
    },
    "generated_excluded": []
   }
@@ -172,11 +172,11 @@
  },
  "Bitkit": {
   "app": {
-   "code": 148511,
-   "chars": 4474284,
+   "code": 148524,
+   "chars": 4474495,
    "files": 696,
    "languages": {
-    "Swift": 148511
+    "Swift": 148524
    },
    "generated_excluded": []
   },
@@ -192,17 +192,17 @@
  },
  "Blixt": {
   "app": {
-   "code": 38016,
-   "chars": 994627,
-   "files": 336,
+   "code": 39073,
+   "chars": 1024991,
+   "files": 337,
    "languages": {
     "C++": 47,
-    "C/C++ Header": 87,
+    "C/C++ Header": 110,
     "JavaScript": 4142,
     "Objective-C": 155,
-    "Objective-C++": 166,
-    "Swift": 803,
-    "TypeScript": 32616
+    "Objective-C++": 388,
+    "Swift": 1576,
+    "TypeScript": 32655
    },
    "generated_excluded": [
     "blixt/speedloader-turbomodule/liblnd/arm64-v8a/liblnd.h",
@@ -242,8 +242,8 @@
  },
  "Zeus": {
   "app": {
-   "code": 215152,
-   "chars": 4297841,
+   "code": 215255,
+   "chars": 4299849,
    "files": 666,
    "languages": {
     "C/C++ Header": 50,
@@ -251,7 +251,7 @@
     "Objective-C": 1554,
     "Objective-C++": 593,
     "Swift": 4373,
-    "TypeScript": 208533
+    "TypeScript": 208636
    },
    "generated_excluded": [
     "zeus/ios/LdkNodeMobile/LDKNode.swift"
