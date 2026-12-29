@@ -91,15 +91,15 @@
  },
  "BlueWallet": {
   "app": {
-   "functions": 1976,
-   "mean_cc": 5.24,
+   "functions": 1996,
+   "mean_cc": 5.25,
    "p90_cc": 10,
    "max_cc": 289,
-   "cc_le_2": 1140,
-   "cc_3_12": 685,
-   "cc_gt_12": 151,
-   "cc_gt_30": 48,
-   "files": 403,
+   "cc_le_2": 1146,
+   "cc_3_12": 697,
+   "cc_gt_12": 153,
+   "cc_gt_30": 49,
+   "files": 405,
    "files_with_parse_errors": 5,
    "most_complex": [
     {
@@ -118,9 +118,9 @@
      "at": "bluewallet/screen/wallets/WalletDetails.tsx:77"
     },
     {
-     "cc": 131,
+     "cc": 139,
      "function": "(arrow_function)",
-     "at": "bluewallet/screen/settings/ElectrumSettings.tsx:45"
+     "at": "bluewallet/screen/settings/ElectrumSettings.tsx:46"
     },
     {
      "cc": 126,
@@ -130,14 +130,14 @@
    ]
   },
   "all": {
-   "functions": 1976,
-   "mean_cc": 5.24,
+   "functions": 1996,
+   "mean_cc": 5.25,
    "p90_cc": 10,
    "max_cc": 289,
-   "cc_le_2": 1140,
-   "cc_3_12": 685,
-   "cc_gt_12": 151,
-   "cc_gt_30": 48
+   "cc_le_2": 1146,
+   "cc_3_12": 697,
+   "cc_gt_12": 153,
+   "cc_gt_30": 49
   }
  },
  "Green": {
@@ -385,13 +385,13 @@
  },
  "Blixt": {
   "app": {
-   "functions": 1212,
-   "mean_cc": 3.6,
+   "functions": 1213,
+   "mean_cc": 3.62,
    "p90_cc": 7,
    "max_cc": 153,
    "cc_le_2": 877,
    "cc_3_12": 267,
-   "cc_gt_12": 68,
+   "cc_gt_12": 69,
    "cc_gt_30": 20,
    "files": 337,
    "files_with_parse_errors": 13,
@@ -424,33 +424,33 @@
    ]
   },
   "all": {
-   "functions": 1212,
-   "mean_cc": 3.6,
+   "functions": 1213,
+   "mean_cc": 3.62,
    "p90_cc": 7,
    "max_cc": 153,
    "cc_le_2": 877,
    "cc_3_12": 267,
-   "cc_gt_12": 68,
+   "cc_gt_12": 69,
    "cc_gt_30": 20
   }
  },
  "Zeus": {
   "app": {
-   "functions": 5889,
-   "mean_cc": 4.71,
+   "functions": 5902,
+   "mean_cc": 4.72,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3281,
-   "cc_3_12": 2194,
-   "cc_gt_12": 414,
-   "cc_gt_30": 89,
-   "files": 667,
+   "cc_le_2": 3289,
+   "cc_3_12": 2198,
+   "cc_gt_12": 415,
+   "cc_gt_30": 90,
+   "files": 671,
    "files_with_parse_errors": 14,
    "most_complex": [
     {
      "cc": 246,
      "function": "render",
-     "at": "zeus/views/Receive.tsx:1144"
+     "at": "zeus/views/Receive.tsx:1150"
     },
     {
      "cc": 227,
@@ -475,14 +475,14 @@
    ]
   },
   "all": {
-   "functions": 5889,
-   "mean_cc": 4.71,
+   "functions": 5902,
+   "mean_cc": 4.72,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3281,
-   "cc_3_12": 2194,
-   "cc_gt_12": 414,
-   "cc_gt_30": 89
+   "cc_le_2": 3289,
+   "cc_3_12": 2198,
+   "cc_gt_12": 415,
+   "cc_gt_30": 90
   }
  }
 }

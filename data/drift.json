@@ -1,11 +1,11 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2026-12-28",
+ "measured": "2026-12-29",
  "citations": 450,
- "same": 434,
- "moved": 15,
- "changed": 1,
+ "same": 410,
+ "moved": 32,
+ "changed": 8,
  "gone": 0,
  "by_wallet": {
   "Winnow": {
@@ -15,9 +15,9 @@
    "gone": 0
   },
   "BlueWallet": {
-   "same": 61,
-   "moved": 0,
-   "changed": 0,
+   "same": 41,
+   "moved": 13,
+   "changed": 7,
    "gone": 0
   },
   "Green": {
@@ -51,21 +51,147 @@
    "gone": 0
   },
   "Zeus": {
-   "same": 54,
-   "moved": 3,
+   "same": 50,
+   "moved": 7,
    "changed": 1,
    "gone": 0
   }
  },
  "changed_or_gone": [
   {
+   "wallet": "BlueWallet",
+   "fact": "features.own_server",
+   "cite": "bluewallet:screen/settings/ElectrumSettings.tsx:247-252",
+   "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.own_server",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:66-73",
+   "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.cloud_backup",
+   "cite": "bluewallet:class/blue-app.ts:311",
+   "status": "changed"
+  },
+  {
    "wallet": "Zeus",
    "fact": "features.own_server",
    "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:279-291",
    "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "profile.engine",
+   "cite": "bluewallet:package.json:151",
+   "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "profile.chain_data",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:66-73",
+   "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "profile.chain_data",
+   "cite": "bluewallet:screen/settings/ElectrumSettings.tsx:247-266",
+   "status": "changed"
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "profile.libraries",
+   "cite": "bluewallet:package.json:99-200",
+   "status": "changed"
   }
  ],
  "moved_within_file": [
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.psbt",
+   "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:260",
+   "status": "moved",
+   "now_at": 258
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.psbt",
+   "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:271-281",
+   "status": "moved",
+   "now_at": 269
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.psbt",
+   "cite": "bluewallet:screen/send/psbtWithHardwareWallet.tsx:315",
+   "status": "moved",
+   "now_at": 313
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.watch_only",
+   "cite": "bluewallet:class/wallets/watch-only-wallet.ts:63-71",
+   "status": "moved",
+   "now_at": 65
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.fee_bump",
+   "cite": "bluewallet:screen/transactions/TransactionStatus.tsx:1216-1239",
+   "status": "moved",
+   "now_at": 1217
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.own_server",
+   "cite": "bluewallet:screen/settings/ElectrumSettings.tsx:264-266",
+   "status": "moved",
+   "now_at": 278
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.verifies_chain",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:1004-1008",
+   "status": "moved",
+   "now_at": 1092
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.verifies_chain",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:1123-1126",
+   "status": "moved",
+   "now_at": 1211
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.verifies_chain",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:1629-1636",
+   "status": "moved",
+   "now_at": 1721
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.tor",
+   "cite": "bluewallet:screen/settings/ElectrumSettings.tsx:253-256",
+   "status": "moved",
+   "now_at": 264
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.tor",
+   "cite": "bluewallet:blue_modules/BlueElectrum.ts:1473",
+   "status": "moved",
+   "now_at": 1558
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "features.cloud_backup",
+   "cite": "bluewallet:class/blue-app.ts:702",
+   "status": "moved",
+   "now_at": 749
+  },
   {
    "wallet": "Blixt",
    "fact": "features.multisig",
@@ -117,10 +243,38 @@
   },
   {
    "wallet": "Zeus",
+   "fact": "features.hw_signer",
+   "cite": "zeus:locales/en.json:440",
+   "status": "moved",
+   "now_at": 442
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.coin_control",
+   "cite": "zeus:views/Send.tsx:1226-1231",
+   "status": "moved",
+   "now_at": 1411
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.coin_control",
+   "cite": "zeus:components/UTXOPicker.tsx:208-228",
+   "status": "moved",
+   "now_at": 223
+  },
+  {
+   "wallet": "Zeus",
    "fact": "features.fee_bump",
    "cite": "zeus:backends/LdkNode.ts:2652",
    "status": "moved",
    "now_at": 2682
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.taproot",
+   "cite": "zeus:views/Receive.tsx:1293-1299",
+   "status": "moved",
+   "now_at": 1299
   },
   {
    "wallet": "Zeus",
@@ -135,6 +289,13 @@
    "cite": "zeus:views/Settings/EmbeddedNode/Peers/NeutrinoPeers.tsx:232-237",
    "status": "moved",
    "now_at": 250
+  },
+  {
+   "wallet": "BlueWallet",
+   "fact": "profile.distribution",
+   "cite": "bluewallet:fastlane/Fastfile:1253-1260",
+   "status": "moved",
+   "now_at": 1326
   },
   {
    "wallet": "Blixt",

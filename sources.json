@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-28",
+ "snapshot": "2026-12-29",
  "method": 2,
  "sources": {
   "winnow": {
@@ -87,9 +87,9 @@
   "blixt": {
    "repo": "https://github.com/hsjoberg/blixt-wallet",
    "track": {"branch": "HEAD"},
-   "rev": "91dfee416cb1ff9ebcfef37d28c87ef1bbb342ee",
-   "label": "hsjoberg/blixt-wallet@91dfee4",
-   "date": "2026-12-28"
+   "rev": "70ead4c5211bc1d39a84e11265aab9a35c4c07b4",
+   "label": "hsjoberg/blixt-wallet@70ead4c",
+   "date": "2026-12-29"
   },
   "turbo-lnd": {
    "repo": "https://github.com/hsjoberg/react-native-turbo-lnd",
@@ -112,9 +112,9 @@
   "zeus": {
    "repo": "https://github.com/ZeusLN/zeus",
    "track": {"branch": "HEAD"},
-   "rev": "26c2a957639e292cb9de28c5206b320f3a7fab55",
-   "label": "ZeusLN/zeus@26c2a95",
-   "date": "2026-12-27"
+   "rev": "c634495f05d380b5025de820bc9ea53ab8b88272",
+   "label": "ZeusLN/zeus@c634495",
+   "date": "2026-12-29"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -147,9 +147,9 @@
   "bluewallet": {
    "repo": "https://github.com/BlueWallet/BlueWallet",
    "track": {"branch": "HEAD"},
-   "rev": "36522df67585e3645be0295014ee08a5e1a79299",
-   "label": "BlueWallet/BlueWallet@36522df",
-   "date": "2026-12-28"
+   "rev": "bf854dadbd4e830392248da5a5994f0ad72d01d5",
+   "label": "BlueWallet/BlueWallet@bf854da",
+   "date": "2026-12-29"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",

@@ -42,7 +42,8 @@
    "react-native-notifications+5.2.2.patch",
    "react-native-prompt-android+1.0.0.patch",
    "react-native-reanimated+4.7.1.patch",
-   "react-native-screens+4.31.0.patch"
+   "react-native-screens+4.31.0.patch",
+   "react-native-tcp-socket+6.4.3.patch"
   ],
   "copied_lines": 5136
  },
