@@ -64,8 +64,8 @@
  },
  "BlueWallet": {
   "app": {
-   "code": 62012,
-   "chars": 1799604,
+   "code": 62015,
+   "chars": 1799919,
    "files": 405,
    "languages": {
     "C/C++ Header": 19,
@@ -73,7 +73,7 @@
     "Objective-C": 26,
     "Objective-C++": 99,
     "Swift": 4364,
-    "TypeScript": 56881
+    "TypeScript": 56884
    },
    "generated_excluded": []
   }
@@ -242,16 +242,16 @@
  },
  "Zeus": {
   "app": {
-   "code": 215906,
-   "chars": 4313215,
+   "code": 216135,
+   "chars": 4318945,
    "files": 670,
    "languages": {
     "C/C++ Header": 50,
     "JavaScript": 49,
-    "Objective-C": 1554,
+    "Objective-C": 1561,
     "Objective-C++": 593,
     "Swift": 4373,
-    "TypeScript": 209287
+    "TypeScript": 209509
    },
    "generated_excluded": [
     "zeus/ios/LdkNodeMobile/LDKNode.swift"

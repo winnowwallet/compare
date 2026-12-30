@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-29",
+ "snapshot": "2026-12-30",
  "sources": {
   "winnow": {
    "repo": "https://github.com/winnowwallet/winnow-lean",
@@ -157,9 +157,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "c634495f05d380b5025de820bc9ea53ab8b88272",
-   "label": "ZeusLN/zeus@c634495",
-   "date": "2026-12-29"
+   "rev": "5fd2282b7ec822e4eedfd6da46ad9135d5ed822c",
+   "label": "ZeusLN/zeus@5fd2282",
+   "date": "2026-12-30"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -209,9 +209,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "bf854dadbd4e830392248da5a5994f0ad72d01d5",
-   "label": "BlueWallet/BlueWallet@bf854da",
-   "date": "2026-12-29"
+   "rev": "1a6252c303db3a9b44912475dc41c33f73b98568",
+   "label": "BlueWallet/BlueWallet@1a6252c",
+   "date": "2026-12-30"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",
@@ -311,8 +311,8 @@
   },
   "BlueWallet": {
    "app": {
-    "code": 62012,
-    "chars": 1799604,
+    "code": 62015,
+    "chars": 1799919,
     "files": 405,
     "languages": {
      "C/C++ Header": 19,
@@ -320,7 +320,7 @@
      "Objective-C": 26,
      "Objective-C++": 99,
      "Swift": 4364,
-     "TypeScript": 56881
+     "TypeScript": 56884
     },
     "generated_excluded": []
    }
@@ -489,16 +489,16 @@
   },
   "Zeus": {
    "app": {
-    "code": 215906,
-    "chars": 4313215,
+    "code": 216135,
+    "chars": 4318945,
     "files": 670,
     "languages": {
      "C/C++ Header": 50,
      "JavaScript": 49,
-     "Objective-C": 1554,
+     "Objective-C": 1561,
      "Objective-C++": 593,
      "Swift": 4373,
-     "TypeScript": 209287
+     "TypeScript": 209509
     },
     "generated_excluded": [
      "zeus/ios/LdkNodeMobile/LDKNode.swift"
@@ -605,8 +605,8 @@
    "Swift": 0.9,
    "Kotlin": 0.0,
    "Rust": 0.0,
-   "Go": 55.67,
-   "TypeScript/JS": 42.98,
+   "Go": 55.64,
+   "TypeScript/JS": 43.01,
    "C family": 0.45
   }
  },
@@ -1048,13 +1048,13 @@
   },
   "Zeus": {
    "app": {
-    "functions": 5902,
+    "functions": 5908,
     "mean_cc": 4.72,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3289,
-    "cc_3_12": 2198,
-    "cc_gt_12": 415,
+    "cc_le_2": 3293,
+    "cc_3_12": 2199,
+    "cc_gt_12": 416,
     "cc_gt_30": 90,
     "files": 671,
     "files_with_parse_errors": 14,
@@ -1072,7 +1072,7 @@
      {
       "cc": 191,
       "function": "fetchDataCore",
-      "at": "zeus/views/Wallet/Wallet.tsx:699"
+      "at": "zeus/views/Wallet/Wallet.tsx:700"
      },
      {
       "cc": 187,
@@ -1082,18 +1082,18 @@
      {
       "cc": 146,
       "function": "render",
-      "at": "zeus/views/Settings/SeedRecovery.tsx:526"
+      "at": "zeus/views/Settings/SeedRecovery.tsx:529"
      }
     ]
    },
    "all": {
-    "functions": 5902,
+    "functions": 5908,
     "mean_cc": 4.72,
     "p90_cc": 10,
     "max_cc": 246,
-    "cc_le_2": 3289,
-    "cc_3_12": 2198,
-    "cc_gt_12": 415,
+    "cc_le_2": 3293,
+    "cc_3_12": 2199,
+    "cc_gt_12": 416,
     "cc_gt_30": 90
    }
   }
@@ -1108,12 +1108,12 @@
    "generated_excluded": []
   },
   "BlueWallet": {
-   "code": 30595,
+   "code": 30592,
    "files": 175,
    "languages": {
     "JavaScript": 11321,
     "Swift": 278,
-    "TypeScript": 18996
+    "TypeScript": 18993
    },
    "generated_excluded": []
   },
@@ -1162,12 +1162,12 @@
    "generated_excluded": []
   },
   "Zeus": {
-   "code": 185057,
-   "files": 454,
+   "code": 187167,
+   "files": 463,
    "languages": {
     "JavaScript": 1018,
     "Objective-C": 47,
-    "TypeScript": 183992
+    "TypeScript": 186102
    },
    "generated_excluded": []
   }
@@ -4957,13 +4957,13 @@
     "@keystonehq/bc-ur-registry@0.8.1",
     "@lightninglabs/lnc-core@0.3.5-alpha",
     "@ngraveio/bc-ur@1.1.13",
-    "@noble/ciphers@2.1.1",
+    "@noble/ciphers@2.4.0",
     "@noble/curves@1.9.7",
-    "@noble/curves@2.0.1",
+    "@noble/curves@2.4.0",
     "@noble/curves@2.5.0",
-    "@noble/curves@2.5.1",
+    "@noble/curves@2.5.2",
     "@noble/hashes@1.8.0",
-    "@noble/hashes@2.0.1",
+    "@noble/hashes@2.4.0",
     "@noble/hashes@2.5.0",
     "@noble/hashes@2.5.1",
     "@noble/secp256k1@1.6.3",
@@ -4973,8 +4973,8 @@
     "@react-native-async-storage/async-storage@2.2.0",
     "@react-native-clipboard/clipboard@1.17.2",
     "@react-native-community/datetimepicker@9.3.1",
-    "@react-native-community/netinfo@12.1.2",
-    "@react-native-community/slider@5.2.1",
+    "@react-native-community/netinfo@12.1.5",
+    "@react-native-community/slider@5.2.3",
     "@react-native-documents/picker@12.1.0",
     "@react-native-picker/picker@2.13.4",
     "@react-native-vector-icons/common@14.0.2",
@@ -4991,21 +4991,21 @@
     "@react-native/gradle-plugin@0.89.1",
     "@react-native/normalize-colors@0.89.1",
     "@react-native/virtualized-lists@0.89.1",
-    "@react-navigation/bottom-tabs@7.23.0",
+    "@react-navigation/bottom-tabs@7.24.0",
     "@react-navigation/core@7.25.3",
     "@react-navigation/elements@2.9.49",
-    "@react-navigation/native-stack@7.21.3",
-    "@react-navigation/native@7.5.4",
+    "@react-navigation/native-stack@7.22.0",
+    "@react-navigation/native@7.5.5",
     "@react-navigation/routers@7.6.6",
     "@rneui/base@5.0.0",
     "@rneui/themed@5.0.0",
     "@scure/base@1.1.1",
     "@scure/base@1.2.6",
-    "@scure/base@2.0.0",
+    "@scure/base@2.4.0",
     "@scure/base@2.5.1",
-    "@scure/bip32@2.0.1",
+    "@scure/bip32@2.4.0",
     "@scure/bip32@2.5.0",
-    "@scure/bip39@2.0.1",
+    "@scure/bip39@2.4.0",
     "@scure/bip39@2.5.0",
     "@shikijs/core@3.23.0",
     "@shikijs/engine-javascript@3.23.0",
@@ -5370,7 +5370,7 @@
     "lodash@4.18.1",
     "long@5.3.2",
     "loose-envify@1.4.0",
-    "lottie-react-native@7.5.2",
+    "lottie-react-native@7.5.3",
     "lower-case@2.0.2",
     "lru-cache@5.1.1",
     "make-dir@4.0.0",
@@ -5429,7 +5429,7 @@
     "node-releases@2.0.54",
     "normalize-path@3.0.0",
     "normalize-svg-path@1.1.0",
-    "nostr-tools@2.26.1",
+    "nostr-tools@2.27.0",
     "npm-run-path@4.0.1",
     "nth-check@2.1.1",
     "nullthrows@1.1.1",
@@ -5504,10 +5504,10 @@
     "react-native-circular-progress-indicator@4.4.2",
     "react-native-crypto@2.2.1",
     "react-native-device-info@15.0.2",
-    "react-native-draglist@3.11.1",
+    "react-native-draglist@3.11.2",
     "react-native-encrypted-storage@4.0.3",
     "react-native-fs@2.20.0",
-    "react-native-gesture-handler@3.5.1",
+    "react-native-gesture-handler@3.5.2",
     "react-native-get-random-values@2.1.0",
     "react-native-haptic-feedback@2.3.3",
     "react-native-hce@0.3.0",
@@ -5515,14 +5515,14 @@
     "react-native-is-edge-to-edge@1.3.1",
     "react-native-keychain@11.0.0",
     "react-native-nfc-manager@3.17.5",
-    "react-native-nitro-tor@1.1.1",
+    "react-native-nitro-tor@1.1.2",
     "react-native-notifications@5.2.2",
     "react-native-print@0.11.0",
     "react-native-qr-kit@1.1.6",
-    "react-native-qrcode-svg@6.3.59",
+    "react-native-qrcode-svg@6.3.60",
     "react-native-randombytes@3.6.2",
     "react-native-reanimated-carousel@4.0.3",
-    "react-native-reanimated@4.8.1",
+    "react-native-reanimated@4.9.0",
     "react-native-redash@18.1.3",
     "react-native-restart@0.0.30",
     "react-native-safe-area-context@5.11.1",
@@ -5535,7 +5535,7 @@
     "react-native-udp@4.1.7",
     "react-native-view-shot@6.4.1",
     "react-native-vision-camera@4.7.3",
-    "react-native-worklets@0.14.2",
+    "react-native-worklets@0.15.0",
     "react-native@0.89.1",
     "react-refresh@0.14.2",
     "react@19.3.0",
@@ -6810,11 +6810,11 @@
  "drift": {
   "reviewed": "2026-12-27",
   "reviewed_latest": "2026-12-27",
-  "measured": "2026-12-29",
+  "measured": "2026-12-30",
   "citations": 450,
-  "same": 410,
-  "moved": 32,
-  "changed": 8,
+  "same": 407,
+  "moved": 33,
+  "changed": 10,
   "gone": 0,
   "by_wallet": {
    "Winnow": {
@@ -6860,9 +6860,9 @@
     "gone": 0
    },
    "Zeus": {
-    "same": 50,
-    "moved": 7,
-    "changed": 1,
+    "same": 47,
+    "moved": 8,
+    "changed": 3,
     "gone": 0
    }
   },
@@ -6913,6 +6913,18 @@
     "wallet": "BlueWallet",
     "fact": "profile.libraries",
     "cite": "bluewallet:package.json:99-200",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.libraries",
+    "cite": "zeus:package.json:67",
+    "status": "changed"
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "profile.libraries",
+    "cite": "zeus:package.json:158",
     "status": "changed"
    }
   ],
@@ -7056,6 +7068,13 @@
     "cite": "zeus:locales/en.json:440",
     "status": "moved",
     "now_at": 442
+   },
+   {
+    "wallet": "Zeus",
+    "fact": "features.passphrase",
+    "cite": "zeus:views/Settings/SeedRecovery.tsx:945-952",
+    "status": "moved",
+    "now_at": 948
    },
    {
     "wallet": "Zeus",
@@ -9869,6 +9888,131 @@
      "characters": 4313215,
      "functions": 5902,
      "cc_gt_12": 415,
+     "cc_gt_30": 90,
+     "max_cc": 246,
+     "packages": 1453,
+     "vendored_lines": 4051
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "method": 2,
+   "sources": {
+    "winnow": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+    "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+    "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
+    "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+    "bitkit": "a8de50dc00b921089de4343dbe138a03e7057a4e",
+    "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
+    "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+    "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+    "paykit-rs": "0b9c63d25dbd0cd5e7cf6ec577bc170732d350be",
+    "vss-rust-client-ffi": "3f821780c63de0faf9eb2590336eababf2e3277b",
+    "blixt": "70ead4c5211bc1d39a84e11265aab9a35c4c07b4",
+    "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
+    "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+    "zeus": "5fd2282b7ec822e4eedfd6da46ad9135d5ed822c",
+    "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
+    "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+    "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
+    "bluewallet": "1a6252c303db3a9b44912475dc41c33f73b98568",
+    "green": "0e7714726277974d3ce110ea99f941885e7351a9",
+    "gdk": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+    "muun": "d96360342238e918c5eedcecc60a695f4491a39d"
+   },
+   "wallets": {
+    "Winnow": {
+     "lines": 30470,
+     "lines_app": 12900,
+     "lines_bitcoin": 17570,
+     "lines_engine": 10125,
+     "characters": 1346282,
+     "functions": 3951,
+     "cc_gt_12": 176,
+     "cc_gt_30": 17,
+     "max_cc": 51,
+     "packages": 0,
+     "vendored_lines": 0
+    },
+    "BlueWallet": {
+     "lines": 62015,
+     "lines_app": 62015,
+     "characters": 1799919,
+     "functions": 1996,
+     "cc_gt_12": 153,
+     "cc_gt_30": 49,
+     "max_cc": 289,
+     "packages": 910,
+     "vendored_lines": 5136
+    },
+    "Green": {
+     "lines": 71519,
+     "lines_app": 71519,
+     "lines_engine": 34692,
+     "characters": 2058887,
+     "functions": 6960,
+     "cc_gt_12": 87,
+     "cc_gt_30": 7,
+     "max_cc": 45,
+     "packages": 149,
+     "vendored_lines": 0
+    },
+    "Muun": {
+     "lines": 110234,
+     "lines_app": 59374,
+     "lines_bitcoin": 50860,
+     "characters": 3076143,
+     "functions": 7987,
+     "cc_gt_12": 62,
+     "cc_gt_30": 0,
+     "max_cc": 26,
+     "packages": 137,
+     "vendored_lines": 30238
+    },
+    "Phoenix": {
+     "lines": 72987,
+     "lines_app": 72987,
+     "lines_engine": 29245,
+     "characters": 1906647,
+     "functions": 4707,
+     "cc_gt_12": 77,
+     "cc_gt_30": 9,
+     "max_cc": 155,
+     "packages": 58,
+     "vendored_lines": 0
+    },
+    "Bitkit": {
+     "lines": 148524,
+     "lines_app": 148524,
+     "lines_engine": 131130,
+     "characters": 4474495,
+     "functions": 9446,
+     "cc_gt_12": 242,
+     "cc_gt_30": 40,
+     "max_cc": 129,
+     "packages": 770,
+     "vendored_lines": 0
+    },
+    "Blixt": {
+     "lines": 39103,
+     "lines_app": 39103,
+     "lines_engine": 239985,
+     "characters": 1026205,
+     "functions": 1213,
+     "cc_gt_12": 69,
+     "cc_gt_30": 20,
+     "max_cc": 153,
+     "packages": 686,
+     "vendored_lines": 0
+    },
+    "Zeus": {
+     "lines": 216135,
+     "lines_app": 216135,
+     "lines_engine": 271130,
+     "characters": 4318945,
+     "functions": 5908,
+     "cc_gt_12": 416,
      "cc_gt_30": 90,
      "max_cc": 246,
      "packages": 1453,

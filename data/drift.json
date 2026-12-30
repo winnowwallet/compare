@@ -1,11 +1,11 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2026-12-29",
+ "measured": "2026-12-30",
  "citations": 450,
- "same": 410,
- "moved": 32,
- "changed": 8,
+ "same": 407,
+ "moved": 33,
+ "changed": 10,
  "gone": 0,
  "by_wallet": {
   "Winnow": {
@@ -51,9 +51,9 @@
    "gone": 0
   },
   "Zeus": {
-   "same": 50,
-   "moved": 7,
-   "changed": 1,
+   "same": 47,
+   "moved": 8,
+   "changed": 3,
    "gone": 0
   }
  },
@@ -104,6 +104,18 @@
    "wallet": "BlueWallet",
    "fact": "profile.libraries",
    "cite": "bluewallet:package.json:99-200",
+   "status": "changed"
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "profile.libraries",
+   "cite": "zeus:package.json:67",
+   "status": "changed"
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "profile.libraries",
+   "cite": "zeus:package.json:158",
    "status": "changed"
   }
  ],
@@ -247,6 +259,13 @@
    "cite": "zeus:locales/en.json:440",
    "status": "moved",
    "now_at": 442
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.passphrase",
+   "cite": "zeus:views/Settings/SeedRecovery.tsx:945-952",
+   "status": "moved",
+   "now_at": 948
   },
   {
    "wallet": "Zeus",

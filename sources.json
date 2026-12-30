@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-29",
+ "snapshot": "2026-12-30",
  "method": 2,
  "sources": {
   "winnow": {
@@ -112,9 +112,9 @@
   "zeus": {
    "repo": "https://github.com/ZeusLN/zeus",
    "track": {"branch": "HEAD"},
-   "rev": "c634495f05d380b5025de820bc9ea53ab8b88272",
-   "label": "ZeusLN/zeus@c634495",
-   "date": "2026-12-29"
+   "rev": "5fd2282b7ec822e4eedfd6da46ad9135d5ed822c",
+   "label": "ZeusLN/zeus@5fd2282",
+   "date": "2026-12-30"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -147,9 +147,9 @@
   "bluewallet": {
    "repo": "https://github.com/BlueWallet/BlueWallet",
    "track": {"branch": "HEAD"},
-   "rev": "bf854dadbd4e830392248da5a5994f0ad72d01d5",
-   "label": "BlueWallet/BlueWallet@bf854da",
-   "date": "2026-12-29"
+   "rev": "1a6252c303db3a9b44912475dc41c33f73b98568",
+   "label": "BlueWallet/BlueWallet@1a6252c",
+   "date": "2026-12-30"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",

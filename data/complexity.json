@@ -436,13 +436,13 @@
  },
  "Zeus": {
   "app": {
-   "functions": 5902,
+   "functions": 5908,
    "mean_cc": 4.72,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3289,
-   "cc_3_12": 2198,
-   "cc_gt_12": 415,
+   "cc_le_2": 3293,
+   "cc_3_12": 2199,
+   "cc_gt_12": 416,
    "cc_gt_30": 90,
    "files": 671,
    "files_with_parse_errors": 14,
@@ -460,7 +460,7 @@
     {
      "cc": 191,
      "function": "fetchDataCore",
-     "at": "zeus/views/Wallet/Wallet.tsx:699"
+     "at": "zeus/views/Wallet/Wallet.tsx:700"
     },
     {
      "cc": 187,
@@ -470,18 +470,18 @@
     {
      "cc": 146,
      "function": "render",
-     "at": "zeus/views/Settings/SeedRecovery.tsx:526"
+     "at": "zeus/views/Settings/SeedRecovery.tsx:529"
     }
    ]
   },
   "all": {
-   "functions": 5902,
+   "functions": 5908,
    "mean_cc": 4.72,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3289,
-   "cc_3_12": 2198,
-   "cc_gt_12": 415,
+   "cc_le_2": 3293,
+   "cc_3_12": 2199,
+   "cc_gt_12": 416,
    "cc_gt_30": 90
   }
  }
