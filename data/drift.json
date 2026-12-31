@@ -1,11 +1,11 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2026-12-30",
+ "measured": "2026-12-31",
  "citations": 450,
- "same": 407,
- "moved": 33,
- "changed": 10,
+ "same": 395,
+ "moved": 43,
+ "changed": 12,
  "gone": 0,
  "by_wallet": {
   "Winnow": {
@@ -45,14 +45,14 @@
    "gone": 0
   },
   "Blixt": {
-   "same": 33,
-   "moved": 12,
-   "changed": 0,
+   "same": 23,
+   "moved": 20,
+   "changed": 2,
    "gone": 0
   },
   "Zeus": {
-   "same": 47,
-   "moved": 8,
+   "same": 45,
+   "moved": 10,
    "changed": 3,
    "gone": 0
   }
@@ -74,6 +74,18 @@
    "wallet": "BlueWallet",
    "fact": "features.cloud_backup",
    "cite": "bluewallet:class/blue-app.ts:311",
+   "status": "changed"
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.multisig",
+   "cite": "blixt:src/state/OnChain.ts:165-174",
+   "status": "changed"
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.taproot",
+   "cite": "blixt:src/state/OnChain.ts:164-174",
    "status": "changed"
   },
   {
@@ -202,63 +214,112 @@
    "fact": "features.cloud_backup",
    "cite": "bluewallet:class/blue-app.ts:702",
    "status": "moved",
-   "now_at": 749
+   "now_at": 758
   },
   {
    "wallet": "Blixt",
    "fact": "features.multisig",
    "cite": "blixt:src/state/index.ts:788-790",
    "status": "moved",
-   "now_at": 771
+   "now_at": 775
   },
   {
    "wallet": "Blixt",
    "fact": "features.hw_signer",
    "cite": "blixt:src/state/index.ts:788-790",
    "status": "moved",
-   "now_at": 771
+   "now_at": 775
   },
   {
    "wallet": "Blixt",
    "fact": "features.hw_signer",
    "cite": "blixt:src/state/index.ts:667-691",
    "status": "moved",
-   "now_at": 650
+   "now_at": 654
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.psbt",
+   "cite": "blixt:src/state/OnChain.ts:217-226",
+   "status": "moved",
+   "now_at": 229
   },
   {
    "wallet": "Blixt",
    "fact": "features.watch_only",
    "cite": "blixt:src/state/index.ts:771-775",
    "status": "moved",
-   "now_at": 754
+   "now_at": 758
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.coin_control",
+   "cite": "blixt:src/state/OnChain.ts:217-226",
+   "status": "moved",
+   "now_at": 229
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.fee_bump",
+   "cite": "blixt:src/state/OnChain.ts:239-248",
+   "status": "moved",
+   "now_at": 251
   },
   {
    "wallet": "Blixt",
    "fact": "features.verifies_chain",
    "cite": "blixt:src/state/index.ts:687-701",
    "status": "moved",
-   "now_at": 670
+   "now_at": 674
   },
   {
    "wallet": "Blixt",
    "fact": "features.tor",
    "cite": "blixt:src/state/index.ts:302-310",
    "status": "moved",
-   "now_at": 285
+   "now_at": 286
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.tor",
+   "cite": "blixt:locales/en.json:989",
+   "status": "moved",
+   "now_at": 993
   },
   {
    "wallet": "Blixt",
    "fact": "features.seed_standard",
    "cite": "blixt:src/state/index.ts:621-625",
    "status": "moved",
-   "now_at": 604
+   "now_at": 608
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.cloud_backup",
+   "cite": "blixt:src/state/ICloudBackup.ts:102-108",
+   "status": "moved",
+   "now_at": 107
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.cloud_backup",
+   "cite": "blixt:locales/en.json:1286-1287",
+   "status": "moved",
+   "now_at": 1290
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "features.license",
+   "cite": "blixt:README.md:160-162",
+   "status": "moved",
+   "now_at": 156
   },
   {
    "wallet": "Zeus",
    "fact": "features.hw_signer",
    "cite": "zeus:locales/en.json:440",
    "status": "moved",
-   "now_at": 442
+   "now_at": 443
   },
   {
    "wallet": "Zeus",
@@ -310,11 +371,25 @@
    "now_at": 250
   },
   {
+   "wallet": "Zeus",
+   "fact": "features.tor",
+   "cite": "zeus:stores/SettingsStore.ts:1762",
+   "status": "moved",
+   "now_at": 1767
+  },
+  {
    "wallet": "BlueWallet",
    "fact": "profile.distribution",
    "cite": "bluewallet:fastlane/Fastfile:1253-1260",
    "status": "moved",
    "now_at": 1326
+  },
+  {
+   "wallet": "Blixt",
+   "fact": "profile.third_party",
+   "cite": "blixt:src/state/OnChain.ts:217-226",
+   "status": "moved",
+   "now_at": 229
   },
   {
    "wallet": "Blixt",
@@ -350,6 +425,13 @@
    "cite": "blixt:package.json:146",
    "status": "moved",
    "now_at": 159
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "profile.chain_data",
+   "cite": "zeus:stores/SettingsStore.ts:1620-1626",
+   "status": "moved",
+   "now_at": 1625
   }
  ]
 }
