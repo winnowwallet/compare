@@ -436,15 +436,15 @@
  },
  "Zeus": {
   "app": {
-   "functions": 5917,
-   "mean_cc": 4.73,
+   "functions": 5968,
+   "mean_cc": 4.76,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3298,
-   "cc_3_12": 2201,
-   "cc_gt_12": 418,
-   "cc_gt_30": 91,
-   "files": 673,
+   "cc_le_2": 3317,
+   "cc_3_12": 2221,
+   "cc_gt_12": 430,
+   "cc_gt_30": 93,
+   "files": 678,
    "files_with_parse_errors": 14,
    "most_complex": [
     {
@@ -475,14 +475,14 @@
    ]
   },
   "all": {
-   "functions": 5917,
-   "mean_cc": 4.73,
+   "functions": 5968,
+   "mean_cc": 4.76,
    "p90_cc": 10,
    "max_cc": 246,
-   "cc_le_2": 3298,
-   "cc_3_12": 2201,
-   "cc_gt_12": 418,
-   "cc_gt_30": 91
+   "cc_le_2": 3317,
+   "cc_3_12": 2221,
+   "cc_gt_12": 430,
+   "cc_gt_30": 93
   }
  }
 }

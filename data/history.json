@@ -3322,6 +3322,131 @@
      "vendored_lines": 4051
     }
    }
+  },
+  {
+   "date": "2027-01-01",
+   "method": 2,
+   "sources": {
+    "winnow": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+    "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+    "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
+    "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+    "bitkit": "a8de50dc00b921089de4343dbe138a03e7057a4e",
+    "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
+    "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+    "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+    "paykit-rs": "0b9c63d25dbd0cd5e7cf6ec577bc170732d350be",
+    "vss-rust-client-ffi": "3f821780c63de0faf9eb2590336eababf2e3277b",
+    "blixt": "45243eda7175af6631da0a95b3ecb08f4d131a60",
+    "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
+    "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+    "zeus": "68bf63766a57c0fe409708356f1980a5ac5ef0e5",
+    "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
+    "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+    "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
+    "bluewallet": "036f2c9400fb9001b223fd7fe3ecc66cb825879d",
+    "green": "0e7714726277974d3ce110ea99f941885e7351a9",
+    "gdk": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+    "muun": "d96360342238e918c5eedcecc60a695f4491a39d"
+   },
+   "wallets": {
+    "Winnow": {
+     "lines": 30470,
+     "lines_app": 12900,
+     "lines_bitcoin": 17570,
+     "lines_engine": 10125,
+     "characters": 1346282,
+     "functions": 3951,
+     "cc_gt_12": 176,
+     "cc_gt_30": 17,
+     "max_cc": 51,
+     "packages": 0,
+     "vendored_lines": 0
+    },
+    "BlueWallet": {
+     "lines": 62036,
+     "lines_app": 62036,
+     "characters": 1800479,
+     "functions": 1996,
+     "cc_gt_12": 153,
+     "cc_gt_30": 50,
+     "max_cc": 289,
+     "packages": 910,
+     "vendored_lines": 5136
+    },
+    "Green": {
+     "lines": 71519,
+     "lines_app": 71519,
+     "lines_engine": 34692,
+     "characters": 2058887,
+     "functions": 6960,
+     "cc_gt_12": 87,
+     "cc_gt_30": 7,
+     "max_cc": 45,
+     "packages": 149,
+     "vendored_lines": 0
+    },
+    "Muun": {
+     "lines": 110234,
+     "lines_app": 59374,
+     "lines_bitcoin": 50860,
+     "characters": 3076143,
+     "functions": 7987,
+     "cc_gt_12": 62,
+     "cc_gt_30": 0,
+     "max_cc": 26,
+     "packages": 137,
+     "vendored_lines": 30238
+    },
+    "Phoenix": {
+     "lines": 72987,
+     "lines_app": 72987,
+     "lines_engine": 29245,
+     "characters": 1906647,
+     "functions": 4707,
+     "cc_gt_12": 77,
+     "cc_gt_30": 9,
+     "max_cc": 155,
+     "packages": 58,
+     "vendored_lines": 0
+    },
+    "Bitkit": {
+     "lines": 148524,
+     "lines_app": 148524,
+     "lines_engine": 131130,
+     "characters": 4474495,
+     "functions": 9446,
+     "cc_gt_12": 242,
+     "cc_gt_30": 40,
+     "max_cc": 129,
+     "packages": 770,
+     "vendored_lines": 0
+    },
+    "Blixt": {
+     "lines": 39480,
+     "lines_app": 39480,
+     "lines_engine": 239985,
+     "characters": 1037704,
+     "functions": 1223,
+     "cc_gt_12": 73,
+     "cc_gt_30": 21,
+     "max_cc": 153,
+     "packages": 686,
+     "vendored_lines": 0
+    },
+    "Zeus": {
+     "lines": 218672,
+     "lines_app": 218672,
+     "lines_engine": 271130,
+     "characters": 4372070,
+     "functions": 5968,
+     "cc_gt_12": 430,
+     "cc_gt_30": 93,
+     "max_cc": 246,
+     "packages": 1453,
+     "vendored_lines": 4051
+    }
+   }
   }
  ]
 }

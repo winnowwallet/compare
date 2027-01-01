@@ -242,16 +242,16 @@
  },
  "Zeus": {
   "app": {
-   "code": 216667,
-   "chars": 4329674,
-   "files": 672,
+   "code": 218672,
+   "chars": 4372070,
+   "files": 677,
    "languages": {
     "C/C++ Header": 50,
     "JavaScript": 49,
     "Objective-C": 1561,
     "Objective-C++": 593,
     "Swift": 4373,
-    "TypeScript": 210041
+    "TypeScript": 212046
    },
    "generated_excluded": [
     "zeus/ios/LdkNodeMobile/LDKNode.swift"

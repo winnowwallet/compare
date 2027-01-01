@@ -1,10 +1,10 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2026-12-31",
+ "measured": "2027-01-01",
  "citations": 450,
- "same": 395,
- "moved": 43,
+ "same": 393,
+ "moved": 45,
  "changed": 12,
  "gone": 0,
  "by_wallet": {
@@ -51,8 +51,8 @@
    "gone": 0
   },
   "Zeus": {
-   "same": 45,
-   "moved": 10,
+   "same": 43,
+   "moved": 12,
    "changed": 3,
    "gone": 0
   }
@@ -359,6 +359,13 @@
   {
    "wallet": "Zeus",
    "fact": "features.taproot",
+   "cite": "zeus:backends/EmbeddedLND.ts:709",
+   "status": "moved",
+   "now_at": 717
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "features.taproot",
    "cite": "zeus:backends/LdkNode.ts:2651",
    "status": "moved",
    "now_at": 2681
@@ -432,6 +439,13 @@
    "cite": "zeus:stores/SettingsStore.ts:1620-1626",
    "status": "moved",
    "now_at": 1625
+  },
+  {
+   "wallet": "Zeus",
+   "fact": "profile.third_party",
+   "cite": "zeus:backends/EmbeddedLND.ts:116-125",
+   "status": "moved",
+   "now_at": 124
   }
  ]
 }
