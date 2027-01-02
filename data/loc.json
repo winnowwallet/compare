@@ -64,8 +64,8 @@
  },
  "BlueWallet": {
   "app": {
-   "code": 62036,
-   "chars": 1800479,
+   "code": 62002,
+   "chars": 1799691,
    "files": 405,
    "languages": {
     "C/C++ Header": 19,
@@ -73,7 +73,7 @@
     "Objective-C": 26,
     "Objective-C++": 99,
     "Swift": 4364,
-    "TypeScript": 56905
+    "TypeScript": 56871
    },
    "generated_excluded": []
   }

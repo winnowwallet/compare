@@ -1,7 +1,7 @@
 {
  "reviewed": "2026-12-27",
  "reviewed_latest": "2026-12-27",
- "measured": "2027-01-01",
+ "measured": "2027-01-02",
  "citations": 450,
  "same": 393,
  "moved": 45,
@@ -165,7 +165,7 @@
    "fact": "features.fee_bump",
    "cite": "bluewallet:screen/transactions/TransactionStatus.tsx:1216-1239",
    "status": "moved",
-   "now_at": 1217
+   "now_at": 1180
   },
   {
    "wallet": "BlueWallet",

@@ -8,12 +8,12 @@
   "generated_excluded": []
  },
  "BlueWallet": {
-  "code": 30830,
+  "code": 30891,
   "files": 178,
   "languages": {
    "JavaScript": 11364,
    "Swift": 278,
-   "TypeScript": 19188
+   "TypeScript": 19249
   },
   "generated_excluded": []
  },
@@ -62,12 +62,12 @@
   "generated_excluded": []
  },
  "Zeus": {
-  "code": 192440,
+  "code": 192433,
   "files": 472,
   "languages": {
    "JavaScript": 1018,
    "Objective-C": 47,
-   "TypeScript": 191375
+   "TypeScript": 191368
   },
   "generated_excluded": []
  }

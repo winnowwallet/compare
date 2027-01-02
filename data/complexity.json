@@ -92,9 +92,9 @@
  "BlueWallet": {
   "app": {
    "functions": 1996,
-   "mean_cc": 5.26,
+   "mean_cc": 5.25,
    "p90_cc": 10,
-   "max_cc": 289,
+   "max_cc": 273,
    "cc_le_2": 1146,
    "cc_3_12": 697,
    "cc_gt_12": 153,
@@ -103,7 +103,7 @@
    "files_with_parse_errors": 5,
    "most_complex": [
     {
-     "cc": 289,
+     "cc": 273,
      "function": "(arrow_function)",
      "at": "bluewallet/screen/transactions/TransactionStatus.tsx:161"
     },
@@ -131,9 +131,9 @@
   },
   "all": {
    "functions": 1996,
-   "mean_cc": 5.26,
+   "mean_cc": 5.25,
    "p90_cc": 10,
-   "max_cc": 289,
+   "max_cc": 273,
    "cc_le_2": 1146,
    "cc_3_12": 697,
    "cc_gt_12": 153,

@@ -1,5 +1,5 @@
 {
- "snapshot": "2027-01-01",
+ "snapshot": "2027-01-02",
  "sources": {
   "winnow": {
    "repo": "https://github.com/winnowwallet/winnow-lean",
@@ -157,9 +157,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "68bf63766a57c0fe409708356f1980a5ac5ef0e5",
-   "label": "ZeusLN/zeus@68bf637",
-   "date": "2027-01-01"
+   "rev": "aa4ea727c45be8a681049f4253ea4e85da16b9f0",
+   "label": "ZeusLN/zeus@aa4ea72",
+   "date": "2027-01-02"
   },
   "lnd-zeus": {
    "repo": "https://github.com/ZeusLN/lnd",
@@ -209,9 +209,9 @@
    "track": {
     "branch": "HEAD"
    },
-   "rev": "036f2c9400fb9001b223fd7fe3ecc66cb825879d",
-   "label": "BlueWallet/BlueWallet@036f2c9",
-   "date": "2026-12-31"
+   "rev": "8d0ba1e6c6804dd8c72f19e787606f7b8515369b",
+   "label": "BlueWallet/BlueWallet@8d0ba1e",
+   "date": "2027-01-01"
   },
   "green": {
    "repo": "https://github.com/Blockstream/green_ios",
@@ -311,8 +311,8 @@
   },
   "BlueWallet": {
    "app": {
-    "code": 62036,
-    "chars": 1800479,
+    "code": 62002,
+    "chars": 1799691,
     "files": 405,
     "languages": {
      "C/C++ Header": 19,
@@ -320,7 +320,7 @@
      "Objective-C": 26,
      "Objective-C++": 99,
      "Swift": 4364,
-     "TypeScript": 56905
+     "TypeScript": 56871
     },
     "generated_excluded": []
    }
@@ -548,7 +548,7 @@
   },
   "BlueWallet": {
    "Lean": 0.0,
-   "Swift": 7.03,
+   "Swift": 7.04,
    "Kotlin": 0.0,
    "Rust": 0.0,
    "Go": 0.0,
@@ -704,9 +704,9 @@
   "BlueWallet": {
    "app": {
     "functions": 1996,
-    "mean_cc": 5.26,
+    "mean_cc": 5.25,
     "p90_cc": 10,
-    "max_cc": 289,
+    "max_cc": 273,
     "cc_le_2": 1146,
     "cc_3_12": 697,
     "cc_gt_12": 153,
@@ -715,7 +715,7 @@
     "files_with_parse_errors": 5,
     "most_complex": [
      {
-      "cc": 289,
+      "cc": 273,
       "function": "(arrow_function)",
       "at": "bluewallet/screen/transactions/TransactionStatus.tsx:161"
      },
@@ -743,9 +743,9 @@
    },
    "all": {
     "functions": 1996,
-    "mean_cc": 5.26,
+    "mean_cc": 5.25,
     "p90_cc": 10,
-    "max_cc": 289,
+    "max_cc": 273,
     "cc_le_2": 1146,
     "cc_3_12": 697,
     "cc_gt_12": 153,
@@ -1108,12 +1108,12 @@
    "generated_excluded": []
   },
   "BlueWallet": {
-   "code": 30830,
+   "code": 30891,
    "files": 178,
    "languages": {
     "JavaScript": 11364,
     "Swift": 278,
-    "TypeScript": 19188
+    "TypeScript": 19249
    },
    "generated_excluded": []
   },
@@ -1162,12 +1162,12 @@
    "generated_excluded": []
   },
   "Zeus": {
-   "code": 192440,
+   "code": 192433,
    "files": 472,
    "languages": {
     "JavaScript": 1018,
     "Objective-C": 47,
-    "TypeScript": 191375
+    "TypeScript": 191368
    },
    "generated_excluded": []
   }
@@ -6810,7 +6810,7 @@
  "drift": {
   "reviewed": "2026-12-27",
   "reviewed_latest": "2026-12-27",
-  "measured": "2027-01-01",
+  "measured": "2027-01-02",
   "citations": 450,
   "same": 393,
   "moved": 45,
@@ -6974,7 +6974,7 @@
     "fact": "features.fee_bump",
     "cite": "bluewallet:screen/transactions/TransactionStatus.tsx:1216-1239",
     "status": "moved",
-    "now_at": 1217
+    "now_at": 1180
    },
    {
     "wallet": "BlueWallet",
@@ -10289,6 +10289,131 @@
      "cc_gt_12": 153,
      "cc_gt_30": 50,
      "max_cc": 289,
+     "packages": 910,
+     "vendored_lines": 5136
+    },
+    "Green": {
+     "lines": 71519,
+     "lines_app": 71519,
+     "lines_engine": 34692,
+     "characters": 2058887,
+     "functions": 6960,
+     "cc_gt_12": 87,
+     "cc_gt_30": 7,
+     "max_cc": 45,
+     "packages": 149,
+     "vendored_lines": 0
+    },
+    "Muun": {
+     "lines": 110234,
+     "lines_app": 59374,
+     "lines_bitcoin": 50860,
+     "characters": 3076143,
+     "functions": 7987,
+     "cc_gt_12": 62,
+     "cc_gt_30": 0,
+     "max_cc": 26,
+     "packages": 137,
+     "vendored_lines": 30238
+    },
+    "Phoenix": {
+     "lines": 72987,
+     "lines_app": 72987,
+     "lines_engine": 29245,
+     "characters": 1906647,
+     "functions": 4707,
+     "cc_gt_12": 77,
+     "cc_gt_30": 9,
+     "max_cc": 155,
+     "packages": 58,
+     "vendored_lines": 0
+    },
+    "Bitkit": {
+     "lines": 148524,
+     "lines_app": 148524,
+     "lines_engine": 131130,
+     "characters": 4474495,
+     "functions": 9446,
+     "cc_gt_12": 242,
+     "cc_gt_30": 40,
+     "max_cc": 129,
+     "packages": 770,
+     "vendored_lines": 0
+    },
+    "Blixt": {
+     "lines": 39480,
+     "lines_app": 39480,
+     "lines_engine": 239985,
+     "characters": 1037704,
+     "functions": 1223,
+     "cc_gt_12": 73,
+     "cc_gt_30": 21,
+     "max_cc": 153,
+     "packages": 686,
+     "vendored_lines": 0
+    },
+    "Zeus": {
+     "lines": 218672,
+     "lines_app": 218672,
+     "lines_engine": 271130,
+     "characters": 4372070,
+     "functions": 5968,
+     "cc_gt_12": 430,
+     "cc_gt_30": 93,
+     "max_cc": 246,
+     "packages": 1453,
+     "vendored_lines": 4051
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "method": 2,
+   "sources": {
+    "winnow": "b1e42535decd8aa6e5dbfe8d2b6a0fa04097c293",
+    "leannative": "b7eb9f86f098df64f8fa7917f06d9b0bd20c1a9f",
+    "phoenix": "581729a996a17e037d5974601ff1fb436a45f5ca",
+    "lightning-kmp": "17260cf620d6581792ec8f9df72d2a91de920ca7",
+    "bitkit": "a8de50dc00b921089de4343dbe138a03e7057a4e",
+    "synonym-ldk-node": "54d4435b0a66c130464e17487597b55747659377",
+    "rust-lightning": "cef9b40f0507ead1633473c4b42b52d06d291c35",
+    "bitkit-core": "3716c87ed00231a29a35dd48b6f9c48a236000a7",
+    "paykit-rs": "0b9c63d25dbd0cd5e7cf6ec577bc170732d350be",
+    "vss-rust-client-ffi": "3f821780c63de0faf9eb2590336eababf2e3277b",
+    "blixt": "45243eda7175af6631da0a95b3ecb08f4d131a60",
+    "turbo-lnd": "363429609a903d2a63aa1bba42b7ca9190949983",
+    "lnd-blixt": "3a70753a4d5f80ef08a58e77922a8d08a884bf42",
+    "zeus": "aa4ea727c45be8a681049f4253ea4e85da16b9f0",
+    "lnd-zeus": "f672f74f588fa204716c6f73c27b942550cf82c9",
+    "zeus-ldk-node": "5e1f85437765600dcbfd38d35451bed7f33fdb4c",
+    "cdk": "4defb4911c1ed1662112c19678bda5363ea38830",
+    "bluewallet": "8d0ba1e6c6804dd8c72f19e787606f7b8515369b",
+    "green": "0e7714726277974d3ce110ea99f941885e7351a9",
+    "gdk": "bb7830d4e49ab12966386100aa9c60b09e6a4098",
+    "muun": "d96360342238e918c5eedcecc60a695f4491a39d"
+   },
+   "wallets": {
+    "Winnow": {
+     "lines": 30470,
+     "lines_app": 12900,
+     "lines_bitcoin": 17570,
+     "lines_engine": 10125,
+     "characters": 1346282,
+     "functions": 3951,
+     "cc_gt_12": 176,
+     "cc_gt_30": 17,
+     "max_cc": 51,
+     "packages": 0,
+     "vendored_lines": 0
+    },
+    "BlueWallet": {
+     "lines": 62002,
+     "lines_app": 62002,
+     "characters": 1799691,
+     "functions": 1996,
+     "cc_gt_12": 153,
+     "cc_gt_30": 50,
+     "max_cc": 273,
      "packages": 910,
      "vendored_lines": 5136
     },
